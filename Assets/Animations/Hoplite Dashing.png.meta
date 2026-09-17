@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: e3405d7cfb342f14dadd04cbb0d37150
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -904354615977147733
+    second: Hoplite Dashing_0
+  - first:
+      213: -4193294344543300636
+    second: Hoplite Dashing_1
+  - first:
+      213: 8160730195177112218
+    second: Hoplite Dashing_2
+  - first:
+      213: -3439973039878412506
+    second: Hoplite Dashing_3
+  - first:
+      213: 9055154156193241357
+    second: Hoplite Dashing_4
+  - first:
+      213: 3885161895865000441
+    second: Hoplite Dashing_5
+  - first:
+      213: -8214393339932145051
+    second: Hoplite Dashing_6
+  - first:
+      213: 5492948968964164275
+    second: Hoplite Dashing_7
+  - first:
+      213: -6010097553332568020
+    second: Hoplite Dashing_8
+  - first:
+      213: 7478900498295460160
+    second: Hoplite Dashing_9
+  - first:
+      213: 4244205273622260293
+    second: Hoplite Dashing_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoplite Dashing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 30
+        height: 49
+      alignment: 9
+      pivot: {x: 0.49999994, y: 0.03651444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba282bba4461373f0800000000000000
+      internalID: -904354615977147733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 95
+        width: 31
+        height: 49
+      alignment: 9
+      pivot: {x: 0.4724585, y: 0.03999936}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e397dab20d6ec5c0800000000000000
+      internalID: -4193294344543300636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_2
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 95
+        width: 29
+        height: 48
+      alignment: 9
+      pivot: {x: 0.50588834, y: 0.0375309}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92065700ecb04170800000000000000
+      internalID: 8160730195177112218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 95
+        width: 30
+        height: 43
+      alignment: 9
+      pivot: {x: 0.43169707, y: 0.043322187}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6276029feb2c240d0800000000000000
+      internalID: -3439973039878412506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 38
+        height: 44
+      alignment: 9
+      pivot: {x: 0.19892731, y: 0.061462924}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09dc429abe5aad70800000000000000
+      internalID: 9055154156193241357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 29
+        height: 48
+      alignment: 9
+      pivot: {x: 0.29980153, y: 0.033973265}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1aae9e82edae530800000000000000
+      internalID: 3885161895865000441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_6
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 47
+        width: 41
+        height: 45
+      alignment: 9
+      pivot: {x: 0.38338497, y: 0.07500288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a820077cc900e80800000000000000
+      internalID: -8214393339932145051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_10
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 0
+        width: 31
+        height: 48
+      alignment: 9
+      pivot: {x: 0.36780044, y: 0.033973485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba05700cffda3c40800000000000000
+      internalID: 5492948968964164275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_7
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 48
+        width: 42
+        height: 46
+      alignment: 9
+      pivot: {x: 0.4593433, y: 0.05312315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c200b2c3e18d79ca0800000000000000
+      internalID: -6010097553332568020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 0
+        width: 28
+        height: 48
+      alignment: 9
+      pivot: {x: 0.36583355, y: 0.026060097}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0419467d0646ac760800000000000000
+      internalID: 7478900498295460160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Dashing_8
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 48
+        width: 36
+        height: 43
+      alignment: 9
+      pivot: {x: 0.4051344, y: 0.039351176}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a2818a53276ea30800000000000000
+      internalID: 4244205273622260293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0ad8f1167577c164fb7bb7bbd311d5b7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hoplite Dashing_0: -904354615977147733
+      Hoplite Dashing_1: -4193294344543300636
+      Hoplite Dashing_10: 5492948968964164275
+      Hoplite Dashing_11: 7478900498295460160
+      Hoplite Dashing_2: 8160730195177112218
+      Hoplite Dashing_3: -3439973039878412506
+      Hoplite Dashing_5: 9055154156193241357
+      Hoplite Dashing_6: -8214393339932145051
+      Hoplite Dashing_7: -6010097553332568020
+      Hoplite Dashing_8: 4244205273622260293
+      Hoplite Dashing_9: 3885161895865000441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

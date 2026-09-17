@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 2f3b33fb3ddfa034090165dc39e5be2b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6427808032120696152
+    second: Hoplite Blocking_0
+  - first:
+      213: 2706925908032923493
+    second: Hoplite Blocking_1
+  - first:
+      213: -6315274619471908773
+    second: Hoplite Blocking_2
+  - first:
+      213: 4615108589966600455
+    second: Hoplite Blocking_3
+  - first:
+      213: -4094948861639592955
+    second: Hoplite Blocking_4
+  - first:
+      213: -9104543845785963283
+    second: Hoplite Blocking_5
+  - first:
+      213: 5490579374910970300
+    second: Hoplite Blocking_6
+  - first:
+      213: -8388478820525679389
+    second: Hoplite Blocking_7
+  - first:
+      213: -1714843212694823048
+    second: Hoplite Blocking_8
+  - first:
+      213: -5366265794394625852
+    second: Hoplite Blocking_9
+  - first:
+      213: 764527134593662758
+    second: Hoplite Blocking_10
+  - first:
+      213: 5948200350909321012
+    second: Hoplite Blocking_11
+  - first:
+      213: 22391722221803848
+    second: Hoplite Blocking_12
+  - first:
+      213: -7694423393079446308
+    second: Hoplite Blocking_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoplite Blocking_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 135
+        width: 30
+        height: 50
+      alignment: 9
+      pivot: {x: 0.51720124, y: 0.030378418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85de4f66959243950800000000000000
+      internalID: 6427808032120696152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 135
+        width: 33
+        height: 49
+      alignment: 9
+      pivot: {x: 0.50260603, y: 0.031353697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567aa9d75cee09520800000000000000
+      internalID: 2706925908032923493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 135
+        width: 30
+        height: 49
+      alignment: 9
+      pivot: {x: 0.48514912, y: 0.03174669}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50365f7133ab58a0800000000000000
+      internalID: -6315274619471908773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_3
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 135
+        width: 34
+        height: 49
+      alignment: 9
+      pivot: {x: 0.41090932, y: 0.025280388}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70920d88fc82c0040800000000000000
+      internalID: 4615108589966600455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_4
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 135
+        width: 33
+        height: 49
+      alignment: 9
+      pivot: {x: 0.4686085, y: 0.023438435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504f490d4b1db27c0800000000000000
+      internalID: -4094948861639592955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 67
+        width: 33
+        height: 48
+      alignment: 9
+      pivot: {x: 0.48533896, y: 0.031305153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de475f53c9926a180800000000000000
+      internalID: -9104543845785963283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 67
+        width: 34
+        height: 47
+      alignment: 9
+      pivot: {x: 0.47865564, y: 0.026480168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb997a4e9d4723c40800000000000000
+      internalID: 5490579374910970300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_7
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 67
+        width: 34
+        height: 47
+      alignment: 9
+      pivot: {x: 0.4857703, y: 0.026480168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecdda0f4f2269b80800000000000000
+      internalID: -8388478820525679389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_8
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 67
+        width: 34
+        height: 47
+      alignment: 9
+      pivot: {x: 0.4928849, y: 0.026480168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fd5d50f27a338e0800000000000000
+      internalID: -1714843212694823048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_9
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 67
+        width: 34
+        height: 47
+      alignment: 9
+      pivot: {x: 0.48576984, y: 0.03162725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c867c211b13785b0800000000000000
+      internalID: -5366265794394625852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_10
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 34
+        height: 46
+      alignment: 9
+      pivot: {x: 0.47865543, y: 0.04248049}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f3a96d0652c9a00800000000000000
+      internalID: 764527134593662758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_11
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 33
+        height: 46
+      alignment: 9
+      pivot: {x: 0.4486863, y: 0.037221648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fcdc844b04c8250800000000000000
+      internalID: 5948200350909321012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_12
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 0
+        width: 30
+        height: 48
+      alignment: 9
+      pivot: {x: 0.50806373, y: 0.03130559}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84990f8172d8f4000800000000000000
+      internalID: 22391722221803848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Blocking_13
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 30
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5241292, y: 0.0063497084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd43b08d0bae73590800000000000000
+      internalID: -7694423393079446308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 86def211efeec2646a71557ede3cc09a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hoplite Blocking_0: 6427808032120696152
+      Hoplite Blocking_1: 2706925908032923493
+      Hoplite Blocking_10: 764527134593662758
+      Hoplite Blocking_11: 5948200350909321012
+      Hoplite Blocking_12: 22391722221803848
+      Hoplite Blocking_13: -7694423393079446308
+      Hoplite Blocking_2: -6315274619471908773
+      Hoplite Blocking_3: 4615108589966600455
+      Hoplite Blocking_4: -4094948861639592955
+      Hoplite Blocking_5: -9104543845785963283
+      Hoplite Blocking_6: 5490579374910970300
+      Hoplite Blocking_7: -8388478820525679389
+      Hoplite Blocking_8: -1714843212694823048
+      Hoplite Blocking_9: -5366265794394625852
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

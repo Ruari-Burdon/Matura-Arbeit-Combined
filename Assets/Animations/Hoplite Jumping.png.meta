@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: ab166ffaf8549104383fec789e2aa75f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7742486804413179101
+    second: Hoplite Jumping_0
+  - first:
+      213: -8713952544911160742
+    second: Hoplite Jumping_1
+  - first:
+      213: -1502146705443305481
+    second: Hoplite Jumping_2
+  - first:
+      213: 7339848940556494472
+    second: Hoplite Jumping_3
+  - first:
+      213: 7918184966037915382
+    second: Hoplite Jumping_4
+  - first:
+      213: 5147202709914293802
+    second: Hoplite Jumping_5
+  - first:
+      213: -1182493639218763189
+    second: Hoplite Jumping_6
+  - first:
+      213: -5046411707865166601
+    second: Hoplite Jumping_7
+  - first:
+      213: -3744457559379799396
+    second: Hoplite Jumping_8
+  - first:
+      213: 7230079785863311301
+    second: Hoplite Jumping_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoplite Jumping_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 167
+        width: 30
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5176329, y: 0.027191773}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd462372ab6d27b60800000000000000
+      internalID: 7742486804413179101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_1
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 167
+        width: 29
+        height: 48
+      alignment: 9
+      pivot: {x: 0.49651626, y: 0.030654589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a85f23452d11780800000000000000
+      internalID: -8713952544911160742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_2
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 167
+        width: 28
+        height: 53
+      alignment: 9
+      pivot: {x: 0.4402771, y: 0.033480085}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f74785b78d472be0800000000000000
+      internalID: -1502146705443305481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_3
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 167
+        width: 37
+        height: 52
+      alignment: 9
+      pivot: {x: 0.49317643, y: 0.036357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886a5e629b16cd560800000000000000
+      internalID: 7339848940556494472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 83
+        width: 41
+        height: 49
+      alignment: 9
+      pivot: {x: 0.48171085, y: 0.037845533}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f64786364b03ed60800000000000000
+      internalID: 7918184966037915382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_5
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 83
+        width: 41
+        height: 44
+      alignment: 9
+      pivot: {x: 0.50365764, y: 0.04667941}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a269e57f7998e6740800000000000000
+      internalID: 5147202709914293802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_6
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 83
+        width: 37
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5192628, y: 0.03130888}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ae43ddc40f69fe0800000000000000
+      internalID: -1182493639218763189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_7
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 83
+        width: 29
+        height: 48
+      alignment: 9
+      pivot: {x: 0.443633, y: 0.036840916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc035ae94b87f9b0800000000000000
+      internalID: -5046411707865166601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 27
+        height: 49
+      alignment: 9
+      pivot: {x: 0.44511583, y: 0.029084818}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9214a050b3090cc0800000000000000
+      internalID: -3744457559379799396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Jumping_9
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 30
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.029084818}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf6d163247665460800000000000000
+      internalID: 7230079785863311301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2565ddd1020c60f4b9e05c04545ea26f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hoplite Jumping_0: 7742486804413179101
+      Hoplite Jumping_1: -8713952544911160742
+      Hoplite Jumping_2: -1502146705443305481
+      Hoplite Jumping_3: 7339848940556494472
+      Hoplite Jumping_4: 7918184966037915382
+      Hoplite Jumping_5: 5147202709914293802
+      Hoplite Jumping_6: -1182493639218763189
+      Hoplite Jumping_7: -5046411707865166601
+      Hoplite Jumping_8: -3744457559379799396
+      Hoplite Jumping_9: 7230079785863311301
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

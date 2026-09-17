@@ -1,0 +1,367 @@
+fileFormatVersion: 2
+guid: 34045a9e677bd6349b7a1beb4dff25b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2462587360434736812
+    second: Skeletal Husk Death_0
+  - first:
+      213: 1115258857447999709
+    second: Skeletal Husk Death_1
+  - first:
+      213: -8913554032617609199
+    second: Skeletal Husk Death_2
+  - first:
+      213: -5173304798574718662
+    second: Skeletal Husk Death_3
+  - first:
+      213: -2980510869568648011
+    second: Skeletal Husk Death_4
+  - first:
+      213: 1573412526741107185
+    second: Skeletal Husk Death_5
+  - first:
+      213: -5469850216501675286
+    second: Skeletal Husk Death_6
+  - first:
+      213: -6705852663802683406
+    second: Skeletal Husk Death_7
+  - first:
+      213: -2323561936702355284
+    second: Skeletal Husk Death_8
+  - first:
+      213: -4255214846586461176
+    second: Skeletal Husk Death_9
+  - first:
+      213: 8119786063929838344
+    second: Skeletal Husk Death_10
+  - first:
+      213: 302774729267605279
+    second: Skeletal Husk Death_11
+  - first:
+      213: 3605522168761151583
+    second: Skeletal Husk Death_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeletal Husk Death_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 136
+        width: 35
+        height: 47
+      alignment: 9
+      pivot: {x: 0.656528, y: 0.03130563}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451bbe0d7d123ddd0800000000000000
+      internalID: -2462587360434736812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_1
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 136
+        width: 37
+        height: 47
+      alignment: 9
+      pivot: {x: 0.66998845, y: 0.041385014}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8cbce95023a7f00800000000000000
+      internalID: 1115258857447999709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_2
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 136
+        width: 44
+        height: 46
+      alignment: 9
+      pivot: {x: 0.6924258, y: 0.041921087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118a39755d1bc4480800000000000000
+      internalID: -8913554032617609199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_3
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 68
+        width: 42
+        height: 46
+      alignment: 9
+      pivot: {x: 0.7303872, y: 0.03677417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31512ee1bab438b0800000000000000
+      internalID: -5173304798574718662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_4
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 68
+        width: 43
+        height: 44
+      alignment: 9
+      pivot: {x: 0.77566105, y: 0.037689038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc8b22d72913a6d0800000000000000
+      internalID: -2980510869568648011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_6
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 68
+        width: 45
+        height: 33
+      alignment: 9
+      pivot: {x: 0.489249, y: 0.07942873}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeaf2d665303714b0800000000000000
+      internalID: -5469850216501675286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 0
+        width: 48
+        height: 11
+      alignment: 9
+      pivot: {x: 0.4346198, y: 0.17745765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8cc35babc01cfd0800000000000000
+      internalID: -2323561936702355284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_10
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 0
+        width: 47
+        height: 11
+      alignment: 9
+      pivot: {x: 0.412034, y: 0.082160264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b84b897664fa070800000000000000
+      internalID: 8119786063929838344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeletal Husk Death_12
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 47
+        height: 8
+      alignment: 9
+      pivot: {x: 0.42794248, y: 0.076661825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50fdc24f43690230800000000000000
+      internalID: 3605522168761151583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d0fd462ee133a248b49e34187002451
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skeletal Husk Death_0: -2462587360434736812
+      Skeletal Husk Death_1: 1115258857447999709
+      Skeletal Husk Death_10: 8119786063929838344
+      Skeletal Husk Death_11: 302774729267605279
+      Skeletal Husk Death_12: 3605522168761151583
+      Skeletal Husk Death_2: -8913554032617609199
+      Skeletal Husk Death_3: -5173304798574718662
+      Skeletal Husk Death_4: -2980510869568648011
+      Skeletal Husk Death_5: 1573412526741107185
+      Skeletal Husk Death_6: -5469850216501675286
+      Skeletal Husk Death_7: -6705852663802683406
+      Skeletal Husk Death_8: -2323561936702355284
+      Skeletal Husk Death_9: -4255214846586461176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,193 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+using System.Collections;
+using Unity.Cinemachine;
+
+public class PlayerMovement : MonoBehaviour
+{
+    [SerializeField] float RunSpeed = 5f;
+    [SerializeField] float jumpSpeed = 5f;
+    [SerializeField] float climbSpeed = 2f;
+    [SerializeField] float dashDuration = 0.2f;
+    [SerializeField] float dashCooldown = 0.5f;
+    [SerializeField] float standardGravityScale = 2.5f;
+    [SerializeField] Vector2 deathLaunch = new Vector2 (10f,20f);
+    [SerializeField] float dashDistance = 3f;
+    Vector2 moveInput;
+    public Rigidbody2D myRigidbody;
+    BoxCollider2D FeetCollider;
+    Animator myAnimator;
+    CapsuleCollider2D BodyCollider;
+    PlayerHealth playerHealth;
+    bool canShoot = true;
+    int facingDirection = 1;
+    int jumpcount = 0;
+    public Vector3 lastCheckpointPosition;
+    public bool hasCheckpoint = false;
+    bool isDashing = false;
+    bool canDash = true;
+    bool isClimbingcheck = false;
+    public bool isInvunerable = false;
+
+    bool IsControllable => playerHealth.IsAlive && !playerHealth.IsReviving;
+
+    void Start()
+    {
+        myRigidbody = GetComponent<Rigidbody2D>();
+        myAnimator = GetComponentInChildren<Animator>();
+        FeetCollider = GetComponent<BoxCollider2D>();
+        BodyCollider = GetComponent<CapsuleCollider2D>();
+        playerHealth = GetComponent<PlayerHealth>();
+        myRigidbody.gravityScale = standardGravityScale;
+        lastCheckpointPosition = transform.position;
+        hasCheckpoint = true;
+        CinemachineBrain brain = Camera.main.GetComponent<CinemachineBrain>();
+        if (brain != null)
+        {
+            var vcam = FindFirstObjectByType<CinemachineCamera>();
+            if (vcam != null)
+            {
+                vcam.OnTargetObjectWarped(transform, transform.position - vcam.transform.position);
+            }
+        }
+    }
+
+    void Update()
+    {
+        if(!IsControllable){return;}
+        Run();
+        FlipSprite();
+        Climb();
+        UpdateAnimatorState();
+
+    }
+
+    void OnMove(InputValue value)
+    {
+        if(!IsControllable){return;}
+        moveInput = value.Get<Vector2>();
+    }
+
+    public void StopMovement()
+    {
+        moveInput = Vector2.zero;
+    }
+    void OnJump(InputValue value)
+    {
+        if(!IsControllable) {return;}
+        if(!FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground")) && jumpcount >= 1)
+        {
+            return;
+        }
+        if(value.isPressed)
+            {
+                myRigidbody.linearVelocity = new Vector2 (0f, jumpSpeed);
+                jumpcount = jumpcount + 1;
+                myAnimator.SetTrigger("Jump");
+            }
+        if(FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground")))
+        {
+            jumpcount = 0;
+        }
+    }
+
+
+    void UpdateAnimatorState()
+    {
+        bool isGrounded = FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground"));
+        myAnimator.SetBool("IsGrounded", isGrounded);
+        myAnimator.SetFloat("VerticalVelocity", myRigidbody.linearVelocity.y);
+    }
+
+
+    void Run()
+    {
+        if(isDashing == true){return;}
+
+        Vector2 playerVelocity = new Vector2 (moveInput.x * RunSpeed, myRigidbody.linearVelocity.y);
+        myRigidbody.linearVelocity = playerVelocity;
+
+        bool hasHorizontalSpeed = Mathf.Abs(myRigidbody.linearVelocity.x) > Mathf.Epsilon;
+        myAnimator.SetBool("isRunning", hasHorizontalSpeed);
+
+        if(moveInput.x > 0)
+        {
+            facingDirection = 1;
+        }
+        else if(moveInput.x < 0)
+        {
+            facingDirection = -1;
+        }
+
+
+    }
+
+    void Climb()
+    {
+        if (isDashing){return;}
+        if(!FeetCollider.IsTouchingLayers(LayerMask.GetMask("Climbing")))
+        {
+            myRigidbody.gravityScale = standardGravityScale;
+            isClimbingcheck = false;
+            return;
+        }
+        Vector2 climbVelocity = new Vector2 (myRigidbody.linearVelocity.x, moveInput.y * climbSpeed);
+        myRigidbody.linearVelocity = climbVelocity;
+        bool isClimbing = Mathf.Abs(myRigidbody.linearVelocity.y) > Mathf.Epsilon;
+        myRigidbody.gravityScale = 0;
+        isClimbingcheck = true;
+
+    }
+
+    void FlipSprite()
+    {
+        transform.localScale = new Vector2(facingDirection, 1f);
+    }
+
+    void OnSprint(InputValue value)
+    {
+        if(!IsControllable) {return;}
+
+        if(value.isPressed && canDash && !isDashing)
+        {
+            StartCoroutine(Dash());
+        }
+    }
+    IEnumerator Dash()
+    {
+        isDashing = true;
+        canDash = false;
+        myAnimator.SetBool("IsDashing", true);
+
+
+        float dashDirection = Mathf.Sign(transform.localScale.x);
+        Vector2 startPos = transform.position;
+        Vector2 targetPos = startPos + new Vector2(dashDirection * dashDistance, 0f);
+
+        float originalGravity = myRigidbody.gravityScale;
+        myRigidbody.gravityScale = 0f;
+
+        float elapsed = 0f;
+        while (elapsed < dashDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / dashDuration;
+            Vector2 newPos = Vector2.Lerp(startPos, targetPos, t);
+            myRigidbody.MovePosition(newPos);
+            yield return null;
+        }
+
+        myRigidbody.gravityScale = originalGravity;
+        isDashing = false;
+        myAnimator.SetBool("IsDashing", false);
+
+        yield return new WaitForSeconds(dashCooldown);
+        canDash = true;
+    }
+
+    public void SetPosition(float x, float y)
+    {
+        transform.position = new Vector2(x, y);
+    }
+    
+}

@@ -1,0 +1,378 @@
+fileFormatVersion: 2
+guid: 1c5c6fd873d68374f943bd00fecdb8ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1971601308112268276
+    second: Player Hoplite Attack_0
+  - first:
+      213: -5356649357554688331
+    second: Player Hoplite Attack_1
+  - first:
+      213: -8665076322702368396
+    second: Player Hoplite Attack_2
+  - first:
+      213: -207680065877025553
+    second: Player Hoplite Attack_3
+  - first:
+      213: -4354185325579518436
+    second: Player Hoplite Attack_4
+  - first:
+      213: -7811725755081321866
+    second: Player Hoplite Attack_5
+  - first:
+      213: -2694590449627823696
+    second: Player Hoplite Attack_6
+  - first:
+      213: -3604397011181956805
+    second: Player Hoplite Attack_7
+  - first:
+      213: -5812718265436926075
+    second: Player Hoplite Attack_8
+  - first:
+      213: -2800567192232069243
+    second: Player Hoplite Attack_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player Hoplite Attack_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 159
+        width: 70
+        height: 75
+      alignment: 9
+      pivot: {x: 0.22142735, y: 0.019303793}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04d5476e0773a4e0800000000000000
+      internalID: -1971601308112268276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 159
+        width: 70
+        height: 75
+      alignment: 9
+      pivot: {x: 0.26157618, y: 0.019303793}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bed0a04acb59a5b0800000000000000
+      internalID: -5356649357554688331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_2
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 159
+        width: 70
+        height: 75
+      alignment: 9
+      pivot: {x: 0.20777741, y: 0.024227295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4716da97ef67fb780800000000000000
+      internalID: -8665076322702368396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 78
+        width: 70
+        height: 76
+      alignment: 9
+      pivot: {x: 0.202419, y: 0.034485467}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e3d9e0483d293c0800000000000000
+      internalID: -4354185325579518436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 79
+        width: 70
+        height: 75
+      alignment: 9
+      pivot: {x: 0.2799905, y: 0.021034647}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6729b9560dc279390800000000000000
+      internalID: -7811725755081321866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_6
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 79
+        width: 70
+        height: 75
+      alignment: 9
+      pivot: {x: 0.28403255, y: 0.017991029}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b106ca3344ea9ad0800000000000000
+      internalID: -2694590449627823696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 70
+        height: 75
+      alignment: 9
+      pivot: {x: 0.15226899, y: 0.006813117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b311507e30c9afdc0800000000000000
+      internalID: -3604397011181956805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_8
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 70
+        height: 75
+      alignment: 9
+      pivot: {x: 0.1812173, y: 0.009247766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f0531e883155fa0800000000000000
+      internalID: -5812718265436926075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Hoplite Attack_9
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 0
+        width: 65
+        height: 75
+      alignment: 9
+      pivot: {x: 0.23843502, y: 0.0059040217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587f4690af26229d0800000000000000
+      internalID: -2800567192232069243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoplite Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 240
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce9f1829d30c6a4cbdfc9c0518efde1
+      internalID: -1699860663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hoplite Attack_0: -1699860663
+      Player Hoplite Attack_0: -1971601308112268276
+      Player Hoplite Attack_1: -5356649357554688331
+      Player Hoplite Attack_2: -8665076322702368396
+      Player Hoplite Attack_3: -207680065877025553
+      Player Hoplite Attack_4: -4354185325579518436
+      Player Hoplite Attack_5: -7811725755081321866
+      Player Hoplite Attack_6: -2694590449627823696
+      Player Hoplite Attack_7: -3604397011181956805
+      Player Hoplite Attack_8: -5812718265436926075
+      Player Hoplite Attack_9: -2800567192232069243
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
