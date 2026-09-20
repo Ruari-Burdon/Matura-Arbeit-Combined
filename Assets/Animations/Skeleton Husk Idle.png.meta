@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 762dcba68c5f03d47a8c76b489624fff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3601889967638705072
+    second: Skeleton Husk Idle_0
+  - first:
+      213: 7336112088084482183
+    second: Skeleton Husk Idle_1
+  - first:
+      213: -6944073163304840781
+    second: Skeleton Husk Idle_2
+  - first:
+      213: 2352950385418508447
+    second: Skeleton Husk Idle_3
+  - first:
+      213: 6837928703153508447
+    second: Skeleton Husk Idle_4
+  - first:
+      213: 509299241562086659
+    second: Skeleton Husk Idle_5
+  - first:
+      213: 672086842343782635
+    second: Skeleton Husk Idle_6
+  - first:
+      213: 725459696517727391
+    second: Skeleton Husk Idle_7
+  - first:
+      213: 5667668845186632597
+    second: Skeleton Husk Idle_8
+  - first:
+      213: 8481509027844507115
+    second: Skeleton Husk Idle_9
+  - first:
+      213: -2356054876050406534
+    second: Skeleton Husk Idle_10
+  - first:
+      213: 5229256070779451236
+    second: Skeleton Husk Idle_11
+  - first:
+      213: 8502938099967524530
+    second: Skeleton Husk Idle_12
+  - first:
+      213: -6344863640936374527
+    second: Skeleton Husk Idle_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 46
+      alignment: 9
+      pivot: {x: 0.68143016, y: 0.021135746}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3f52987db7cf130800000000000000
+      internalID: 3601889967638705072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 46
+      alignment: 9
+      pivot: {x: 0.70277476, y: 0.017423546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78889b2631b1fc560800000000000000
+      internalID: 7336112088084482183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 31
+        height: 46
+      alignment: 9
+      pivot: {x: 0.7258407, y: 0.017423546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b154eecf32b1af90800000000000000
+      internalID: -6944073163304840781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 31
+        height: 46
+      alignment: 9
+      pivot: {x: 0.72033226, y: 0.013711515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f981df8b8eb57a020800000000000000
+      internalID: 2352950385418508447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 96
+        width: 30
+        height: 46
+      alignment: 9
+      pivot: {x: 0.7162928, y: 0.021135746}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5099e63de335ee50800000000000000
+      internalID: 6837928703153508447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 48
+        width: 30
+        height: 47
+      alignment: 9
+      pivot: {x: 0.6992175, y: 0.031324346}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d1fa936f4611700800000000000000
+      internalID: 509299241562086659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_6
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 48
+        width: 30
+        height: 47
+      alignment: 9
+      pivot: {x: 0.70490915, y: 0.020424863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be87d181c6bb35900800000000000000
+      internalID: 672086842343782635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_7
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 48
+        width: 31
+        height: 47
+      alignment: 9
+      pivot: {x: 0.67075765, y: 0.01679173}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f944dc510c9511a00800000000000000
+      internalID: 725459696517727391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_8
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 48
+        width: 30
+        height: 47
+      alignment: 9
+      pivot: {x: 0.71060157, y: 0.027691212}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bc5ed39ca97ae40800000000000000
+      internalID: 5667668845186632597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_9
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 48
+        width: 30
+        height: 47
+      alignment: 9
+      pivot: {x: 0.6764496, y: 0.020424863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5c0fb168f54b570800000000000000
+      internalID: 8481509027844507115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 30
+        height: 46
+      alignment: 9
+      pivot: {x: 0.7162932, y: 0.017423542}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7340b9b29c9d4fd0800000000000000
+      internalID: -2356054876050406534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 31
+        height: 46
+      alignment: 9
+      pivot: {x: 0.7258409, y: 0.028559916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4673d5ac0bc029840800000000000000
+      internalID: 5229256070779451236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 31
+        height: 46
+      alignment: 9
+      pivot: {x: 0.7148241, y: 0.021135665}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bef2b3c621800670800000000000000
+      internalID: 8502938099967524530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton Husk Idle_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 46
+      alignment: 9
+      pivot: {x: 0.702775, y: 0.017423542}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f12b5922482f7a0800000000000000
+      internalID: -6344863640936374527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8948ca3bb9a28104a9105dce713663d1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Skeleton Husk Idle_0: 3601889967638705072
+      Skeleton Husk Idle_1: 7336112088084482183
+      Skeleton Husk Idle_10: -2356054876050406534
+      Skeleton Husk Idle_11: 5229256070779451236
+      Skeleton Husk Idle_12: 8502938099967524530
+      Skeleton Husk Idle_13: -6344863640936374527
+      Skeleton Husk Idle_2: -6944073163304840781
+      Skeleton Husk Idle_3: 2352950385418508447
+      Skeleton Husk Idle_4: 6837928703153508447
+      Skeleton Husk Idle_5: 509299241562086659
+      Skeleton Husk Idle_6: 672086842343782635
+      Skeleton Husk Idle_7: 725459696517727391
+      Skeleton Husk Idle_8: 5667668845186632597
+      Skeleton Husk Idle_9: 8481509027844507115
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

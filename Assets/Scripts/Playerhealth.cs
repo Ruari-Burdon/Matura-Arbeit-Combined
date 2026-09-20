@@ -36,10 +36,10 @@ public class PlayerHealth : MonoBehaviour
         CheckDeath();
     }
 
-    public void TakeHit(int damage)
+    public void TakeHit(int damage, Vector2? sourcePosition = null)
     {
         if (!IsAlive || IsReviving) return;
-        if (blockAttack != null && blockAttack.isBlocking) return;
+        if (blockAttack != null && blockAttack.BlocksAttackFrom(sourcePosition)) return;
         if (isInvulnerable) return;
 
         thorns?.TriggerThorns();
@@ -102,9 +102,10 @@ public class PlayerHealth : MonoBehaviour
         playerMovement?.StopMovement();
         yield return new WaitForSeconds(1f);
         myAnimator.SetTrigger("Recover");
-        yield return new WaitForSeconds(1.7f);
+        yield return new WaitForSeconds(1f);
         IsReviving = false;
         lives--;
         currentHealth = maxHealth / 2;
+        healthBar.SetHealth(currentHealth);
     }
 }

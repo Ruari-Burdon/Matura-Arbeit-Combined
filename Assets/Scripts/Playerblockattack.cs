@@ -7,15 +7,40 @@ public class PlayerBlockAttack : MonoBehaviour
     Animator myAnimator;
     Hitbox2D hitbox2D;
     PlayerHealth playerHealth;
+    PlayerMovement playerMovement;
 
     public bool isBlocking = false;
     int wasBlocking = 0;
+
+    [SerializeField] bool omnidirectionalBlock = false;
+
+    [SerializeField] bool requireStationaryBlock = true;
 
     void Start()
     {
         myAnimator = GetComponentInChildren<Animator>();
         hitbox2D = GetComponentInChildren<Hitbox2D>();
         playerHealth = GetComponent<PlayerHealth>();
+        playerMovement = GetComponent<PlayerMovement>();
+    }
+
+    public bool BlocksAttackFrom(Vector2? sourcePosition)
+    {
+        if (!isBlocking) return false;
+
+        if (requireStationaryBlock && playerMovement != null)
+        {
+            if (playerMovement.IsDashing) return false;
+            if (!playerMovement.IsGrounded) return false;
+            if (playerMovement.IsMovingHorizontally) return false;
+        }
+
+        if (omnidirectionalBlock) return true;
+        if (sourcePosition == null || playerMovement == null) return true;
+
+        bool attackFromRight = sourcePosition.Value.x > transform.position.x;
+        bool facingRight = playerMovement.FacingDirection > 0;
+        return attackFromRight == facingRight;
     }
 
     void OnBlock(InputValue value)

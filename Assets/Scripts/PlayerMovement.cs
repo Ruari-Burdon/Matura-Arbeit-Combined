@@ -21,6 +21,7 @@ public class PlayerMovement : MonoBehaviour
     PlayerHealth playerHealth;
     bool canShoot = true;
     int facingDirection = 1;
+    public int FacingDirection => facingDirection;
     int jumpcount = 0;
     public Vector3 lastCheckpointPosition;
     public bool hasCheckpoint = false;
@@ -30,6 +31,10 @@ public class PlayerMovement : MonoBehaviour
     public bool isInvunerable = false;
 
     bool IsControllable => playerHealth.IsAlive && !playerHealth.IsReviving;
+
+    public bool IsDashing => isDashing;
+    public bool IsGrounded => FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground", "Enemy"));
+    public bool IsMovingHorizontally => Mathf.Abs(moveInput.x) > Mathf.Epsilon;
 
     void Start()
     {
@@ -75,7 +80,7 @@ public class PlayerMovement : MonoBehaviour
     void OnJump(InputValue value)
     {
         if(!IsControllable) {return;}
-        if(!FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground")) && jumpcount >= 1)
+        if(!IsGrounded && jumpcount >= 1)
         {
             return;
         }
@@ -85,7 +90,7 @@ public class PlayerMovement : MonoBehaviour
                 jumpcount = jumpcount + 1;
                 myAnimator.SetTrigger("Jump");
             }
-        if(FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground")))
+        if(IsGrounded)
         {
             jumpcount = 0;
         }
@@ -94,8 +99,7 @@ public class PlayerMovement : MonoBehaviour
 
     void UpdateAnimatorState()
     {
-        bool isGrounded = FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground"));
-        myAnimator.SetBool("IsGrounded", isGrounded);
+        myAnimator.SetBool("IsGrounded", IsGrounded);
         myAnimator.SetFloat("VerticalVelocity", myRigidbody.linearVelocity.y);
     }
 

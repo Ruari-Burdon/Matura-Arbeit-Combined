@@ -28,7 +28,7 @@ public class EnemyHitbox : MonoBehaviour
             PlayerHealth player = other.GetComponent<PlayerHealth>();
             if (player != null)
             {
-                player.TakeHit(enemy.damage);
+                player.TakeHit(enemy.damage, enemy.transform.position);
                 Debug.Log("Enemy hit player");
             }
         }

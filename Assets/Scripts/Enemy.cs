@@ -6,8 +6,9 @@ public class Enemy : MonoBehaviour
     SpriteRenderer sr;
     Color originalColor;
     public int damage = 10;
-    float enemyHealth = 100;
+    [SerializeField] float enemyHealth = 100;
 
+    [SerializeField] string corpseLayerName = "Corpses";
     Rigidbody2D myRigidbody;
     BoxCollider2D boxCollider2D;
     Animator myAnimator;
@@ -55,11 +56,18 @@ public class Enemy : MonoBehaviour
 
         IsAlive = false;
         knockback?.CancelKnockback();
+        
 
         myRigidbody.linearVelocity = Vector2.zero;
-        myRigidbody.bodyType = RigidbodyType2D.Kinematic;
-        boxCollider2D.enabled = false;
-
+        int layerIndex = LayerMask.NameToLayer(corpseLayerName);
+        if (layerIndex != -1)
+        {
+            gameObject.layer = layerIndex;
+        }
+        else
+        {
+            Debug.LogWarning("Layer '" + corpseLayerName + "' not found");
+        }
         myAnimator.SetTrigger("Death");
     }
 }
