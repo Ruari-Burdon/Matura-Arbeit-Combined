@@ -1,0 +1,383 @@
+fileFormatVersion: 2
+guid: ba9e327a016a7de469e067f0fefa14b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -542625050574001581
+    second: Shade Wraith Move_0
+  - first:
+      213: 6966224190738693006
+    second: Shade Wraith Move_1
+  - first:
+      213: 3385915743477796211
+    second: Shade Wraith Move_2
+  - first:
+      213: -3924539276423848694
+    second: Shade Wraith Move_3
+  - first:
+      213: 7617444456236266086
+    second: Shade Wraith Move_4
+  - first:
+      213: -392481971954515440
+    second: Shade Wraith Move_5
+  - first:
+      213: 6698538835288959495
+    second: Shade Wraith Move_6
+  - first:
+      213: 3809512332791284178
+    second: Shade Wraith Move_7
+  - first:
+      213: -7677029573966138119
+    second: Shade Wraith Move_8
+  - first:
+      213: 2482275596053219349
+    second: Shade Wraith Move_9
+  - first:
+      213: 4919190818662103635
+    second: Shade Wraith Move_10
+  - first:
+      213: -7676373790005713153
+    second: Shade Wraith Move_11
+  - first:
+      213: -467988902817950572
+    second: Shade Wraith Move_12
+  - first:
+      213: -4861006900830906548
+    second: Shade Wraith Move_13
+  - first:
+      213: -7166498046050749689
+    second: Shade Wraith Move_14
+  - first:
+      213: 3906433876739275869
+    second: Shade Wraith Move_15
+  - first:
+      213: 2922562889074526871
+    second: Shade Wraith Move_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shade Wraith Move_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 119
+        width: 34
+        height: 49
+      alignment: 9
+      pivot: {x: 0.83272666, y: 0.046969354}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35aee4634653878f0800000000000000
+      internalID: -542625050574001581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 119
+        width: 34
+        height: 50
+      alignment: 9
+      pivot: {x: 0.87039363, y: 0.06029892}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b76ba2efffca060800000000000000
+      internalID: 6966224190738693006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 119
+        width: 34
+        height: 50
+      alignment: 9
+      pivot: {x: 0.8013373, y: 0.03041626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d8569ed603dfe20800000000000000
+      internalID: 3385915743477796211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 59
+        width: 33
+        height: 51
+      alignment: 9
+      pivot: {x: 0.84927714, y: 0.03962386}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d10b9325c3989c0800000000000000
+      internalID: -3924539276423848694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_5
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 59
+        width: 34
+        height: 52
+      alignment: 9
+      pivot: {x: 0.86411554, y: 0.04026758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01208e8d9bf9d8af0800000000000000
+      internalID: -392481971954515440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_7
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 60
+        width: 35
+        height: 51
+      alignment: 9
+      pivot: {x: 0.8537131, y: 0.035438612}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d18e73784b1ed430800000000000000
+      internalID: 3809512332791284178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 34
+        height: 50
+      alignment: 9
+      pivot: {x: 0.8390045, y: 0.034685165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ab7b09cf9744440800000000000000
+      internalID: 4919190818662103635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_12
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 0
+        width: 35
+        height: 49
+      alignment: 9
+      pivot: {x: 0.8415155, y: 0.029544879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49416b8829e5189f0800000000000000
+      internalID: -467988902817950572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Move_14
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 35
+        height: 48
+      alignment: 9
+      pivot: {x: 0.8659101, y: 0.041977953}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7033d913ffb7b8c90800000000000000
+      internalID: -7166498046050749689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d25d5fbb49505e340ae7430db21358e6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shade Wraith Move_0: -542625050574001581
+      Shade Wraith Move_1: 6966224190738693006
+      Shade Wraith Move_10: 4919190818662103635
+      Shade Wraith Move_11: -7676373790005713153
+      Shade Wraith Move_12: -467988902817950572
+      Shade Wraith Move_13: -4861006900830906548
+      Shade Wraith Move_14: -7166498046050749689
+      Shade Wraith Move_15: 3906433876739275869
+      Shade Wraith Move_16: 2922562889074526871
+      Shade Wraith Move_2: 3385915743477796211
+      Shade Wraith Move_3: -3924539276423848694
+      Shade Wraith Move_4: 7617444456236266086
+      Shade Wraith Move_5: -392481971954515440
+      Shade Wraith Move_6: 6698538835288959495
+      Shade Wraith Move_7: 3809512332791284178
+      Shade Wraith Move_8: -7677029573966138119
+      Shade Wraith Move_9: 2482275596053219349
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: f5e770525b0e1a04788509dad7fb5c10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7384008702379043992
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_0
+  - first:
+      213: 5039668786195967197
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_1
+  - first:
+      213: 1907058204444840597
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_2
+  - first:
+      213: -8146353654915688405
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_3
+  - first:
+      213: -7077720243076380190
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_4
+  - first:
+      213: 741933958593157946
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_5
+  - first:
+      213: 2924376286979481181
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_6
+  - first:
+      213: -3160814308284549615
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_7
+  - first:
+      213: 9112001489214596795
+    second: pixellab-The-centaur-s-muscular-human-t-1789851515498_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Centaur Idle_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 144
+        width: 73
+        height: 65
+      alignment: 9
+      pivot: {x: 0.3245639, y: 0.031072998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8812f2b57313b248b45d675fc3110f5
+      internalID: 973675853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 144
+        width: 73
+        height: 66
+      alignment: 9
+      pivot: {x: 0.3105287, y: 0.026535265}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcb2a54058f18e243a8fa9c7237fd426
+      internalID: 137976891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_2
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 144
+        width: 72
+        height: 67
+      alignment: 9
+      pivot: {x: 0.35058677, y: 0.029779008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80335108f8d15f439ad57d110b64d07
+      internalID: 1415495933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_3
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 72
+        width: 71
+        height: 68
+      alignment: 9
+      pivot: {x: 0.36652035, y: 0.04046081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e31d94fb24d83d34fbed95441652a838
+      internalID: -768688306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_4
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 72
+        width: 69
+        height: 68
+      alignment: 9
+      pivot: {x: 0.38863626, y: 0.04046081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c922b2f7297689d48ac243eb4970eaf9
+      internalID: 2143769058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_5
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 72
+        width: 70
+        height: 67
+      alignment: 9
+      pivot: {x: 0.37924936, y: 0.037424915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe6758c236bc0a48968b703509a53f1
+      internalID: 414044628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 70
+        height: 66
+      alignment: 9
+      pivot: {x: 0.37193167, y: 0.018773789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450927448ed577c4fb140d5eb59d9632
+      internalID: 1767176700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_7
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 70
+        height: 65
+      alignment: 9
+      pivot: {x: 0.342659, y: 0.027132545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63892d641968e894c9e5116a23f3f79c
+      internalID: -1547167551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Idle_8
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 69
+        height: 64
+      alignment: 9
+      pivot: {x: 0.35151473, y: 0.027748244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7345a4b4798079744b72931837658910
+      internalID: -1738986805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cec44382a842d584da1bc47f03a41ef1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Centaur Idle_0: 973675853
+      Centaur Idle_1: 137976891
+      Centaur Idle_2: 1415495933
+      Centaur Idle_3: -768688306
+      Centaur Idle_4: 2143769058
+      Centaur Idle_5: 414044628
+      Centaur Idle_6: 1767176700
+      Centaur Idle_7: -1547167551
+      Centaur Idle_8: -1738986805
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

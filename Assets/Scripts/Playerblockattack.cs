@@ -10,6 +10,7 @@ public class PlayerBlockAttack : MonoBehaviour
     PlayerMovement playerMovement;
 
     public bool isBlocking = false;
+    public bool canAttack = true;
     int wasBlocking = 0;
 
     [SerializeField] bool omnidirectionalBlock = false;
@@ -55,19 +56,24 @@ public class PlayerBlockAttack : MonoBehaviour
     void OnAttack()
     {
         if (!playerHealth.IsAlive || playerHealth.IsReviving) return;
+        if(!canAttack){return;}
         StartCoroutine(Attack());
     }
 
     IEnumerator Attack()
     {
-        if (isBlocking) wasBlocking = 1;
-        isBlocking = false;
+        if (canAttack == true)
+        {
+            if (isBlocking) wasBlocking = 1;
+            isBlocking = false;
+            canAttack = false;
+            myAnimator.SetTrigger("Attack");
+            yield return new WaitForSeconds(0.5f);
+            canAttack = true;
+            if (wasBlocking == 1) isBlocking = true;
+            wasBlocking = 0;
+        }
 
-        myAnimator.SetTrigger("Attack");
-        yield return new WaitForSeconds(0.8f);
-
-        if (wasBlocking == 1) isBlocking = true;
-        wasBlocking = 0;
     }
 
     public void EnableHitbox() => hitbox2D.EnableHitbox();

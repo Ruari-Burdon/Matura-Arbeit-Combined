@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: 8b064b5f70a416c4ea125f110e763b2e
+guid: 3d9fb1b37664a3a46ad54075f7b0dd70
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8634514351910005001
-    second: pixellab--Starting-from-this-exact-pose-1789833426111 (1)_0
+      213: 3999444559908699011
+    second: pixellab--Animate-the-centaur-raising-t-1789831577108_0
+  - first:
+      213: -6186746017925733600
+    second: pixellab--Animate-the-centaur-raising-t-1789831577108_1
+  - first:
+      213: 1391155508312967355
+    second: pixellab--Animate-the-centaur-raising-t-1789831577108_2
+  - first:
+      213: -9179126800643308846
+    second: pixellab--Animate-the-centaur-raising-t-1789831577108_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,23 +109,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pixellab--Starting-from-this-exact-pose-1789833426111 (1)_0
+      name: Centaur Shoot 1_0
       rect:
         serializedVersion: 2
         x: 15
-        y: 0
-        width: 72
-        height: 78
+        y: 80
+        width: 73
+        height: 65
       alignment: 9
-      pivot: {x: 0.5171284, y: 0.011078219}
+      pivot: {x: 0.30247205, y: 0.024213586}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 909ab913e05f3d770800000000000000
-      internalID: 8634514351910005001
+      spriteID: 1e605816dffcf944b859f9f676e4931f
+      internalID: -1282504840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Shoot 1_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 81
+        width: 74
+        height: 62
+      alignment: 9
+      pivot: {x: 0.3179611, y: 0.02261291}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a57c33d845a72d4097fb22396474006
+      internalID: 791227557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Shoot 1_2
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 81
+        width: 80
+        height: 65
+      alignment: 9
+      pivot: {x: 0.38616163, y: 0.018375691}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86aa0b035cd53f346b42b96909c675f9
+      internalID: 1176356995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Centaur Shoot 1_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1
+        width: 76
+        height: 76
+      alignment: 9
+      pivot: {x: 0.3751771, y: 0.01818363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e83b20acdf81b13409cdd27cd0e35648
+      internalID: -1554072994
       vertices: []
       indices: 
       edges: []
@@ -125,7 +200,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 08bde6d90599fa14287e9b148ccd8871
+    spriteID: dff403f644b8be94a9de6d4d4576cff0
     internalID: 0
     vertices: []
     indices: 
@@ -133,9 +208,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      pixellab--Starting-from-this-exact-pose-1789833426111 (1)_0: 8634514351910005001
+      Centaur Shoot 1_0: -1282504840
+      Centaur Shoot 1_1: 791227557
+      Centaur Shoot 1_2: 1176356995
+      Centaur Shoot 1_3: -1554072994
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

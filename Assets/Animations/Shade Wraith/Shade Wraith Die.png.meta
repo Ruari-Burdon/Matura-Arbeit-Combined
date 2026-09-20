@@ -1,0 +1,355 @@
+fileFormatVersion: 2
+guid: e38877996f8aa014d87efb32edc44d17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4509376894312708202
+    second: Shade Wraith Die_0
+  - first:
+      213: -4014362939140857896
+    second: Shade Wraith Die_1
+  - first:
+      213: 4514021758376747577
+    second: Shade Wraith Die_2
+  - first:
+      213: 4166720254453263140
+    second: Shade Wraith Die_3
+  - first:
+      213: -4068125921063137539
+    second: Shade Wraith Die_4
+  - first:
+      213: 447974065052370670
+    second: Shade Wraith Die_5
+  - first:
+      213: 5330105756205487520
+    second: Shade Wraith Die_6
+  - first:
+      213: -2857071197849681525
+    second: Shade Wraith Die_7
+  - first:
+      213: -5610724186793049110
+    second: Shade Wraith Die_8
+  - first:
+      213: -2215323603061837121
+    second: Shade Wraith Die_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shade Wraith Die_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 119
+        width: 34
+        height: 49
+      alignment: 9
+      pivot: {x: 0.83272666, y: 0.033901136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69703283b997b61c0800000000000000
+      internalID: -4509376894312708202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 119
+        width: 37
+        height: 50
+      alignment: 9
+      pivot: {x: 0.8518996, y: 0.08164368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df14050d2e1a48c0800000000000000
+      internalID: -4014362939140857896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_3
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 122
+        width: 39
+        height: 50
+      alignment: 9
+      pivot: {x: 0.84479934, y: 0.09445068}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bac15cef923d930800000000000000
+      internalID: 4166720254453263140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 74
+        width: 38
+        height: 40
+      alignment: 9
+      pivot: {x: 0.7696174, y: 0.13180351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe0975570d1b87c0800000000000000
+      internalID: -4068125921063137539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 76
+        width: 39
+        height: 42
+      alignment: 9
+      pivot: {x: 0.7243932, y: 0.18491146}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6c808e906873600800000000000000
+      internalID: 447974065052370670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_6
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 74
+        width: 33
+        height: 39
+      alignment: 9
+      pivot: {x: 0.7328519, y: 0.1333088}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a594e5f1f658f940800000000000000
+      internalID: 5330105756205487520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_7
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 10
+        width: 40
+        height: 39
+      alignment: 9
+      pivot: {x: 0.6120597, y: 0.17791362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b818b2a02e4a958d0800000000000000
+      internalID: -2857071197849681525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_8
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 9
+        width: 44
+        height: 30
+      alignment: 9
+      pivot: {x: 0.58731943, y: 0.15825485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae302893414b222b0800000000000000
+      internalID: -5610724186793049110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Die_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 14
+        width: 45
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5588762, y: 0.17463893}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2f5f89be69141e0800000000000000
+      internalID: -2215323603061837121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b1486a29e7f7b7449ab6f6acece63621
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shade Wraith Die_0: -4509376894312708202
+      Shade Wraith Die_1: -4014362939140857896
+      Shade Wraith Die_2: 4514021758376747577
+      Shade Wraith Die_3: 4166720254453263140
+      Shade Wraith Die_4: -4068125921063137539
+      Shade Wraith Die_5: 447974065052370670
+      Shade Wraith Die_6: 5330105756205487520
+      Shade Wraith Die_7: -2857071197849681525
+      Shade Wraith Die_8: -5610724186793049110
+      Shade Wraith Die_9: -2215323603061837121
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

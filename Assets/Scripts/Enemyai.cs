@@ -15,6 +15,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] bool canShoot = true;
     [SerializeField] bool canMelee = true;
     [SerializeField] float facingDeadzone = 0.2f;
+    [SerializeField] float horizontalDeadzone = 0.2f;
 
     [Header("Step-up")]
     [SerializeField] bool canStepUp = true;
@@ -24,6 +25,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] float footCheckHeight = 0.25f;
     [SerializeField] float groundCheckDistance = 0.15f;
     [SerializeField] float stepDuration = 0.12f;
+    [SerializeField] float contactStopDistance = 0.05f; 
 
     bool isSteppingUp = false;
     float lastAttackTime;
@@ -164,7 +166,6 @@ public class EnemyAI : MonoBehaviour
     public void EnableHitbox()
     {
         hitbox.EnableHitbox();
-        enemyHealth.damage = 10;
     }
 
     public void DisableHitbox()
@@ -182,16 +183,26 @@ public class EnemyAI : MonoBehaviour
         if (!enemyHealth.IsAlive) return;
         if (isSteppingUp) return;
 
-        float dirX = player.position.x - transform.position.x;
 
+        float dirX = player.position.x - transform.position.x;
         if (TryStepUp(dirX)) return;
+
+        if (PlayerAhead(dirX))
+        {
+            myAnimator.SetBool("IsMoving", false);
+            return;
+        }
 
         if (WallAhead(dirX))
         {
             myAnimator.SetBool("IsMoving", false);
             return;
         }
-
+        if (Mathf.Abs(dirX) < horizontalDeadzone) 
+        {
+            myAnimator.SetBool("IsMoving", false);
+            return;
+        }
         Vector2 direction = new Vector2(Mathf.Sign(dirX), 0f);
         transform.position += (Vector3)direction * moveSpeed * Time.deltaTime;
         myAnimator.SetBool("IsMoving", true);
@@ -217,6 +228,24 @@ public class EnemyAI : MonoBehaviour
         Vector2 origin = new Vector2(b.center.x, b.min.y + heightAboveFeet);
         Vector2 forward = new Vector2(Mathf.Sign(dirX), 0f);
         return SolidAt(origin, forward, b.extents.x + stepCheckDistance);
+    }
+
+    bool PlayerAhead(float dirX)
+    {
+        if (Mathf.Abs(dirX) < Mathf.Epsilon) return false;
+
+        Bounds b = bodyCollider.bounds;
+        Vector2 forward = new Vector2(Mathf.Sign(dirX), 0f);
+
+        RaycastHit2D[] hits = Physics2D.BoxCastAll(
+            b.center, b.size * 0.9f, 0f, forward, contactStopDistance);
+
+        foreach (RaycastHit2D h in hits)
+        {
+            if (h.collider.isTrigger) continue;
+            if (h.collider.CompareTag("Player")) return true;
+        }
+        return false;
     }
 
     bool Grounded()

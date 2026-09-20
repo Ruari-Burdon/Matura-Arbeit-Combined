@@ -180,6 +180,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
   bulletSpeed: 7.5
-  damage: 10
+  damage: 15
   lifetime: 5
   spriteAngleOffset: 225

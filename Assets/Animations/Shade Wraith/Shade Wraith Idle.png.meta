@@ -1,34 +1,58 @@
 fileFormatVersion: 2
-guid: c9fac9eb8acc1b74d85933e563ea5995
+guid: aaed70e8729de1c42bf7f4da13747f97
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3381687702908528929
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_0
+      213: -2844867430324153993
+    second: Shade Wraith Idle_0
   - first:
-      213: -3476022064900922630
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_1
+      213: -529978678316658863
+    second: Shade Wraith Idle_1
   - first:
-      213: 4351961009629015404
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_2
+      213: -386312398537372597
+    second: Shade Wraith Idle_2
   - first:
-      213: 5363899051120682199
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_3
+      213: -4813219418915987954
+    second: Shade Wraith Idle_3
   - first:
-      213: 8049391886950028599
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_4
+      213: 5284181579222845463
+    second: Shade Wraith Idle_4
   - first:
-      213: 881227711066586554
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_5
+      213: 6993513320621408412
+    second: Shade Wraith Idle_5
   - first:
-      213: 4010784191981303669
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_6
+      213: 4253951409042598081
+    second: Shade Wraith Idle_6
   - first:
-      213: -5440189336370658410
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_7
+      213: -1672982430069554882
+    second: Shade Wraith Idle_7
   - first:
-      213: 444937682829210644
-    second: pixellab-The-centaur-surges-forward-wit-1789848062943_8
+      213: 2779978302050189603
+    second: Shade Wraith Idle_8
+  - first:
+      213: 2434043165267656189
+    second: Shade Wraith Idle_9
+  - first:
+      213: -7569536872232878968
+    second: Shade Wraith Idle_10
+  - first:
+      213: -5748065026881385961
+    second: Shade Wraith Idle_11
+  - first:
+      213: -1942693697929206482
+    second: Shade Wraith Idle_12
+  - first:
+      213: 257355529832651120
+    second: Shade Wraith Idle_13
+  - first:
+      213: 1640830886111413858
+    second: Shade Wraith Idle_14
+  - first:
+      213: -5318280269254723842
+    second: Shade Wraith Idle_15
+  - first:
+      213: 9003241247674185540
+    second: Shade Wraith Idle_16
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -124,199 +148,199 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Centaur Run_0
+      name: Shade Wraith Idle_0
       rect:
         serializedVersion: 2
-        x: 27
-        y: 240
-        width: 77
-        height: 66
+        x: 23
+        y: 119
+        width: 34
+        height: 49
       alignment: 9
-      pivot: {x: 0.45071927, y: 0.040046692}
+      pivot: {x: 0.864116, y: 0.033901136}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c2159a3fe7d90564d81c06549d8977d0
-      internalID: 873610418
+      spriteID: 771537615200588d0800000000000000
+      internalID: -2844867430324153993
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_1
+      name: Shade Wraith Idle_1
       rect:
         serializedVersion: 2
-        x: 139
-        y: 240
-        width: 76
-        height: 66
+        x: 87
+        y: 119
+        width: 34
+        height: 50
       alignment: 9
-      pivot: {x: 0.4850213, y: 0.034297135}
+      pivot: {x: 0.8264488, y: 0.026147155}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6633572650562fb4db588dd4e4198864
-      internalID: -1006397532
+      spriteID: 15f8764333325a8f0800000000000000
+      internalID: -529978678316658863
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_2
+      name: Shade Wraith Idle_2
       rect:
         serializedVersion: 2
-        x: 251
-        y: 240
-        width: 75
-        height: 65
+        x: 151
+        y: 119
+        width: 34
+        height: 50
       alignment: 9
-      pivot: {x: 0.5000004, y: 0.038808264}
+      pivot: {x: 0.83900404, y: 0.013340302}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7495dbb42b7f5b546bf3885ab2b9c970
-      internalID: 197830380
+      spriteID: b4cc9d89bea83aaf0800000000000000
+      internalID: -386312398537372597
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_3
+      name: Shade Wraith Idle_3
       rect:
         serializedVersion: 2
-        x: 363
-        y: 240
-        width: 74
-        height: 66
+        x: 23
+        y: 59
+        width: 33
+        height: 51
       alignment: 9
-      pivot: {x: 0.5051278, y: 0.028547807}
+      pivot: {x: 0.82340485, y: 0.04380933}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a002c640511684640844b883cd65ea12
-      internalID: -1380676621
+      spriteID: e0e1085a072043db0800000000000000
+      internalID: -4813219418915987954
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_4
+      name: Shade Wraith Idle_5
       rect:
         serializedVersion: 2
-        x: 28
-        y: 160
-        width: 71
-        height: 67
+        x: 86
+        y: 59
+        width: 34
+        height: 52
       alignment: 9
-      pivot: {x: 0.51603353, y: 0.03558441}
+      pivot: {x: 0.8703934, y: 0.04437256}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 119f3a4ce14a5144f98a6503196dcadf
-      internalID: 1866565257
+      spriteID: c900a97df43fd0160800000000000000
+      internalID: 6993513320621408412
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_5
+      name: Shade Wraith Idle_7
       rect:
         serializedVersion: 2
-        x: 140
-        y: 160
-        width: 73
-        height: 68
+        x: 150
+        y: 61
+        width: 34
+        height: 50
       alignment: 9
-      pivot: {x: 0.5207923, y: 0.020092683}
+      pivot: {x: 0.85783833, y: 0.043223266}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7322ab151f34650489bd8d7f22f261b7
-      internalID: 1069206208
+      spriteID: e310c3cf75f58c8e0800000000000000
+      internalID: -1672982430069554882
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_6
+      name: Shade Wraith Idle_10
       rect:
         serializedVersion: 2
-        x: 251
-        y: 160
-        width: 76
-        height: 67
+        x: 22
+        y: 0
+        width: 34
+        height: 50
       alignment: 9
-      pivot: {x: 0.48002824, y: 0.018593404}
+      pivot: {x: 0.90806097, y: 0.038954105}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6bc5d639b5f185f41abfe810b065a463
-      internalID: -860929013
+      spriteID: 88c7650e15a93f690800000000000000
+      internalID: -7569536872232878968
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_7
+      name: Shade Wraith Idle_12
       rect:
         serializedVersion: 2
-        x: 363
-        y: 160
-        width: 78
-        height: 67
+        x: 86
+        y: 0
+        width: 35
+        height: 49
       alignment: 9
-      pivot: {x: 0.4659459, y: 0.029920664}
+      pivot: {x: 0.8720077, y: 0.033900943}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f83c0aca4f9bf2f4082ff21c5a6b1b4f
-      internalID: 387666026
+      spriteID: e252a83ef5a2a05e0800000000000000
+      internalID: -1942693697929206482
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Centaur Run_8
+      name: Shade Wraith Idle_14
       rect:
         serializedVersion: 2
-        x: 27
-        y: 80
-        width: 78
-        height: 66
+        x: 150
+        y: 0
+        width: 35
+        height: 48
       alignment: 9
-      pivot: {x: 0.43675652, y: 0.034297135}
+      pivot: {x: 0.8598114, y: 0.046424765}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 923dcd3ce63023243af4043fbdabed16
-      internalID: -1084724169
+      spriteID: 26609275ff665c610800000000000000
+      internalID: 1640830886111413858
       vertices: []
       indices: 
       edges: []
@@ -325,7 +349,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: e4ea81b92ea0e194fb408899fdfc084d
+    spriteID: 0f4361760c82296408897656fadfffe3
     internalID: 0
     vertices: []
     indices: 
@@ -333,19 +357,25 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Centaur Run_0: 873610418
-      Centaur Run_1: -1006397532
-      Centaur Run_2: 197830380
-      Centaur Run_3: -1380676621
-      Centaur Run_4: 1866565257
-      Centaur Run_5: 1069206208
-      Centaur Run_6: -860929013
-      Centaur Run_7: 387666026
-      Centaur Run_8: -1084724169
+      Shade Wraith Idle_0: -2844867430324153993
+      Shade Wraith Idle_1: -529978678316658863
+      Shade Wraith Idle_10: -7569536872232878968
+      Shade Wraith Idle_11: -5748065026881385961
+      Shade Wraith Idle_12: -1942693697929206482
+      Shade Wraith Idle_13: 257355529832651120
+      Shade Wraith Idle_14: 1640830886111413858
+      Shade Wraith Idle_15: -5318280269254723842
+      Shade Wraith Idle_16: 9003241247674185540
+      Shade Wraith Idle_2: -386312398537372597
+      Shade Wraith Idle_3: -4813219418915987954
+      Shade Wraith Idle_4: 5284181579222845463
+      Shade Wraith Idle_5: 6993513320621408412
+      Shade Wraith Idle_6: 4253951409042598081
+      Shade Wraith Idle_7: -1672982430069554882
+      Shade Wraith Idle_8: 2779978302050189603
+      Shade Wraith Idle_9: 2434043165267656189
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

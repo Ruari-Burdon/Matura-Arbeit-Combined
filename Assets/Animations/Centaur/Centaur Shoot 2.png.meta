@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: 8df4b9cfabc792342a2620457333487d
+guid: 8cd5bd6d8729d3045b3a6db12e5e67bc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6879301014507567227
-    second: pixellab--Starting-from-this-exact-full-1789834091210_0
-  - first:
-      213: -3966578458249960038
-    second: pixellab--Starting-from-this-exact-full-1789834091210_1
-  - first:
-      213: 5133411151576337741
-    second: pixellab--Starting-from-this-exact-full-1789834091210_2
-  - first:
-      213: -3072883644011536569
-    second: pixellab--Starting-from-this-exact-full-1789834091210_3
+      213: -5408596653396009698
+    second: pixellab--Starting-from-this-exact-pose-1789833101255 (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,89 +100,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pixellab--Starting-from-this-exact-full-1789834091210_0
+      name: pixellab--Starting-from-this-exact-pose-1789833101255 (1)_0
       rect:
         serializedVersion: 2
         x: 15
-        y: 79
-        width: 72
-        height: 79
-      alignment: 9
-      pivot: {x: 0.51054066, y: 0.034078766}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 587ca47ec20d780a0800000000000000
-      internalID: -6879301014507567227
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pixellab--Starting-from-this-exact-full-1789834091210_1
-      rect:
-        serializedVersion: 2
-        x: 21
         y: 0
-        width: 66
-        height: 79
+        width: 73
+        height: 77
       alignment: 9
-      pivot: {x: 0.4710535, y: 0.019213278}
+      pivot: {x: 0.34275728, y: 0.009656652}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a956b4678e1e3f8c0800000000000000
-      internalID: -3966578458249960038
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pixellab--Starting-from-this-exact-full-1789834091210_2
-      rect:
-        serializedVersion: 2
-        x: 110
-        y: 79
-        width: 65
-        height: 79
-      alignment: 9
-      pivot: {x: 0.47664866, y: 0.024472201}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d4d8cbf8e3a8d3740800000000000000
-      internalID: 5133411151576337741
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pixellab--Starting-from-this-exact-full-1789834091210_3
-      rect:
-        serializedVersion: 2
-        x: 197
-        y: 79
-        width: 66
-        height: 80
-      alignment: 9
-      pivot: {x: 0.48255226, y: 0.021344757}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 74f959a4b9cea55d0800000000000000
-      internalID: -3072883644011536569
+      spriteID: e1dd6fceffdc0f4b0800000000000000
+      internalID: -5408596653396009698
       vertices: []
       indices: 
       edges: []
@@ -200,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 51aa7e2c0e11ce6488b59ef145b08d9f
+    spriteID: ae973dec88232d14bbae617d3a2213f6
     internalID: 0
     vertices: []
     indices: 
@@ -210,10 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      pixellab--Starting-from-this-exact-full-1789834091210_0: -6879301014507567227
-      pixellab--Starting-from-this-exact-full-1789834091210_1: -3966578458249960038
-      pixellab--Starting-from-this-exact-full-1789834091210_2: 5133411151576337741
-      pixellab--Starting-from-this-exact-full-1789834091210_3: -3072883644011536569
+      pixellab--Starting-from-this-exact-pose-1789833101255 (1)_0: -5408596653396009698
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
