@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 0b1eb960065b7a84fa0fe691fd2c38b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6982560248422579746
+    second: Stone Golem Die_0
+  - first:
+      213: -1471945914024482347
+    second: Stone Golem Die_1
+  - first:
+      213: -6715691055811759074
+    second: Stone Golem Die_2
+  - first:
+      213: -1494849951018106526
+    second: Stone Golem Die_3
+  - first:
+      213: -203233093168646542
+    second: Stone Golem Die_4
+  - first:
+      213: 8813495639998944789
+    second: Stone Golem Die_5
+  - first:
+      213: -6720560145857632568
+    second: Stone Golem Die_6
+  - first:
+      213: -222707514372646675
+    second: Stone Golem Die_7
+  - first:
+      213: -181464485304728973
+    second: Stone Golem Die_8
+  - first:
+      213: 467749350950422644
+    second: Stone Golem Die_9
+  - first:
+      213: 6416319519317961354
+    second: Stone Golem Die_10
+  - first:
+      213: 8850869719295325223
+    second: Stone Golem Die_11
+  - first:
+      213: -4760628744329046111
+    second: Stone Golem Die_12
+  - first:
+      213: -7072683208550648538
+    second: Stone Golem Die_13
+  - first:
+      213: 7834933850876012413
+    second: Stone Golem Die_14
+  - first:
+      213: 2065708934050695485
+    second: Stone Golem Die_15
+  - first:
+      213: -4611189865747071413
+    second: Stone Golem Die_16
+  - first:
+      213: 2445230899259697234
+    second: Stone Golem Die_17
+  - first:
+      213: 7603398175319552794
+    second: Stone Golem Die_18
+  - first:
+      213: -3190373459109998965
+    second: Stone Golem Die_19
+  - first:
+      213: -1695744544259167894
+    second: Stone Golem Die_20
+  - first:
+      213: -3730082116989457175
+    second: Stone Golem Die_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stone Golem Die_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 183
+        width: 64
+        height: 82
+      alignment: 9
+      pivot: {x: 0.49488628, y: 0.0050802464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ebdfdfc8907e060800000000000000
+      internalID: 6982560248422579746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 183
+        width: 69
+        height: 77
+      alignment: 9
+      pivot: {x: 0.50000024, y: 0.019697908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9abf96df8929be0800000000000000
+      internalID: -1471945914024482347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_2
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 183
+        width: 74
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5044234, y: 0.018163046}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e147215e0921dc2a0800000000000000
+      internalID: -6715691055811759074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_3
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 91
+        width: 76
+        height: 67
+      alignment: 9
+      pivot: {x: 0.50861305, y: 0.011513895}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2614e0db3e9314be0800000000000000
+      internalID: -1494849951018106526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 91
+        width: 74
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5265369, y: 0.019629324}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276341b1498fd2df0800000000000000
+      internalID: -203233093168646542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_7
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 91
+        width: 79
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5082861, y: 0.017392304}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8120512b8c8ecf0800000000000000
+      internalID: -222707514372646675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_18
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 86
+        height: 53
+      alignment: 9
+      pivot: {x: 0.50761133, y: 0.024509227}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1376cd1b52b48960800000000000000
+      internalID: 7603398175319552794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_19
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 105
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.027253699}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e0ae40e3489b3d0800000000000000
+      internalID: -3190373459109998965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Die_21
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 0
+        width: 113
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5028967, y: 0.027253607}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec6ec1d3161c3cc0800000000000000
+      internalID: -3730082116989457175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b344098e3e56dec4c95d6a1381e4e490
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Stone Golem Die_0: 6982560248422579746
+      Stone Golem Die_1: -1471945914024482347
+      Stone Golem Die_10: 6416319519317961354
+      Stone Golem Die_11: 8850869719295325223
+      Stone Golem Die_12: -4760628744329046111
+      Stone Golem Die_13: -7072683208550648538
+      Stone Golem Die_14: 7834933850876012413
+      Stone Golem Die_15: 2065708934050695485
+      Stone Golem Die_16: -4611189865747071413
+      Stone Golem Die_17: 2445230899259697234
+      Stone Golem Die_18: 7603398175319552794
+      Stone Golem Die_19: -3190373459109998965
+      Stone Golem Die_2: -6715691055811759074
+      Stone Golem Die_20: -1695744544259167894
+      Stone Golem Die_21: -3730082116989457175
+      Stone Golem Die_3: -1494849951018106526
+      Stone Golem Die_4: -203233093168646542
+      Stone Golem Die_5: 8813495639998944789
+      Stone Golem Die_6: -6720560145857632568
+      Stone Golem Die_7: -222707514372646675
+      Stone Golem Die_8: -181464485304728973
+      Stone Golem Die_9: 467749350950422644
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

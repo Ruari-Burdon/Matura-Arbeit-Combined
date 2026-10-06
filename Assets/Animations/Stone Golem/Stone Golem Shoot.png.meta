@@ -1,0 +1,519 @@
+fileFormatVersion: 2
+guid: 98f4810e7765c8444a810af392248233
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1528841143676528614
+    second: Stone Golem Shoot_0
+  - first:
+      213: -448981497988694321
+    second: Stone Golem Shoot_1
+  - first:
+      213: -3930442942880082027
+    second: Stone Golem Shoot_2
+  - first:
+      213: -2718422256925991107
+    second: Stone Golem Shoot_3
+  - first:
+      213: -1489474573355709698
+    second: Stone Golem Shoot_4
+  - first:
+      213: -5990102326381794911
+    second: Stone Golem Shoot_5
+  - first:
+      213: -308694697169661552
+    second: Stone Golem Shoot_6
+  - first:
+      213: -4575638591524018821
+    second: Stone Golem Shoot_7
+  - first:
+      213: 7947143346714944782
+    second: Stone Golem Shoot_8
+  - first:
+      213: 8787893413397506797
+    second: Stone Golem Shoot_9
+  - first:
+      213: -5739257073507401063
+    second: Stone Golem Shoot_10
+  - first:
+      213: 1622985587887158128
+    second: Stone Golem Shoot_11
+  - first:
+      213: 713831382541163907
+    second: Stone Golem Shoot_12
+  - first:
+      213: -746507483665582732
+    second: Stone Golem Shoot_13
+  - first:
+      213: 1486955801797983408
+    second: Stone Golem Shoot_14
+  - first:
+      213: 3833643411635455425
+    second: Stone Golem Shoot_15
+  - first:
+      213: 809290622854540476
+    second: Stone Golem Shoot_16
+  - first:
+      213: -5609828233226408717
+    second: Stone Golem Shoot_17
+  - first:
+      213: 8743633115792000794
+    second: Stone Golem Shoot_18
+  - first:
+      213: 6250423431426386617
+    second: Stone Golem Shoot_19
+  - first:
+      213: -7460672273696748895
+    second: Stone Golem Shoot_20
+  - first:
+      213: -3503739997251878352
+    second: Stone Golem Shoot_21
+  - first:
+      213: -1015656300717819780
+    second: Stone Golem Shoot_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stone Golem Shoot_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 264
+        width: 62
+        height: 80
+      alignment: 9
+      pivot: {x: 0.51468045, y: 0.006254196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a189829741778cae0800000000000000
+      internalID: -1528841143676528614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_1
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 265
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.4925472, y: 0.0024425506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce39a5d4b5e4c9f0800000000000000
+      internalID: -448981497988694321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_2
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 264
+        width: 92
+        height: 78
+      alignment: 9
+      pivot: {x: 0.43396196, y: 0.0013251671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59711b3c7f24479c0800000000000000
+      internalID: -3930442942880082027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_3
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 264
+        width: 98
+        height: 78
+      alignment: 9
+      pivot: {x: 0.39460784, y: 0.009287908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f19623c59364ad0800000000000000
+      internalID: -2718422256925991107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_4
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 264
+        width: 97
+        height: 80
+      alignment: 9
+      pivot: {x: 0.32462522, y: 0.029150391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa082164c2545be0800000000000000
+      internalID: -1489474573355709698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_5
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 140
+        width: 104
+        height: 79
+      alignment: 9
+      pivot: {x: 0.34811306, y: 0.000118786775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9a5cbcba1eedca0800000000000000
+      internalID: -5990102326381794911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_6
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 140
+        width: 104
+        height: 80
+      alignment: 9
+      pivot: {x: 0.8271411, y: 0.0063669207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091d727fecb47bbf0800000000000000
+      internalID: -308694697169661552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_10
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 198
+        width: 32
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99281fa79101a50b0800000000000000
+      internalID: -5739257073507401063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 140
+        width: 75
+        height: 80
+      alignment: 9
+      pivot: {x: 0.77542156, y: -0.0012273788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073b7911bc0068610800000000000000
+      internalID: 1622985587887158128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_12
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 140
+        width: 75
+        height: 80
+      alignment: 9
+      pivot: {x: 0.7997233, y: 0.01396141}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d54e14cd908e900800000000000000
+      internalID: 713831382541163907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_19
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 16
+        width: 53
+        height: 83
+      alignment: 9
+      pivot: {x: 0.5114631, y: 0.009569674}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baa2f5aef6fdb650800000000000000
+      internalID: 6250423431426386617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_20
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 16
+        width: 63
+        height: 84
+      alignment: 9
+      pivot: {x: 0.49999952, y: 0.008175532}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa03bc681e567890800000000000000
+      internalID: -7460672273696748895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_21
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 16
+        width: 66
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.015408243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032497e3907306fc0800000000000000
+      internalID: -3503739997251878352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Shoot_22
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 16
+        width: 65
+        height: 79
+      alignment: 9
+      pivot: {x: 0.49999905, y: 0.0078091198}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78b3d5c9f9a7e1f0800000000000000
+      internalID: -1015656300717819780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d515410eb4d7594ebc87e47c06eb66d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Stone Golem Shoot_0: -1528841143676528614
+      Stone Golem Shoot_1: -448981497988694321
+      Stone Golem Shoot_10: -5739257073507401063
+      Stone Golem Shoot_11: 1622985587887158128
+      Stone Golem Shoot_12: 713831382541163907
+      Stone Golem Shoot_13: -746507483665582732
+      Stone Golem Shoot_14: 1486955801797983408
+      Stone Golem Shoot_15: 3833643411635455425
+      Stone Golem Shoot_16: 809290622854540476
+      Stone Golem Shoot_17: -5609828233226408717
+      Stone Golem Shoot_18: 8743633115792000794
+      Stone Golem Shoot_19: 6250423431426386617
+      Stone Golem Shoot_2: -3930442942880082027
+      Stone Golem Shoot_20: -7460672273696748895
+      Stone Golem Shoot_21: -3503739997251878352
+      Stone Golem Shoot_22: -1015656300717819780
+      Stone Golem Shoot_3: -2718422256925991107
+      Stone Golem Shoot_4: -1489474573355709698
+      Stone Golem Shoot_5: -5990102326381794911
+      Stone Golem Shoot_6: -308694697169661552
+      Stone Golem Shoot_7: -4575638591524018821
+      Stone Golem Shoot_8: 7947143346714944782
+      Stone Golem Shoot_9: 8787893413397506797
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

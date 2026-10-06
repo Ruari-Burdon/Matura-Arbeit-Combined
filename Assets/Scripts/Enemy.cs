@@ -6,7 +6,8 @@ public class Enemy : MonoBehaviour
     SpriteRenderer sr;
     Color originalColor;
     public int damage = 10;
-    [SerializeField] float enemyHealth = 100;
+    [SerializeField] int enemyHealth = 100;
+    [SerializeField] private string enemyID;
 
     [SerializeField] string corpseLayerName = "Corpses";
     Rigidbody2D myRigidbody;
@@ -14,9 +15,24 @@ public class Enemy : MonoBehaviour
     Animator myAnimator;
     EnemyKnockback knockback;
 
+    public string GetID() 
+    
+    {
+        return enemyID; 
+    }
+    public int GetHealth()
+    {
+        return enemyHealth;
+    }
+    public void SetHealth(int value)
+
+    {
+        enemyHealth = value;
+    }
+
     public bool IsAlive { get; private set; } = true;
 
-    void Start()
+    void Awake()
     {
         sr = GetComponent<SpriteRenderer>();
         originalColor = sr.color;
@@ -50,11 +66,13 @@ public class Enemy : MonoBehaviour
         }
     }
 
-    public void Die()
+    public void Die(bool instant = false)
     {
         if (!IsAlive) return;
 
         IsAlive = false;
+        SaveSystem saveSystem = FindFirstObjectByType<SaveSystem>();
+        if (saveSystem != null) saveSystem.AddDeadEnemy(enemyID);
         knockback?.CancelKnockback();
         
 
@@ -69,5 +87,14 @@ public class Enemy : MonoBehaviour
             Debug.LogWarning("Layer '" + corpseLayerName + "' not found");
         }
         myAnimator.SetTrigger("Death");
+        if (instant)
+        {
+            myAnimator.Update(0f);
+            AnimatorStateInfo state = myAnimator.IsInTransition(0)
+                ? myAnimator.GetNextAnimatorStateInfo(0)
+                : myAnimator.GetCurrentAnimatorStateInfo(0);
+            myAnimator.Play(state.fullPathHash, 0, 1f);
+        }
+
     }
 }

@@ -16,6 +16,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] bool canMelee = true;
     [SerializeField] float facingDeadzone = 0.2f;
     [SerializeField] float horizontalDeadzone = 0.2f;
+    [SerializeField] float shootTime = 0.65f;
 
     [Header("Step-up")]
     [SerializeField] bool canStepUp = true;
@@ -26,6 +27,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] float groundCheckDistance = 0.15f;
     [SerializeField] float stepDuration = 0.12f;
     [SerializeField] float contactStopDistance = 0.05f; 
+
 
     bool isSteppingUp = false;
     float lastAttackTime;
@@ -151,7 +153,7 @@ public class EnemyAI : MonoBehaviour
 
     IEnumerator Shoot()
     {
-        yield return new WaitForSeconds(0.65f);
+        yield return new WaitForSeconds(shootTime);
         if (!enemyHealth.IsAlive || (knockback != null && knockback.IsActive)) yield break;
         GameObject bullet = Instantiate(Bullet, Gun.position, Quaternion.identity);
         Vector2 dir = (player.position - Gun.position);

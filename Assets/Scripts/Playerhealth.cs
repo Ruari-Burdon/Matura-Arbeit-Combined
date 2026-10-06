@@ -8,7 +8,7 @@ public class PlayerHealth : MonoBehaviour
 
     public int maxHealth = 100;
     public int currentHealth;
-    int lives = 1;
+    public int lives = 1;
     [SerializeField] bool reviveEnabled = true;
 
     public bool IsAlive { get; private set; } = true;
@@ -20,14 +20,39 @@ public class PlayerHealth : MonoBehaviour
     PlayerMovement playerMovement;
     ThornsAbility thorns;
 
+    
+    public int GetHealth()
+    {
+        return currentHealth;
+    }
+    public void SetHealth(int value)
+
+    {
+        currentHealth = value;
+    }
+
+    public int GetLives()
+    {
+        return lives;
+    }
+
+    public void SetLives(int value)
+    {
+        lives = value;
+    }
+
+    void Awake()
+    {
+        currentHealth = maxHealth;
+    }
     void Start()
     {
         myAnimator = GetComponentInChildren<Animator>();
         blockAttack = GetComponent<PlayerBlockAttack>();
         playerMovement = GetComponent<PlayerMovement>();
         thorns = GetComponent<ThornsAbility>();
-        currentHealth = maxHealth;
         healthBar.SetMaxHealth(maxHealth);
+        healthBar.SetHealth(currentHealth);
     }
 
     void Update()
@@ -108,4 +133,5 @@ public class PlayerHealth : MonoBehaviour
         currentHealth = maxHealth / 2;
         healthBar.SetHealth(currentHealth);
     }
+
 }

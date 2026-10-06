@@ -7,7 +7,7 @@ public class EnemyKnockback : MonoBehaviour
     [SerializeField] float knockbackDistance = 5f;
     [SerializeField] float knockbackSpeed = 20f;
     [SerializeField] float maxKnockbackDuration = 2f;
-
+    float originalGravity;
     public bool CanBeKnockedBack => canBeKnockedBack;
     public bool IsActive { get; private set; } = false;
 
@@ -30,6 +30,8 @@ public class EnemyKnockback : MonoBehaviour
     public void CancelKnockback()
     {
         StopAllCoroutines();
+
+        if (IsActive) myRigidbody.gravityScale = originalGravity;
         IsActive = false;
     }
 
@@ -40,7 +42,7 @@ public class EnemyKnockback : MonoBehaviour
         float sign = transform.position.x >= player.position.x ? 1f : -1f;
         Vector2 direction = new Vector2(sign, 0f);
 
-        float originalGravity = myRigidbody.gravityScale;
+        originalGravity = myRigidbody.gravityScale;
         myRigidbody.gravityScale = 0f;
         myRigidbody.linearVelocity = Vector2.zero;
 

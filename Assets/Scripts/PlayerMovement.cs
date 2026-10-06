@@ -36,6 +36,11 @@ public class PlayerMovement : MonoBehaviour
     public bool IsGrounded => FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground", "Enemy"));
     public bool IsMovingHorizontally => Mathf.Abs(moveInput.x) > Mathf.Epsilon;
 
+
+    public Vector2 GetPosition() 
+    { return transform.position; }
+    public void SetPosition(Vector2 pos) 
+    { transform.position = pos; }
     void Start()
     {
         myRigidbody = GetComponent<Rigidbody2D>();
@@ -189,9 +194,5 @@ public class PlayerMovement : MonoBehaviour
         canDash = true;
     }
 
-    public void SetPosition(float x, float y)
-    {
-        transform.position = new Vector2(x, y);
-    }
     
 }

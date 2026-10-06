@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 7c9601dc32271b04dade97aa94124150
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -899676051444237332
+    second: Stone Golem Idle_0
+  - first:
+      213: -1707162089808985906
+    second: Stone Golem Idle_1
+  - first:
+      213: 1172249349081749684
+    second: Stone Golem Idle_2
+  - first:
+      213: -6694777886553028531
+    second: Stone Golem Idle_3
+  - first:
+      213: -3153215441188566127
+    second: Stone Golem Idle_4
+  - first:
+      213: -4172286605186379092
+    second: Stone Golem Idle_5
+  - first:
+      213: 5782852555657751175
+    second: Stone Golem Idle_6
+  - first:
+      213: 7792851257465991578
+    second: Stone Golem Idle_7
+  - first:
+      213: 1757454281827928930
+    second: Stone Golem Idle_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stone Golem Idle_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 176
+        width: 62
+        height: 80
+      alignment: 9
+      pivot: {x: 0.48485214, y: 0.022589874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb7dbcd565b383f0800000000000000
+      internalID: -899676051444237332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 176
+        width: 64
+        height: 80
+      alignment: 9
+      pivot: {x: 0.4951086, y: 0.018676758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec00ceecf11fe48e0800000000000000
+      internalID: -1707162089808985906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 176
+        width: 67
+        height: 82
+      alignment: 9
+      pivot: {x: 0.490655, y: 0.018962953}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b85338729aa44010800000000000000
+      internalID: 1172249349081749684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 88
+        width: 70
+        height: 83
+      alignment: 9
+      pivot: {x: 0.50447214, y: 0.024758488}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48cddd8bfe5713a0800000000000000
+      internalID: -6694777886553028531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_4
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 88
+        width: 71
+        height: 85
+      alignment: 9
+      pivot: {x: 0.522046, y: 0.013842683}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bcdaf33478d34d0800000000000000
+      internalID: -3153215441188566127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_5
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 88
+        width: 70
+        height: 86
+      alignment: 9
+      pivot: {x: 0.5357779, y: 0.023135873}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2deb4307f0916c0800000000000000
+      internalID: -4172286605186379092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 68
+        height: 86
+      alignment: 9
+      pivot: {x: 0.555245, y: 0.019495493}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78aa070b2c1d04050800000000000000
+      internalID: 5782852555657751175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 67
+        height: 85
+      alignment: 9
+      pivot: {x: 0.56074214, y: 0.0064766696}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9177bc2ee4c52c60800000000000000
+      internalID: 7792851257465991578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stone Golem Idle_8
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 0
+        width: 66
+        height: 84
+      alignment: 9
+      pivot: {x: 0.52371657, y: 0.015508781}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bc751ab5bb36810800000000000000
+      internalID: 1757454281827928930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9debdde82f0ac124f88fcaa0ba60e60a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Stone Golem Idle_0: -899676051444237332
+      Stone Golem Idle_1: -1707162089808985906
+      Stone Golem Idle_2: 1172249349081749684
+      Stone Golem Idle_3: -6694777886553028531
+      Stone Golem Idle_4: -3153215441188566127
+      Stone Golem Idle_5: -4172286605186379092
+      Stone Golem Idle_6: 5782852555657751175
+      Stone Golem Idle_7: 7792851257465991578
+      Stone Golem Idle_8: 1757454281827928930
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
