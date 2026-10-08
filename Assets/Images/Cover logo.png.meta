@@ -1,0 +1,1171 @@
+fileFormatVersion: 2
+guid: 468f96df5ca439c4d961c0561a310e99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2440644498554604044
+    second: Cover logo_0
+  - first:
+      213: -6507968371510898355
+    second: Cover logo_1
+  - first:
+      213: -7895769957570709706
+    second: Cover logo_2
+  - first:
+      213: -4672931064100611545
+    second: Cover logo_3
+  - first:
+      213: 5130375182496309715
+    second: Cover logo_4
+  - first:
+      213: 3990416268348740770
+    second: Cover logo_5
+  - first:
+      213: -9111729097220870644
+    second: Cover logo_6
+  - first:
+      213: 5496499014367224665
+    second: Cover logo_7
+  - first:
+      213: 7978886784810610628
+    second: Cover logo_8
+  - first:
+      213: -4041565904158611218
+    second: Cover logo_9
+  - first:
+      213: -8470108823024436802
+    second: Cover logo_10
+  - first:
+      213: 8184030151111243665
+    second: Cover logo_11
+  - first:
+      213: 115232367864201975
+    second: Cover logo_12
+  - first:
+      213: -6245063535633807474
+    second: Cover logo_13
+  - first:
+      213: -3342617617029617714
+    second: Cover logo_14
+  - first:
+      213: -4028951863144049960
+    second: Cover logo_15
+  - first:
+      213: -2467947578561230702
+    second: Cover logo_16
+  - first:
+      213: 4469010754230580279
+    second: Cover logo_17
+  - first:
+      213: -6623985092657227857
+    second: Cover logo_18
+  - first:
+      213: -6136215432327681948
+    second: Cover logo_19
+  - first:
+      213: 9017032670855182689
+    second: Cover logo_20
+  - first:
+      213: 3842490257895298744
+    second: Cover logo_21
+  - first:
+      213: 6560889166543677718
+    second: Cover logo_22
+  - first:
+      213: 8510522607257612784
+    second: Cover logo_23
+  - first:
+      213: 8378940998506754800
+    second: Cover logo_24
+  - first:
+      213: -7459902745572358447
+    second: Cover logo_25
+  - first:
+      213: -935274047408714525
+    second: Cover logo_26
+  - first:
+      213: -403132113049157952
+    second: Cover logo_27
+  - first:
+      213: -4093364539138123480
+    second: Cover logo_28
+  - first:
+      213: 2067661269198073058
+    second: Cover logo_29
+  - first:
+      213: -6245357054349948801
+    second: Cover logo_30
+  - first:
+      213: 8651642606933277668
+    second: Cover logo_31
+  - first:
+      213: 8654058441484989295
+    second: Cover logo_32
+  - first:
+      213: -3437355490018408132
+    second: Cover logo_33
+  - first:
+      213: -1418554060637669450
+    second: Cover logo_34
+  - first:
+      213: -9122541169934766607
+    second: Cover logo_35
+  - first:
+      213: 1983127919411929304
+    second: Cover logo_36
+  - first:
+      213: -5312746677592767364
+    second: Cover logo_37
+  - first:
+      213: -4586865661975708894
+    second: Cover logo_38
+  - first:
+      213: 526519287390913403
+    second: Cover logo_39
+  - first:
+      213: 5411560617103049500
+    second: Cover logo_40
+  - first:
+      213: -8994115007771933853
+    second: Cover logo_41
+  - first:
+      213: -4701412937411918840
+    second: Cover logo_42
+  - first:
+      213: 2098678766075897222
+    second: Cover logo_43
+  - first:
+      213: -8215046070690285990
+    second: Cover logo_44
+  - first:
+      213: 4986187641628722502
+    second: Cover logo_45
+  - first:
+      213: 1654053896190051630
+    second: Cover logo_46
+  - first:
+      213: 7320299921883356421
+    second: Cover logo_47
+  - first:
+      213: 8936542803082344423
+    second: Cover logo_48
+  - first:
+      213: -6769600044983575972
+    second: Cover logo_49
+  - first:
+      213: -502995900188867598
+    second: Cover logo_50
+  - first:
+      213: -9168988761582961845
+    second: Cover logo_51
+  - first:
+      213: 4435491718659016961
+    second: Cover logo_52
+  - first:
+      213: 655575634396171002
+    second: Cover logo_53
+  - first:
+      213: 8007305897386228274
+    second: Cover logo_54
+  - first:
+      213: 6420812711983605121
+    second: Cover logo_55
+  - first:
+      213: -5555959725814116666
+    second: Cover logo_56
+  - first:
+      213: -8922706757697701682
+    second: Cover logo_57
+  - first:
+      213: 2253054099272987884
+    second: Cover logo_58
+  - first:
+      213: -6663585810210696939
+    second: Cover logo_59
+  - first:
+      213: -7212161929887703433
+    second: Cover logo_60
+  - first:
+      213: -3418741985963124310
+    second: Cover logo_61
+  - first:
+      213: -5926088353002883968
+    second: Cover logo_62
+  - first:
+      213: -8753014730802880526
+    second: Cover logo_63
+  - first:
+      213: -1476617899212723032
+    second: Cover logo_64
+  - first:
+      213: 3020473470724286796
+    second: Cover logo_65
+  - first:
+      213: 7165496312946020087
+    second: Cover logo_66
+  - first:
+      213: -3661448016795766454
+    second: Cover logo_67
+  - first:
+      213: -688730575578532149
+    second: Cover logo_68
+  - first:
+      213: 6268142935944643738
+    second: Cover logo_69
+  - first:
+      213: -2559948321333226310
+    second: Cover logo_70
+  - first:
+      213: 8112185444145051938
+    second: Cover logo_71
+  - first:
+      213: -7070253787276266551
+    second: Cover logo_72
+  - first:
+      213: -6675743932372958770
+    second: Cover logo_73
+  - first:
+      213: -7009987998730357495
+    second: Cover logo_74
+  - first:
+      213: -8045448328378642666
+    second: Cover logo_75
+  - first:
+      213: 8443573938580849256
+    second: Cover logo_76
+  - first:
+      213: -2609850690020272570
+    second: Cover logo_77
+  - first:
+      213: -522628067028618224
+    second: Cover logo_78
+  - first:
+      213: -3239567594905932559
+    second: Cover logo_79
+  - first:
+      213: -2098629178014074732
+    second: Cover logo_80
+  - first:
+      213: 3102609256344062349
+    second: Cover logo_81
+  - first:
+      213: 3881937985841660995
+    second: Cover logo_82
+  - first:
+      213: -8615366595917528025
+    second: Cover logo_83
+  - first:
+      213: -869694575206866238
+    second: Cover logo_84
+  - first:
+      213: 8016728363813537452
+    second: Cover logo_85
+  - first:
+      213: 5877519873152293521
+    second: Cover logo_86
+  - first:
+      213: -1335723541240256481
+    second: Cover logo_87
+  - first:
+      213: -1331797803995852306
+    second: Cover logo_88
+  - first:
+      213: 5609798345677727929
+    second: Cover logo_89
+  - first:
+      213: -2374366221223751090
+    second: Cover logo_90
+  - first:
+      213: 4700135744227227692
+    second: Cover logo_91
+  - first:
+      213: -6846738962870011304
+    second: Cover logo_92
+  - first:
+      213: -2956278629049377691
+    second: Cover logo_93
+  - first:
+      213: -6723834734653184651
+    second: Cover logo_94
+  - first:
+      213: -5496221279161183064
+    second: Cover logo_95
+  - first:
+      213: 2076309554032705402
+    second: Cover logo_96
+  - first:
+      213: -5325269045895714412
+    second: Cover logo_97
+  - first:
+      213: -2911207556568679442
+    second: Cover logo_98
+  - first:
+      213: -2262862484685393568
+    second: Cover logo_99
+  - first:
+      213: -3030453418806940551
+    second: Cover logo_100
+  - first:
+      213: -2771324266985816128
+    second: Cover logo_101
+  - first:
+      213: -6843360406750247120
+    second: Cover logo_102
+  - first:
+      213: -4556073412440617217
+    second: Cover logo_103
+  - first:
+      213: 2153887240765830395
+    second: Cover logo_104
+  - first:
+      213: -1299344611790380307
+    second: Cover logo_105
+  - first:
+      213: -1999383857164413694
+    second: Cover logo_106
+  - first:
+      213: -7787894125121557390
+    second: Cover logo_107
+  - first:
+      213: -6780277891529301176
+    second: Cover logo_108
+  - first:
+      213: 3507711578607159042
+    second: Cover logo_109
+  - first:
+      213: 3314610472313531158
+    second: Cover logo_110
+  - first:
+      213: 6256399230781204670
+    second: Cover logo_111
+  - first:
+      213: -2614680519296441347
+    second: Cover logo_112
+  - first:
+      213: -4964852346069018505
+    second: Cover logo_113
+  - first:
+      213: 8038720242346910995
+    second: Cover logo_114
+  - first:
+      213: 3633880514576454117
+    second: Cover logo_115
+  - first:
+      213: -36721546012538127
+    second: Cover logo_116
+  - first:
+      213: -5883563032089297624
+    second: Cover logo_117
+  - first:
+      213: -6222155567900267040
+    second: Cover logo_118
+  - first:
+      213: -8176284647095202975
+    second: Cover logo_119
+  - first:
+      213: -2579055884963660522
+    second: Cover logo_120
+  - first:
+      213: 1405384911083195719
+    second: Cover logo_121
+  - first:
+      213: 4898499869509987757
+    second: Cover logo_122
+  - first:
+      213: -7246373528583568883
+    second: Cover logo_123
+  - first:
+      213: 9116818957005750894
+    second: Cover logo_124
+  - first:
+      213: 8677328236551483951
+    second: Cover logo_125
+  - first:
+      213: -2728101424988051244
+    second: Cover logo_126
+  - first:
+      213: -7607262207889883439
+    second: Cover logo_127
+  - first:
+      213: -2157859146268063018
+    second: Cover logo_128
+  - first:
+      213: -4568643967905875904
+    second: Cover logo_129
+  - first:
+      213: -7193648021212429740
+    second: Cover logo_130
+  - first:
+      213: -6416654083160821397
+    second: Cover logo_131
+  - first:
+      213: 5331903453813472352
+    second: Cover logo_132
+  - first:
+      213: 5963829239062734234
+    second: Cover logo_133
+  - first:
+      213: -3429916925549003918
+    second: Cover logo_134
+  - first:
+      213: -8389513212532558168
+    second: Cover logo_135
+  - first:
+      213: 5104673262570780787
+    second: Cover logo_136
+  - first:
+      213: -7097834924262266612
+    second: Cover logo_137
+  - first:
+      213: -158026059095546187
+    second: Cover logo_138
+  - first:
+      213: 2916854895958000979
+    second: Cover logo_139
+  - first:
+      213: -9077126856306089263
+    second: Cover logo_140
+  - first:
+      213: 1441688305059860080
+    second: Cover logo_141
+  - first:
+      213: -6689717257226342782
+    second: Cover logo_142
+  - first:
+      213: 8467109659998042666
+    second: Cover logo_143
+  - first:
+      213: 7572841144342186439
+    second: Cover logo_144
+  - first:
+      213: -7522851208922653547
+    second: Cover logo_145
+  - first:
+      213: -1234027178470057983
+    second: Cover logo_146
+  - first:
+      213: 1068174333517465787
+    second: Cover logo_147
+  - first:
+      213: 2129202600306477712
+    second: Cover logo_148
+  - first:
+      213: -5099767342606720950
+    second: Cover logo_149
+  - first:
+      213: -2516559939101501917
+    second: Cover logo_150
+  - first:
+      213: 6725865029719630576
+    second: Cover logo_151
+  - first:
+      213: -4327450096424649019
+    second: Cover logo_152
+  - first:
+      213: 6064774017554236456
+    second: Cover logo_153
+  - first:
+      213: 7030325102436442022
+    second: Cover logo_154
+  - first:
+      213: -8944122759159924801
+    second: Cover logo_155
+  - first:
+      213: -6551535871796584312
+    second: Cover logo_156
+  - first:
+      213: -8361672408686101321
+    second: Cover logo_157
+  - first:
+      213: 690981646761518387
+    second: Cover logo_158
+  - first:
+      213: 8644877059596490357
+    second: Cover logo_159
+  - first:
+      213: -3465480512845380640
+    second: Cover logo_160
+  - first:
+      213: 5496352130968486467
+    second: Cover logo_161
+  - first:
+      213: -1060490790491958696
+    second: Cover logo_162
+  - first:
+      213: 3371282087940436449
+    second: Cover logo_163
+  - first:
+      213: -6331728745089659924
+    second: Cover logo_164
+  - first:
+      213: 1503086657983932787
+    second: Cover logo_165
+  - first:
+      213: -7101870119160540152
+    second: Cover logo_166
+  - first:
+      213: -7762630159864468150
+    second: Cover logo_167
+  - first:
+      213: -631234372910207465
+    second: Cover logo_168
+  - first:
+      213: -8077780254207797796
+    second: Cover logo_169
+  - first:
+      213: 3477085120672344635
+    second: Cover logo_170
+  - first:
+      213: -1330332668288891998
+    second: Cover logo_171
+  - first:
+      213: 5526245518057986077
+    second: Cover logo_172
+  - first:
+      213: -1813248562115738292
+    second: Cover logo_173
+  - first:
+      213: -5135580806623092153
+    second: Cover logo_174
+  - first:
+      213: 136046026941017208
+    second: Cover logo_175
+  - first:
+      213: -553027790603898194
+    second: Cover logo_176
+  - first:
+      213: -673154131311942347
+    second: Cover logo_177
+  - first:
+      213: -8216661636253308292
+    second: Cover logo_178
+  - first:
+      213: 7635191745018443859
+    second: Cover logo_179
+  - first:
+      213: 7930502908957912111
+    second: Cover logo_180
+  - first:
+      213: 5843288000256310396
+    second: Cover logo_181
+  - first:
+      213: 6758064494506030950
+    second: Cover logo_182
+  - first:
+      213: -3130348067927491997
+    second: Cover logo_183
+  - first:
+      213: -7613752901864144866
+    second: Cover logo_184
+  - first:
+      213: -1817830597284001560
+    second: Cover logo_185
+  - first:
+      213: -4429727836593893881
+    second: Cover logo_186
+  - first:
+      213: -8384158810014588323
+    second: Cover logo_187
+  - first:
+      213: -6763101374411069695
+    second: Cover logo_188
+  - first:
+      213: -6071954602367337786
+    second: Cover logo_189
+  - first:
+      213: 7545811046333127018
+    second: Cover logo_190
+  - first:
+      213: 1323638442748027210
+    second: Cover logo_191
+  - first:
+      213: -3175750456522649727
+    second: Cover logo_192
+  - first:
+      213: -3146624870005769884
+    second: Cover logo_193
+  - first:
+      213: 5878630062864128948
+    second: Cover logo_194
+  - first:
+      213: -7148331319369732846
+    second: Cover logo_195
+  - first:
+      213: -264946918526662800
+    second: Cover logo_196
+  - first:
+      213: 987551702016937001
+    second: Cover logo_197
+  - first:
+      213: 3513864488186844840
+    second: Cover logo_198
+  - first:
+      213: -425802115018734111
+    second: Cover logo_199
+  - first:
+      213: 2301980468124427259
+    second: Cover logo_200
+  - first:
+      213: -7823522284518975414
+    second: Cover logo_201
+  - first:
+      213: 8509724448359431867
+    second: Cover logo_202
+  - first:
+      213: -4964493870529030700
+    second: Cover logo_203
+  - first:
+      213: 3940665026851411218
+    second: Cover logo_204
+  - first:
+      213: -2792671352096326049
+    second: Cover logo_205
+  - first:
+      213: -5411967351440764089
+    second: Cover logo_206
+  - first:
+      213: 4219462055494572825
+    second: Cover logo_207
+  - first:
+      213: -2266905935906874036
+    second: Cover logo_208
+  - first:
+      213: -6696383247705639469
+    second: Cover logo_209
+  - first:
+      213: -1193364543516991592
+    second: Cover logo_210
+  - first:
+      213: 5428080757688700660
+    second: Cover logo_211
+  - first:
+      213: 5738642240164741981
+    second: Cover logo_212
+  - first:
+      213: -6189617952559857069
+    second: Cover logo_213
+  - first:
+      213: 7886956505158200312
+    second: Cover logo_214
+  - first:
+      213: -3411344082017656783
+    second: Cover logo_215
+  - first:
+      213: -3093260177580304466
+    second: Cover logo_216
+  - first:
+      213: 1521187928904035702
+    second: Cover logo_217
+  - first:
+      213: -1093723074572447208
+    second: Cover logo_218
+  - first:
+      213: -3468102038000271076
+    second: Cover logo_219
+  - first:
+      213: -5863480932573949816
+    second: Cover logo_220
+  - first:
+      213: -7900502459124005362
+    second: Cover logo_221
+  - first:
+      213: 4931643725761213471
+    second: Cover logo_222
+  - first:
+      213: 5171022369590817077
+    second: Cover logo_223
+  - first:
+      213: -6886458409119600442
+    second: Cover logo_224
+  - first:
+      213: 4399538015620484995
+    second: Cover logo_225
+  - first:
+      213: -1262328263766518066
+    second: Cover logo_226
+  - first:
+      213: 2917283068093283739
+    second: Cover logo_227
+  - first:
+      213: -6415072009369360868
+    second: Cover logo_228
+  - first:
+      213: 3123081267493623246
+    second: Cover logo_229
+  - first:
+      213: -5309613638752539413
+    second: Cover logo_230
+  - first:
+      213: -7890210264728556735
+    second: Cover logo_231
+  - first:
+      213: -485628926013114031
+    second: Cover logo_232
+  - first:
+      213: -2396296830826731261
+    second: Cover logo_233
+  - first:
+      213: -8994091328358813223
+    second: Cover logo_234
+  - first:
+      213: 8066064802591485395
+    second: Cover logo_235
+  - first:
+      213: 5106707219507132782
+    second: Cover logo_236
+  - first:
+      213: -5165864311688951462
+    second: Cover logo_237
+  - first:
+      213: 9003757333595874689
+    second: Cover logo_238
+  - first:
+      213: -3068838305736184701
+    second: Cover logo_239
+  - first:
+      213: -8848805186055543101
+    second: Cover logo_240
+  - first:
+      213: 7713533929971548263
+    second: Cover logo_241
+  - first:
+      213: 3834480084533677735
+    second: Cover logo_242
+  - first:
+      213: -1715300957817041684
+    second: Cover logo_243
+  - first:
+      213: 3526051666148962534
+    second: Cover logo_244
+  - first:
+      213: 7030451922373090088
+    second: Cover logo_245
+  - first:
+      213: -1966848984998188964
+    second: Cover logo_246
+  - first:
+      213: -4011825167089190703
+    second: Cover logo_247
+  - first:
+      213: -5000326685894395016
+    second: Cover logo_248
+  - first:
+      213: -1685780199426702186
+    second: Cover logo_249
+  - first:
+      213: 7834620626277883053
+    second: Cover logo_250
+  - first:
+      213: 7309144547682255106
+    second: Cover logo_251
+  - first:
+      213: -8726097027975393404
+    second: Cover logo_252
+  - first:
+      213: -1652584720943428358
+    second: Cover logo_253
+  - first:
+      213: 5295167527089822623
+    second: Cover logo_254
+  - first:
+      213: 8869467730063974383
+    second: Cover logo_255
+  - first:
+      213: 1263642624549950671
+    second: Cover logo_256
+  - first:
+      213: 6252289325675790769
+    second: Cover logo_257
+  - first:
+      213: 3077320428199076813
+    second: Cover logo_258
+  - first:
+      213: -6870686350487958044
+    second: Cover logo_259
+  - first:
+      213: 6659859924950665079
+    second: Cover logo_260
+  - first:
+      213: -1764340269275884580
+    second: Cover logo_261
+  - first:
+      213: -852178803064510444
+    second: Cover logo_262
+  - first:
+      213: 3376053841630675443
+    second: Cover logo_263
+  - first:
+      213: 3983249021884375367
+    second: Cover logo_264
+  - first:
+      213: 7108223654359264119
+    second: Cover logo_265
+  - first:
+      213: 5494611195559294900
+    second: Cover logo_266
+  - first:
+      213: 5087708132392994166
+    second: Cover logo_267
+  - first:
+      213: 859309425827580413
+    second: Cover logo_268
+  - first:
+      213: 4956905319671810389
+    second: Cover logo_269
+  - first:
+      213: -5549366800075596504
+    second: Cover logo_270
+  - first:
+      213: 7171786485249256956
+    second: Cover logo_271
+  - first:
+      213: 1805061395952534596
+    second: Cover logo_272
+  - first:
+      213: 6267475684678466965
+    second: Cover logo_273
+  - first:
+      213: 7102790390852251994
+    second: Cover logo_274
+  - first:
+      213: 6989671811428497099
+    second: Cover logo_275
+  - first:
+      213: -1710991245207807161
+    second: Cover logo_276
+  - first:
+      213: 1633847447633803532
+    second: Cover logo_277
+  - first:
+      213: -4123972493882272288
+    second: Cover logo_278
+  - first:
+      213: -5762614019125273617
+    second: Cover logo_279
+  - first:
+      213: -8515571412299341369
+    second: Cover logo_280
+  - first:
+      213: -1718839863814168689
+    second: Cover logo_281
+  - first:
+      213: 8541235858118047806
+    second: Cover logo_282
+  - first:
+      213: 5138191485409043529
+    second: Cover logo_283
+  - first:
+      213: 6226588521662643954
+    second: Cover logo_284
+  - first:
+      213: 3782533553836917231
+    second: Cover logo_285
+  - first:
+      213: 2016825952279267073
+    second: Cover logo_286
+  - first:
+      213: -4398030637982209298
+    second: Cover logo_287
+  - first:
+      213: -8409014079757349221
+    second: Cover logo_288
+  - first:
+      213: -5943162933422888169
+    second: Cover logo_289
+  - first:
+      213: -1474144798462747488
+    second: Cover logo_290
+  - first:
+      213: 9192271496734304778
+    second: Cover logo_291
+  - first:
+      213: 8664040077635893531
+    second: Cover logo_292
+  - first:
+      213: 2046218738769676054
+    second: Cover logo_293
+  - first:
+      213: -547113900581139260
+    second: Cover logo_294
+  - first:
+      213: -8126573098263394389
+    second: Cover logo_295
+  - first:
+      213: -5542925800944174844
+    second: Cover logo_296
+  - first:
+      213: -7817498822142129297
+    second: Cover logo_297
+  - first:
+      213: -880907663054584625
+    second: Cover logo_298
+  - first:
+      213: 3988880331889707612
+    second: Cover logo_299
+  - first:
+      213: -5688363723283700781
+    second: Cover logo_300
+  - first:
+      213: 8862757478893316575
+    second: Cover logo_301
+  - first:
+      213: 4403944557515652398
+    second: Cover logo_302
+  - first:
+      213: -11896975538632407
+    second: Cover logo_303
+  - first:
+      213: -3713032294808609869
+    second: Cover logo_304
+  - first:
+      213: 4182282611278764539
+    second: Cover logo_305
+  - first:
+      213: -4352257730451619
+    second: Cover logo_306
+  - first:
+      213: -9051390291556207403
+    second: Cover logo_307
+  - first:
+      213: 2153498725126898690
+    second: Cover logo_308
+  - first:
+      213: -4776211135310286612
+    second: Cover logo_309
+  - first:
+      213: 2973222753671176416
+    second: Cover logo_310
+  - first:
+      213: 5214899362920957982
+    second: Cover logo_311
+  - first:
+      213: 7364177831626350168
+    second: Cover logo_312
+  - first:
+      213: 2507789349672199023
+    second: Cover logo_313
+  - first:
+      213: 7988645603084147904
+    second: Cover logo_314
+  - first:
+      213: 5722552814203625772
+    second: Cover logo_315
+  - first:
+      213: -4850375326043578518
+    second: Cover logo_316
+  - first:
+      213: -5567716458061617767
+    second: Cover logo_317
+  - first:
+      213: -6795504402688084240
+    second: Cover logo_318
+  - first:
+      213: 77677124773212074
+    second: Cover logo_319
+  - first:
+      213: 131399525551545598
+    second: Cover logo_320
+  - first:
+      213: 5569272846207499419
+    second: Cover logo_321
+  - first:
+      213: 866481317135206132
+    second: Cover logo_322
+  - first:
+      213: 8099935446283139539
+    second: Cover logo_323
+  - first:
+      213: -2403561299748341852
+    second: Cover logo_324
+  - first:
+      213: -6748732960255310923
+    second: Cover logo_325
+  - first:
+      213: -2780533202478586263
+    second: Cover logo_326
+  - first:
+      213: -4898519436293856765
+    second: Cover logo_327
+  - first:
+      213: 5695743125775915285
+    second: Cover logo_328
+  - first:
+      213: 6197661218716740312
+    second: Cover logo_329
+  - first:
+      213: 8592040347195613416
+    second: Cover logo_330
+  - first:
+      213: -1850398295226942903
+    second: Cover logo_331
+  - first:
+      213: -7178907844409813022
+    second: Cover logo_332
+  - first:
+      213: 1686309077101276959
+    second: Cover logo_333
+  - first:
+      213: 2091096482724597243
+    second: Cover logo_334
+  - first:
+      213: -2381921709122741214
+    second: Cover logo_335
+  - first:
+      213: -7339689474237625786
+    second: Cover logo_336
+  - first:
+      213: 4973713970676888910
+    second: Cover logo_337
+  - first:
+      213: 1742650394666426471
+    second: Cover logo_338
+  - first:
+      213: -9002641747316921638
+    second: Cover logo_339
+  - first:
+      213: 1078771560410246902
+    second: Cover logo_340
+  - first:
+      213: -8591387171993180121
+    second: Cover logo_341
+  - first:
+      213: -871545292732103329
+    second: Cover logo_342
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cover logo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1376
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0acb578d39eed120800000000000000
+      internalID: 2440644498554604044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 820d8ee48164b6f41afea34ca634d30e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1376.0,"y":768.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Cover logo_0: 2440644498554604044
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

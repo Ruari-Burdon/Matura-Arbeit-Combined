@@ -1,0 +1,733 @@
+fileFormatVersion: 2
+guid: bc39d1cb418ec1046bfa801b93fa8e90
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5538627100400897304
+    second: Colver Title_0
+  - first:
+      213: -4345128063152967289
+    second: Colver Title_1
+  - first:
+      213: -4893793585296449148
+    second: Colver Title_2
+  - first:
+      213: 5440090676489564971
+    second: Colver Title_3
+  - first:
+      213: 2981743888682697358
+    second: Colver Title_4
+  - first:
+      213: 5051826239543693041
+    second: Colver Title_5
+  - first:
+      213: -688515371176565287
+    second: Colver Title_6
+  - first:
+      213: -6278239685743756461
+    second: Colver Title_7
+  - first:
+      213: 6300267863458422592
+    second: Colver Title_8
+  - first:
+      213: 326439084541095352
+    second: Colver Title_9
+  - first:
+      213: 8224002425471300027
+    second: Colver Title_10
+  - first:
+      213: -5485064276474187580
+    second: Colver Title_11
+  - first:
+      213: 1026895021017274950
+    second: Colver Title_12
+  - first:
+      213: 4053721162293315149
+    second: Colver Title_13
+  - first:
+      213: 3834166490321962411
+    second: Colver Title_14
+  - first:
+      213: -1031068805053900440
+    second: Colver Title_15
+  - first:
+      213: -7189941294731399086
+    second: Colver Title_16
+  - first:
+      213: -4798253867174390913
+    second: Colver Title_17
+  - first:
+      213: 5365298840293940004
+    second: Colver Title_18
+  - first:
+      213: -4862228089055839908
+    second: Colver Title_19
+  - first:
+      213: -2532897610005766243
+    second: Colver Title_20
+  - first:
+      213: -9041013435094396146
+    second: Colver Title_21
+  - first:
+      213: -5037309087439202416
+    second: Colver Title_22
+  - first:
+      213: -3449727974162750350
+    second: Colver Title_23
+  - first:
+      213: 8232160738451526468
+    second: Colver Title_24
+  - first:
+      213: 6811721726443997486
+    second: Colver Title_25
+  - first:
+      213: -1568676692111572235
+    second: Colver Title_26
+  - first:
+      213: -7424582454529319640
+    second: Colver Title_27
+  - first:
+      213: 1123828603005826511
+    second: Colver Title_28
+  - first:
+      213: 4458801990556045763
+    second: Colver Title_29
+  - first:
+      213: -6731370890507061820
+    second: Colver Title_30
+  - first:
+      213: 191779446658205430
+    second: Colver Title_31
+  - first:
+      213: -4631610751159719656
+    second: Colver Title_32
+  - first:
+      213: 3177552233723329147
+    second: Colver Title_33
+  - first:
+      213: -2495853991371205574
+    second: Colver Title_34
+  - first:
+      213: 5587870991458840742
+    second: Colver Title_35
+  - first:
+      213: -2952695086063479173
+    second: Colver Title_36
+  - first:
+      213: -3423490060090138233
+    second: Colver Title_37
+  - first:
+      213: -895467459260549131
+    second: Colver Title_38
+  - first:
+      213: 7736290775741062434
+    second: Colver Title_39
+  - first:
+      213: -5002850720676218886
+    second: Colver Title_40
+  - first:
+      213: 4368129068328342101
+    second: Colver Title_41
+  - first:
+      213: -7915943708160761727
+    second: Colver Title_42
+  - first:
+      213: 944665167452784655
+    second: Colver Title_43
+  - first:
+      213: 2162054112111247610
+    second: Colver Title_44
+  - first:
+      213: 8692136063054114153
+    second: Colver Title_45
+  - first:
+      213: 7003832914385463818
+    second: Colver Title_46
+  - first:
+      213: 2091030520846240256
+    second: Colver Title_47
+  - first:
+      213: -7288929294291874073
+    second: Colver Title_48
+  - first:
+      213: 5198501683852174095
+    second: Colver Title_49
+  - first:
+      213: 3713105629991765751
+    second: Colver Title_50
+  - first:
+      213: 3273155605404123045
+    second: Colver Title_51
+  - first:
+      213: 572334645348341276
+    second: Colver Title_52
+  - first:
+      213: 1504405116239977345
+    second: Colver Title_53
+  - first:
+      213: 1231313312968186551
+    second: Colver Title_54
+  - first:
+      213: -4196009198311982381
+    second: Colver Title_55
+  - first:
+      213: 427217645279251707
+    second: Colver Title_56
+  - first:
+      213: -7143539242274981571
+    second: Colver Title_57
+  - first:
+      213: 1304749475578952422
+    second: Colver Title_58
+  - first:
+      213: 8365719629071381014
+    second: Colver Title_59
+  - first:
+      213: 2155389412297953952
+    second: Colver Title_60
+  - first:
+      213: -1153601259365534727
+    second: Colver Title_61
+  - first:
+      213: -1262027232446334686
+    second: Colver Title_62
+  - first:
+      213: -5575591742953997789
+    second: Colver Title_63
+  - first:
+      213: 6583079830365391601
+    second: Colver Title_64
+  - first:
+      213: 79357983926034746
+    second: Colver Title_65
+  - first:
+      213: -1389426069113647400
+    second: Colver Title_66
+  - first:
+      213: -7234823791402033173
+    second: Colver Title_67
+  - first:
+      213: 2079436102001810116
+    second: Colver Title_68
+  - first:
+      213: -262653757978987358
+    second: Colver Title_69
+  - first:
+      213: -9210867128607961509
+    second: Colver Title_70
+  - first:
+      213: 81690607411936873
+    second: Colver Title_71
+  - first:
+      213: 4917875622340690845
+    second: Colver Title_72
+  - first:
+      213: 8444117537470718418
+    second: Colver Title_73
+  - first:
+      213: 8476058887467566807
+    second: Colver Title_74
+  - first:
+      213: -564582521537322253
+    second: Colver Title_75
+  - first:
+      213: -6600572731369815434
+    second: Colver Title_76
+  - first:
+      213: 6012221263886279418
+    second: Colver Title_77
+  - first:
+      213: -1978043440066152566
+    second: Colver Title_78
+  - first:
+      213: -4907307021931763372
+    second: Colver Title_79
+  - first:
+      213: -5972494916455143248
+    second: Colver Title_80
+  - first:
+      213: -1391302052332225628
+    second: Colver Title_81
+  - first:
+      213: 4926357662460179491
+    second: Colver Title_82
+  - first:
+      213: 7502148332416859516
+    second: Colver Title_83
+  - first:
+      213: -5950624350003980227
+    second: Colver Title_84
+  - first:
+      213: 6002600170530802828
+    second: Colver Title_85
+  - first:
+      213: 6316771691012228403
+    second: Colver Title_86
+  - first:
+      213: 6671151615233000283
+    second: Colver Title_87
+  - first:
+      213: -7282384372332071779
+    second: Colver Title_88
+  - first:
+      213: 3862243634415349267
+    second: Colver Title_89
+  - first:
+      213: -6603900320875657613
+    second: Colver Title_90
+  - first:
+      213: -5176404162449277716
+    second: Colver Title_91
+  - first:
+      213: -9204534942313590479
+    second: Colver Title_92
+  - first:
+      213: -9094701757344288566
+    second: Colver Title_93
+  - first:
+      213: 5941538129630451718
+    second: Colver Title_94
+  - first:
+      213: 1938244740572134791
+    second: Colver Title_95
+  - first:
+      213: -1908309684187238435
+    second: Colver Title_96
+  - first:
+      213: 4436404943384428912
+    second: Colver Title_97
+  - first:
+      213: 9120563900897309713
+    second: Colver Title_98
+  - first:
+      213: -5719390734633142481
+    second: Colver Title_99
+  - first:
+      213: 1487054284049704232
+    second: Colver Title_100
+  - first:
+      213: -4018935673917272309
+    second: Colver Title_101
+  - first:
+      213: 3800052844016003781
+    second: Colver Title_102
+  - first:
+      213: -190500353837390580
+    second: Colver Title_103
+  - first:
+      213: -6694468139976033333
+    second: Colver Title_104
+  - first:
+      213: -8694826181649200941
+    second: Colver Title_105
+  - first:
+      213: -3002156277411596925
+    second: Colver Title_106
+  - first:
+      213: 2756347918267595743
+    second: Colver Title_107
+  - first:
+      213: -7796158017546809267
+    second: Colver Title_108
+  - first:
+      213: -3259650298101522189
+    second: Colver Title_109
+  - first:
+      213: 8348166211497419473
+    second: Colver Title_110
+  - first:
+      213: 355001898929513436
+    second: Colver Title_111
+  - first:
+      213: 3161839166370121569
+    second: Colver Title_112
+  - first:
+      213: 3221439236846885784
+    second: Colver Title_113
+  - first:
+      213: 339148280772457563
+    second: Colver Title_114
+  - first:
+      213: 2446214122462578814
+    second: Colver Title_115
+  - first:
+      213: -953059155867721192
+    second: Colver Title_116
+  - first:
+      213: 9009496937894343145
+    second: Colver Title_117
+  - first:
+      213: -1132942080850629870
+    second: Colver Title_118
+  - first:
+      213: 7432862291432791378
+    second: Colver Title_119
+  - first:
+      213: 476678254660963936
+    second: Colver Title_120
+  - first:
+      213: -7182102928886109499
+    second: Colver Title_121
+  - first:
+      213: 6067861365294342173
+    second: Colver Title_122
+  - first:
+      213: 631504943233290920
+    second: Colver Title_123
+  - first:
+      213: -6884527408884168534
+    second: Colver Title_124
+  - first:
+      213: 1939691751686153878
+    second: Colver Title_125
+  - first:
+      213: 1537130270744953157
+    second: Colver Title_126
+  - first:
+      213: -5028733551980799359
+    second: Colver Title_127
+  - first:
+      213: -1661329447373118460
+    second: Colver Title_128
+  - first:
+      213: -6276973106086702981
+    second: Colver Title_129
+  - first:
+      213: -7922551780050787693
+    second: Colver Title_130
+  - first:
+      213: 7317357342405387742
+    second: Colver Title_131
+  - first:
+      213: 7361855076563794449
+    second: Colver Title_132
+  - first:
+      213: 2533078219028076496
+    second: Colver Title_133
+  - first:
+      213: -1738504115189409698
+    second: Colver Title_134
+  - first:
+      213: 4565876187503220416
+    second: Colver Title_135
+  - first:
+      213: -2666583520551382270
+    second: Colver Title_136
+  - first:
+      213: -6486228181905103772
+    second: Colver Title_137
+  - first:
+      213: 6976496715729409435
+    second: Colver Title_138
+  - first:
+      213: 2658694213371976352
+    second: Colver Title_139
+  - first:
+      213: 3760284224886199702
+    second: Colver Title_140
+  - first:
+      213: 3793524813520919303
+    second: Colver Title_141
+  - first:
+      213: 6549068189900374447
+    second: Colver Title_142
+  - first:
+      213: -3009283925941509498
+    second: Colver Title_143
+  - first:
+      213: -8373250913028970584
+    second: Colver Title_144
+  - first:
+      213: 1574448636788868078
+    second: Colver Title_145
+  - first:
+      213: 7171728730590264228
+    second: Colver Title_146
+  - first:
+      213: -8366513599717767661
+    second: Colver Title_147
+  - first:
+      213: 1915872640928933628
+    second: Colver Title_148
+  - first:
+      213: -9158716281041719414
+    second: Colver Title_149
+  - first:
+      213: 6786189418531076721
+    second: Colver Title_150
+  - first:
+      213: 2144679130550741421
+    second: Colver Title_151
+  - first:
+      213: -3926231908566331723
+    second: Colver Title_152
+  - first:
+      213: 6734205419435723292
+    second: Colver Title_153
+  - first:
+      213: -5560802172897330075
+    second: Colver Title_154
+  - first:
+      213: -5854653906853095613
+    second: Colver Title_155
+  - first:
+      213: 3443070396939062742
+    second: Colver Title_156
+  - first:
+      213: -7320982217266958115
+    second: Colver Title_157
+  - first:
+      213: 8708820734884031791
+    second: Colver Title_158
+  - first:
+      213: -2645117944195723744
+    second: Colver Title_159
+  - first:
+      213: 5269028071147614750
+    second: Colver Title_160
+  - first:
+      213: -1953596217304689557
+    second: Colver Title_161
+  - first:
+      213: 7905810162291636036
+    second: Colver Title_162
+  - first:
+      213: 639590762969322760
+    second: Colver Title_163
+  - first:
+      213: 4899580580777514109
+    second: Colver Title_164
+  - first:
+      213: 4647880605512503653
+    second: Colver Title_165
+  - first:
+      213: -5422885815410484719
+    second: Colver Title_166
+  - first:
+      213: 6889300539518338216
+    second: Colver Title_167
+  - first:
+      213: -4750571671584237531
+    second: Colver Title_168
+  - first:
+      213: 2523891806137846295
+    second: Colver Title_169
+  - first:
+      213: 4554703551663247011
+    second: Colver Title_170
+  - first:
+      213: -8765552622680905280
+    second: Colver Title_171
+  - first:
+      213: -4893374246698482218
+    second: Colver Title_172
+  - first:
+      213: 7823682192573852162
+    second: Colver Title_173
+  - first:
+      213: 6029426186450911046
+    second: Colver Title_174
+  - first:
+      213: -1283858382498358271
+    second: Colver Title_175
+  - first:
+      213: -2964203334923265710
+    second: Colver Title_176
+  - first:
+      213: -1052433747859964974
+    second: Colver Title_177
+  - first:
+      213: -5239812433802260533
+    second: Colver Title_178
+  - first:
+      213: -899771718873731591
+    second: Colver Title_179
+  - first:
+      213: -2381994618464406301
+    second: Colver Title_180
+  - first:
+      213: -3988074154256655063
+    second: Colver Title_181
+  - first:
+      213: 5731610131515028489
+    second: Colver Title_182
+  - first:
+      213: -3818760226544254790
+    second: Colver Title_183
+  - first:
+      213: 4834783830832711900
+    second: Colver Title_184
+  - first:
+      213: 167813687600513477
+    second: Colver Title_185
+  - first:
+      213: -8836530251306313989
+    second: Colver Title_186
+  - first:
+      213: -2073096332977709024
+    second: Colver Title_187
+  - first:
+      213: -4843205018163372534
+    second: Colver Title_188
+  - first:
+      213: -832839622867344095
+    second: Colver Title_189
+  - first:
+      213: 3678788558914077462
+    second: Colver Title_190
+  - first:
+      213: 778273028878307260
+    second: Colver Title_191
+  - first:
+      213: -6105445565957687257
+    second: Colver Title_192
+  - first:
+      213: -8244869791598030637
+    second: Colver Title_193
+  - first:
+      213: 540384344550496948
+    second: Colver Title_194
+  - first:
+      213: -4714769811617497459
+    second: Colver Title_195
+  - first:
+      213: 4772218286548043908
+    second: Colver Title_196
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Colver Title_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1376
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d4fbeb0082ddc40800000000000000
+      internalID: 5538627100400897304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6a6620c2dd0df9f4e9be5f94c37b17ec
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1376.0,"y":768.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Colver Title_0: 5538627100400897304
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
