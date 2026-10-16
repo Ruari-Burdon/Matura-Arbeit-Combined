@@ -19,6 +19,7 @@ public class PlayerMovement : MonoBehaviour
     Animator myAnimator;
     CapsuleCollider2D BodyCollider;
     PlayerHealth playerHealth;
+    PlayerSFX sfx;
     bool canShoot = true;
     int facingDirection = 1;
     public int FacingDirection => facingDirection;
@@ -44,13 +45,14 @@ public class PlayerMovement : MonoBehaviour
     void Start()
     {
         myRigidbody = GetComponent<Rigidbody2D>();
-        myAnimator = GetComponentInChildren<Animator>();
+        myAnimator = GetComponent<Animator>();
         FeetCollider = GetComponent<BoxCollider2D>();
         BodyCollider = GetComponent<CapsuleCollider2D>();
         playerHealth = GetComponent<PlayerHealth>();
         myRigidbody.gravityScale = standardGravityScale;
         lastCheckpointPosition = transform.position;
         hasCheckpoint = true;
+        sfx = GetComponent<PlayerSFX>();
         CinemachineBrain brain = Camera.main.GetComponent<CinemachineBrain>();
         if (brain != null)
         {
@@ -91,6 +93,7 @@ public class PlayerMovement : MonoBehaviour
         }
         if(value.isPressed)
             {
+                sfx?.PlayJump();
                 myRigidbody.linearVelocity = new Vector2 (0f, jumpSpeed);
                 jumpcount = jumpcount + 1;
                 myAnimator.SetTrigger("Jump");
@@ -164,6 +167,7 @@ public class PlayerMovement : MonoBehaviour
     }
     IEnumerator Dash()
     {
+        sfx?.PlayDash();
         isDashing = true;
         canDash = false;
         myAnimator.SetBool("IsDashing", true);

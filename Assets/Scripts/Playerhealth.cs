@@ -19,6 +19,7 @@ public class PlayerHealth : MonoBehaviour
     PlayerBlockAttack blockAttack;
     PlayerMovement playerMovement;
     ThornsAbility thorns;
+    PlayerSFX sfx;
 
     
     public int GetHealth()
@@ -47,7 +48,8 @@ public class PlayerHealth : MonoBehaviour
     }
     void Start()
     {
-        myAnimator = GetComponentInChildren<Animator>();
+        sfx = GetComponent<PlayerSFX>();
+        myAnimator = GetComponent<Animator>();
         blockAttack = GetComponent<PlayerBlockAttack>();
         playerMovement = GetComponent<PlayerMovement>();
         thorns = GetComponent<ThornsAbility>();
@@ -64,10 +66,15 @@ public class PlayerHealth : MonoBehaviour
     public void TakeHit(int damage, Vector2? sourcePosition = null)
     {
         if (!IsAlive || IsReviving) return;
-        if (blockAttack != null && blockAttack.BlocksAttackFrom(sourcePosition)) return;
+        if (blockAttack != null && blockAttack.BlocksAttackFrom(sourcePosition))
+        {
+            sfx?.PlayBlock(); 
+            return;
+        }
         if (isInvulnerable) return;
 
         thorns?.TriggerThorns();
+        sfx?.PlayHurt();
         StartCoroutine(FlashRed(damage));
     }
 
@@ -107,6 +114,7 @@ public class PlayerHealth : MonoBehaviour
     void CheckDeath()
     {
         if (currentHealth != 0) return;
+        sfx?.PlayDeath();
 
         if (!reviveEnabled || lives <= 0)
         {
@@ -123,9 +131,11 @@ public class PlayerHealth : MonoBehaviour
 
     IEnumerator Revive()
     {
+
         IsReviving = true;
         playerMovement?.StopMovement();
         yield return new WaitForSeconds(1f);
+        sfx?.PlayRevive();
         myAnimator.SetTrigger("Recover");
         yield return new WaitForSeconds(1f);
         IsReviving = false;
