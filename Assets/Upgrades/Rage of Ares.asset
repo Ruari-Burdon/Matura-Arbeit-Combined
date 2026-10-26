@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
+  m_Name: Rage of Ares
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Rage of Ares
+  description: 'Increases Damage by +10% '
+  type: 0
+  ability: 0
+  value: 10
+  icon: {fileID: 0}
+  rarity: 1
+  requires: {fileID: 11400000, guid: a63a623c1b578ba4fab2d662a51266db, type: 2}

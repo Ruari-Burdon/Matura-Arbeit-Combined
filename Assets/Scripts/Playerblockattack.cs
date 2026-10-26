@@ -36,7 +36,7 @@ public class PlayerBlockAttack : MonoBehaviour
             if (playerMovement.IsMovingHorizontally) return false;
         }
 
-        if (omnidirectionalBlock) return true;
+        if (omnidirectionalBlock || UpgradeManager.Has(AbilityType.Block360)) return true;
         if (sourcePosition == null || playerMovement == null) return true;
 
         bool attackFromRight = sourcePosition.Value.x > transform.position.x;

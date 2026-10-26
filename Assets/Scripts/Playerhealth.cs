@@ -7,6 +7,14 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] SpriteRenderer spriteRenderer;
 
     public int maxHealth = 100;
+    public int TotalMaxHealth
+    {
+        get
+        {
+            UpgradeManager upgrades = UpgradeManager.Instance;
+            return maxHealth + (upgrades != null ? upgrades.BonusMaxHealth : 0);
+        }
+    }
     public int currentHealth;
     public int lives = 1;
     [SerializeField] bool reviveEnabled = true;
@@ -14,7 +22,12 @@ public class PlayerHealth : MonoBehaviour
     public bool IsAlive { get; private set; } = true;
     public bool IsReviving { get; private set; } = false;
     bool isInvulnerable = false;
+    static int carriedHealth = -1;
+    static int carriedLives = -1;
 
+    public static void ResetCarriedHealth() { carriedHealth = -1; carriedLives = -1; }
+
+    public void CarryHealthOver() { carriedHealth = currentHealth; carriedLives = lives; }
     Animator myAnimator;
     PlayerBlockAttack blockAttack;
     PlayerMovement playerMovement;
@@ -44,7 +57,9 @@ public class PlayerHealth : MonoBehaviour
 
     void Awake()
     {
-        currentHealth = maxHealth;
+        if (carriedLives >= 0) lives = carriedLives;
+        if (carriedHealth > 0) currentHealth = Mathf.Min(carriedHealth, TotalMaxHealth);
+        else currentHealth = TotalMaxHealth;
     }
     void Start()
     {
@@ -53,7 +68,7 @@ public class PlayerHealth : MonoBehaviour
         blockAttack = GetComponent<PlayerBlockAttack>();
         playerMovement = GetComponent<PlayerMovement>();
         thorns = GetComponent<ThornsAbility>();
-        healthBar.SetMaxHealth(maxHealth);
+        healthBar.SetMaxHealth(TotalMaxHealth);
         healthBar.SetHealth(currentHealth);
     }
 
@@ -73,9 +88,12 @@ public class PlayerHealth : MonoBehaviour
         }
         if (isInvulnerable) return;
 
-        thorns?.TriggerThorns();
+        if (UpgradeManager.Has(AbilityType.Thorns)) thorns?.TriggerThorns();
         sfx?.PlayHurt();
-        StartCoroutine(FlashRed(damage));
+        int reducedDamage = damage;
+        if (UpgradeManager.Instance != null)
+            reducedDamage = Mathf.Max(1, Mathf.RoundToInt(damage * (1f - UpgradeManager.Instance.DamageReduction)));
+        StartCoroutine(FlashRed(reducedDamage));
     }
 
     IEnumerator FlashRed(int damage)
@@ -90,7 +108,7 @@ public class PlayerHealth : MonoBehaviour
         isInvulnerable = false;
 
         currentHealth -= damage;
-        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
+        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
         healthBar.SetHealth(currentHealth);
         Debug.Log(currentHealth);
     }
@@ -99,7 +117,7 @@ public class PlayerHealth : MonoBehaviour
     {
         if (!IsAlive || IsReviving) return;
         currentHealth += 10;
-        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
+        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
         healthBar.SetHealth(currentHealth);
         Debug.Log(currentHealth);
     }
@@ -107,7 +125,14 @@ public class PlayerHealth : MonoBehaviour
     public void ApplyLifesteal(int amount)
     {
         currentHealth += amount;
-        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
+        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
+        healthBar.SetHealth(currentHealth);
+    }
+
+    public void IncreaseMaxHealth(int amount)
+    {
+        currentHealth = Mathf.Clamp(currentHealth + amount, 0, TotalMaxHealth);
+        healthBar.SetMaxHealth(TotalMaxHealth);
         healthBar.SetHealth(currentHealth);
     }
 
@@ -116,9 +141,14 @@ public class PlayerHealth : MonoBehaviour
         if (currentHealth != 0) return;
         sfx?.PlayDeath();
 
-        if (!reviveEnabled || lives <= 0)
+        if (!reviveEnabled || lives <= 0 || !UpgradeManager.Has(AbilityType.Revive))
         {
             IsAlive = false;
+            DefeatScreen defeatScreen = FindFirstObjectByType<DefeatScreen>();
+            if (defeatScreen != null) 
+            {
+                defeatScreen.Show();
+            }
             playerMovement?.StopMovement();
             myAnimator.SetTrigger("Death");
         }
@@ -140,7 +170,7 @@ public class PlayerHealth : MonoBehaviour
         yield return new WaitForSeconds(1f);
         IsReviving = false;
         lives--;
-        currentHealth = maxHealth / 2;
+        currentHealth = TotalMaxHealth / 2;
         healthBar.SetHealth(currentHealth);
     }
 

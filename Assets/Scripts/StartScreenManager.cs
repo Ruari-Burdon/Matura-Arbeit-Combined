@@ -5,19 +5,15 @@ public class StartScreenManager : MonoBehaviour
 {
     public void StartGame()
     {
+        StartNewRun();
+    }
+
+    public static void StartNewRun()
+    {
+        PlayerHealth.ResetCarriedHealth();
         SaveSystem saveSystem = FindFirstObjectByType<SaveSystem>();
         if (saveSystem != null) saveSystem.ResetProgress();
+        if (UpgradeManager.Instance != null) UpgradeManager.Instance.ResetUpgrades();
         SceneManager.LoadScene(1);
     }
-
-    public void QuitGame()
-    {
-    #if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-    #else
-        Application.Quit();
-    #endif
-    }
 }
-
-

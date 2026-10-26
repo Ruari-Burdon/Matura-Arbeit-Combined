@@ -21,7 +21,7 @@ public class PlayerLifesteal : MonoBehaviour
 
         if (hitbox2D.hit)
         {
-            if (abilityEnabled)
+            if (abilityEnabled && UpgradeManager.Has(AbilityType.Lifesteal))
             {
                 StartCoroutine(Lifesteal());
             }

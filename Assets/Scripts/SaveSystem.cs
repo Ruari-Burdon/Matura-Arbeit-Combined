@@ -31,6 +31,8 @@ public class SaveSystem : MonoBehaviour
         data.sceneIndex = SceneManager.GetActiveScene().buildIndex;
         data.playerPosition = FindFirstObjectByType<PlayerMovement>().GetPosition();
         data.playerHealth = FindFirstObjectByType<PlayerHealth>().GetHealth();
+        LevelManager level = FindFirstObjectByType<LevelManager>();
+        data.rewardTaken = level != null && level.RewardTaken;
 
         foreach (Enemy enemy in FindObjectsByType<Enemy>(FindObjectsSortMode.None))
         {
@@ -41,6 +43,7 @@ public class SaveSystem : MonoBehaviour
         {
             data.enemies.Add(new EnemyData { id = id, health = 0, isAlive = false });
         }
+        if (UpgradeManager.Instance != null) data.upgrades = UpgradeManager.Instance.GetUpgradeNames();
 
         File.WriteAllText(savePath, JsonUtility.ToJson(data, true));
         Debug.Log("Saved to " + savePath);
@@ -54,6 +57,7 @@ public class SaveSystem : MonoBehaviour
             return;
         }
         loadedData = JsonUtility.FromJson<SaveData>(File.ReadAllText(savePath));
+        if (UpgradeManager.Instance != null) UpgradeManager.Instance.RestoreUpgrades(loadedData.upgrades);
         SceneManager.LoadScene(loadedData.sceneIndex);
     }
 
@@ -62,7 +66,8 @@ public class SaveSystem : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        if (loadedData == null) return;
+        if (loadedData == null) { deadEnemies.Clear(); return; }
+        if (loadedData.rewardTaken) FindFirstObjectByType<LevelManager>()?.MarkRewardTaken();
 
         FindFirstObjectByType<PlayerMovement>().SetPosition(loadedData.playerPosition);
         FindFirstObjectByType<PlayerHealth>().SetHealth(loadedData.playerHealth);

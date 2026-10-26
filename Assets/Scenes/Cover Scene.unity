@@ -1524,6 +1524,83 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1824582097}
   m_CullTransparentMesh: 1
+--- !u!1 &2007228345
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2007228347}
+  - component: {fileID: 2007228346}
+  m_Layer: 0
+  m_Name: Upgrade Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2007228346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2007228345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f1b530e256401146a71740c9549e197, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeManager
+  critMultiplier: 2
+  poisonDamage: 2
+  poisonDuration: 3
+  poisonTickRate: 1
+  allUpgrades:
+  - {fileID: 11400000, guid: bc3c9f471b047384bb0e8ea1a5b026d6, type: 2}
+  - {fileID: 11400000, guid: 70f8fbd3273fa3d448a379d007a91db6, type: 2}
+  - {fileID: 11400000, guid: a63a623c1b578ba4fab2d662a51266db, type: 2}
+  - {fileID: 11400000, guid: 5623ddb006a2ab847ba82179ee7b8c2a, type: 2}
+  - {fileID: 11400000, guid: 14e17378335350d41a75b0ac9b997be1, type: 2}
+  - {fileID: 11400000, guid: efb4bf74f6c0bcf4898fb6a9a12e5164, type: 2}
+  - {fileID: 11400000, guid: 526245789ec0ea84cad40a540d6f647b, type: 2}
+  - {fileID: 11400000, guid: b818624b219e8134db9ad66087c9b9ac, type: 2}
+  - {fileID: 11400000, guid: 7f939fb21b0342e4cb9431b075e07933, type: 2}
+  - {fileID: 11400000, guid: e815653dc2f0aaa4dab7876ae55b9007, type: 2}
+  - {fileID: 11400000, guid: 376173c3674129c4b83e2f58c10a357e, type: 2}
+  - {fileID: 11400000, guid: 36f5d7dec14fc314a82bfb322b1c7303, type: 2}
+  - {fileID: 11400000, guid: 87eaf14d94b561945adeb4ea099bdb81, type: 2}
+  - {fileID: 11400000, guid: 842e88edf793ea04084816c8eca7236f, type: 2}
+  - {fileID: 11400000, guid: 5a7a08cf564e53e4faacceca147f433f, type: 2}
+  - {fileID: 11400000, guid: f52ab26523210ca4a9e432fdfe6507b5, type: 2}
+  - {fileID: 11400000, guid: bcbcf5c66ef62b6479a8c6b34e926280, type: 2}
+  - {fileID: 11400000, guid: a2b21f68cfa5d9a42ba4abc612d68435, type: 2}
+  - {fileID: 11400000, guid: 81b4021b3d79df440bc329f811034a33, type: 2}
+  - {fileID: 11400000, guid: dbe6d2b3c6e8dda48a7a7faee47a902e, type: 2}
+  - {fileID: 11400000, guid: f17ea4c78dd9e0947979c1e8e075a64b, type: 2}
+  - {fileID: 11400000, guid: 0941e56c80028824885f1b58eca1a97e, type: 2}
+  - {fileID: 11400000, guid: fc5548d503ee0764fb1333e7e82db2ff, type: 2}
+  - {fileID: 11400000, guid: b3bd2f54de9e6f642b4b64f14373650d, type: 2}
+  - {fileID: 11400000, guid: 4feef37b639c0a643ab1c392543308c0, type: 2}
+  - {fileID: 11400000, guid: a68568521925b274f9dfaf4757e005df, type: 2}
+  - {fileID: 11400000, guid: d87c53280290bb4428402353c74cfa9f, type: 2}
+  - {fileID: 11400000, guid: 3b796901495afab46bab415fc301c7e5, type: 2}
+--- !u!4 &2007228347
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2007228345}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.52608, y: 1.08015, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2127627161
 GameObject:
   m_ObjectHideFlags: 0
@@ -1610,3 +1687,4 @@ SceneRoots:
   - {fileID: 559680736}
   - {fileID: 185525963}
   - {fileID: 1793002718}
+  - {fileID: 2007228347}

@@ -67,6 +67,7 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         if(!IsControllable){return;}
+        if (IsGrounded) airJumpsUsed = 0;
         Run();
         FlipSprite();
         Climb();
@@ -84,26 +85,32 @@ public class PlayerMovement : MonoBehaviour
     {
         moveInput = Vector2.zero;
     }
+    int airJumpsUsed = 0;
+    int MaxAirJumps => UpgradeManager.Has(AbilityType.DoubleJump) ? 1 : 0;
+
     void OnJump(InputValue value)
     {
-        if(!IsControllable) {return;}
-        if(!IsGrounded && jumpcount >= 1)
+        if (!IsControllable) return;
+        if (!value.isPressed) return;
+
+        if (IsGrounded || isClimbingcheck)
         {
-            return;
+            airJumpsUsed = 0;
+            Jump();
         }
-        if(value.isPressed)
-            {
-                sfx?.PlayJump();
-                myRigidbody.linearVelocity = new Vector2 (0f, jumpSpeed);
-                jumpcount = jumpcount + 1;
-                myAnimator.SetTrigger("Jump");
-            }
-        if(IsGrounded)
+        else if (airJumpsUsed < MaxAirJumps)
         {
-            jumpcount = 0;
+            airJumpsUsed++;
+            Jump();
         }
     }
 
+    void Jump()
+    {
+        myRigidbody.linearVelocity = new Vector2(myRigidbody.linearVelocity.x, jumpSpeed);
+        myAnimator.SetTrigger("Jump");
+        sfx?.PlayJump();
+    }
 
     void UpdateAnimatorState()
     {
@@ -116,7 +123,9 @@ public class PlayerMovement : MonoBehaviour
     {
         if(isDashing == true){return;}
 
-        Vector2 playerVelocity = new Vector2 (moveInput.x * RunSpeed, myRigidbody.linearVelocity.y);
+        float speed = RunSpeed;
+        if (UpgradeManager.Instance != null) speed *= UpgradeManager.Instance.MoveSpeedMultiplier;
+        Vector2 playerVelocity = new Vector2(moveInput.x * speed, myRigidbody.linearVelocity.y);
         myRigidbody.linearVelocity = playerVelocity;
 
         bool hasHorizontalSpeed = Mathf.Abs(myRigidbody.linearVelocity.x) > Mathf.Epsilon;
