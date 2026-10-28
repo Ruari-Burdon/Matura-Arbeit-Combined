@@ -12,9 +12,22 @@ public class LevelManager : MonoBehaviour
     {
         enemies = FindObjectsByType<Enemy>(FindObjectsSortMode.None);
         if (enemies.Length == 0) levelCleared = true;
+
+        Enemy.AnyEnemyDied += OnEnemyDied;
+        CheckLevelCleared();
     }
 
-    void Update()
+    void OnDestroy()
+    {
+        Enemy.AnyEnemyDied -= OnEnemyDied;
+    }
+
+    void OnEnemyDied(Enemy enemy)
+    {
+        CheckLevelCleared();
+    }
+
+    void CheckLevelCleared()
     {
         if (levelCleared) return;
 

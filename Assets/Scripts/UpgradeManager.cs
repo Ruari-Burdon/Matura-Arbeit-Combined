@@ -12,6 +12,9 @@ public class UpgradeManager : MonoBehaviour
     List<UpgradeData> activeUpgrades = new List<UpgradeData>();
     [SerializeField] UpgradeData[] allUpgrades;
 
+    public event System.Action<UpgradeData> UpgradeAdded;
+    public event System.Action UpgradesChanged;
+
     void Awake()
     {
         if (Instance != null && Instance != this)
@@ -27,16 +30,14 @@ public class UpgradeManager : MonoBehaviour
     {
         activeUpgrades.Add(upgrade);
         Debug.Log("Got upgrade: " + upgrade.upgradeName);
-        if (upgrade.type == UpgradeType.MaxHealth)
-        {
-            PlayerHealth player = FindFirstObjectByType<PlayerHealth>();
-            if (player != null) player.IncreaseMaxHealth(Mathf.RoundToInt(upgrade.value));
-        }
+        UpgradeAdded?.Invoke(upgrade);
+        UpgradesChanged?.Invoke();
     }
 
     public void ResetUpgrades()
     {
         activeUpgrades.Clear();
+        UpgradesChanged?.Invoke();
     }
 
         public List<string> GetUpgradeNames()
@@ -55,6 +56,7 @@ public class UpgradeManager : MonoBehaviour
             if (match != null) activeUpgrades.Add(match);
             else Debug.LogWarning("Upgrade not found: " + n);
         }
+        UpgradesChanged?.Invoke();
     }
 
     float Total(UpgradeType type)

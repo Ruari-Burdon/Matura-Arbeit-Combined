@@ -13,19 +13,21 @@ public class PlayerLifesteal : MonoBehaviour
     {
         hitbox2D = GetComponentInChildren<Hitbox2D>();
         playerHealth = GetComponent<PlayerHealth>();
+        if (hitbox2D != null) hitbox2D.EnemyHit += OnEnemyHit;
     }
 
-    void Update()
+    void OnDestroy()
+    {
+        if (hitbox2D != null) hitbox2D.EnemyHit -= OnEnemyHit;
+    }
+
+    void OnEnemyHit(Enemy enemy)
     {
         if (!playerHealth.IsAlive || playerHealth.IsReviving) return;
 
-        if (hitbox2D.hit)
+        if (abilityEnabled && UpgradeManager.Has(AbilityType.Lifesteal))
         {
-            if (abilityEnabled && UpgradeManager.Has(AbilityType.Lifesteal))
-            {
-                StartCoroutine(Lifesteal());
-            }
-            hitbox2D.hit = false;
+            StartCoroutine(Lifesteal());
         }
     }
 

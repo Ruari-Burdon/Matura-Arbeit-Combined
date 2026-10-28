@@ -8,6 +8,8 @@ public class PlayerBlockAttack : MonoBehaviour
     Hitbox2D hitbox2D;
     PlayerHealth playerHealth;
     PlayerMovement playerMovement;
+    UpgradeManager upgradeManager;
+    IBlockStrategy blockStrategy = new DirectionalBlock();
 
     public bool isBlocking = false;
     public bool canAttack = true;
@@ -23,6 +25,23 @@ public class PlayerBlockAttack : MonoBehaviour
         hitbox2D = GetComponentInChildren<Hitbox2D>();
         playerHealth = GetComponent<PlayerHealth>();
         playerMovement = GetComponent<PlayerMovement>();
+
+        upgradeManager = UpgradeManager.Instance;
+        if (upgradeManager != null) upgradeManager.UpgradesChanged += ChooseBlockStrategy;
+        ChooseBlockStrategy();
+    }
+
+    void OnDestroy()
+    {
+        if (upgradeManager != null) upgradeManager.UpgradesChanged -= ChooseBlockStrategy;
+    }
+
+    void ChooseBlockStrategy()
+    {
+        if (omnidirectionalBlock || UpgradeManager.Has(AbilityType.Block360))
+            blockStrategy = new OmnidirectionalBlock();
+        else
+            blockStrategy = new DirectionalBlock();
     }
 
     public bool BlocksAttackFrom(Vector2? sourcePosition)
@@ -36,12 +55,9 @@ public class PlayerBlockAttack : MonoBehaviour
             if (playerMovement.IsMovingHorizontally) return false;
         }
 
-        if (omnidirectionalBlock || UpgradeManager.Has(AbilityType.Block360)) return true;
-        if (sourcePosition == null || playerMovement == null) return true;
+        if (playerMovement == null) return true;
 
-        bool attackFromRight = sourcePosition.Value.x > transform.position.x;
-        bool facingRight = playerMovement.FacingDirection > 0;
-        return attackFromRight == facingRight;
+        return blockStrategy.Blocks(transform.position, playerMovement.FacingDirection, sourcePosition);
     }
 
     void OnBlock(InputValue value)

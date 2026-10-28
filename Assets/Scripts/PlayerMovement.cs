@@ -19,29 +19,45 @@ public class PlayerMovement : MonoBehaviour
     Animator myAnimator;
     CapsuleCollider2D BodyCollider;
     PlayerHealth playerHealth;
-    PlayerSFX sfx;
     bool canShoot = true;
     int facingDirection = 1;
     public int FacingDirection => facingDirection;
     int jumpcount = 0;
     public Vector3 lastCheckpointPosition;
     public bool hasCheckpoint = false;
-    bool isDashing = false;
     bool canDash = true;
-    bool isClimbingcheck = false;
     public bool isInvunerable = false;
+
+    public event System.Action Jumped;
+    public event System.Action DashStarted;
+
+    public PlayerMovementState MoveState { get; private set; }
+    public PlayerMovementState ClimbState { get; private set; }
+    public PlayerMovementState DashState { get; private set; }
+    PlayerMovementState state;
 
     bool IsControllable => playerHealth.IsAlive && !playerHealth.IsReviving;
 
-    public bool IsDashing => isDashing;
+    public bool IsDashing => state is PlayerDashState;
+    public bool IsClimbing => state is PlayerClimbState;
     public bool IsGrounded => FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground", "Enemy"));
     public bool IsMovingHorizontally => Mathf.Abs(moveInput.x) > Mathf.Epsilon;
+    public bool TouchingClimbable => FeetCollider.IsTouchingLayers(LayerMask.GetMask("Climbing"));
 
 
-    public Vector2 GetPosition() 
+    public Vector2 GetPosition()
     { return transform.position; }
-    public void SetPosition(Vector2 pos) 
+    public void SetPosition(Vector2 pos)
     { transform.position = pos; }
+
+    void Awake()
+    {
+        MoveState = new PlayerMoveState(this);
+        ClimbState = new PlayerClimbState(this);
+        DashState = new PlayerDashState(this);
+        state = MoveState;
+    }
+
     void Start()
     {
         myRigidbody = GetComponent<Rigidbody2D>();
@@ -52,7 +68,7 @@ public class PlayerMovement : MonoBehaviour
         myRigidbody.gravityScale = standardGravityScale;
         lastCheckpointPosition = transform.position;
         hasCheckpoint = true;
-        sfx = GetComponent<PlayerSFX>();
+        playerHealth.Downed += StopMovement;
         CinemachineBrain brain = Camera.main.GetComponent<CinemachineBrain>();
         if (brain != null)
         {
@@ -64,15 +80,24 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    void OnDestroy()
+    {
+        if (playerHealth != null) playerHealth.Downed -= StopMovement;
+    }
+
     void Update()
     {
         if(!IsControllable){return;}
         if (IsGrounded) airJumpsUsed = 0;
-        Run();
+        state.Tick();
         FlipSprite();
-        Climb();
         UpdateAnimatorState();
+    }
 
+    public void ChangeState(PlayerMovementState newState)
+    {
+        state = newState;
+        state.Enter();
     }
 
     void OnMove(InputValue value)
@@ -93,7 +118,7 @@ public class PlayerMovement : MonoBehaviour
         if (!IsControllable) return;
         if (!value.isPressed) return;
 
-        if (IsGrounded || isClimbingcheck)
+        if (IsGrounded || IsClimbing)
         {
             airJumpsUsed = 0;
             Jump();
@@ -109,7 +134,7 @@ public class PlayerMovement : MonoBehaviour
     {
         myRigidbody.linearVelocity = new Vector2(myRigidbody.linearVelocity.x, jumpSpeed);
         myAnimator.SetTrigger("Jump");
-        sfx?.PlayJump();
+        Jumped?.Invoke();
     }
 
     void UpdateAnimatorState()
@@ -119,10 +144,8 @@ public class PlayerMovement : MonoBehaviour
     }
 
 
-    void Run()
+    public void Run()
     {
-        if(isDashing == true){return;}
-
         float speed = RunSpeed;
         if (UpgradeManager.Instance != null) speed *= UpgradeManager.Instance.MoveSpeedMultiplier;
         Vector2 playerVelocity = new Vector2(moveInput.x * speed, myRigidbody.linearVelocity.y);
@@ -139,25 +162,18 @@ public class PlayerMovement : MonoBehaviour
         {
             facingDirection = -1;
         }
-
-
     }
 
-    void Climb()
+    public void Climb()
     {
-        if (isDashing){return;}
-        if(!FeetCollider.IsTouchingLayers(LayerMask.GetMask("Climbing")))
-        {
-            myRigidbody.gravityScale = standardGravityScale;
-            isClimbingcheck = false;
-            return;
-        }
         Vector2 climbVelocity = new Vector2 (myRigidbody.linearVelocity.x, moveInput.y * climbSpeed);
         myRigidbody.linearVelocity = climbVelocity;
-        bool isClimbing = Mathf.Abs(myRigidbody.linearVelocity.y) > Mathf.Epsilon;
         myRigidbody.gravityScale = 0;
-        isClimbingcheck = true;
+    }
 
+    public void ResetGravity()
+    {
+        myRigidbody.gravityScale = standardGravityScale;
     }
 
     void FlipSprite()
@@ -169,15 +185,15 @@ public class PlayerMovement : MonoBehaviour
     {
         if(!IsControllable) {return;}
 
-        if(value.isPressed && canDash && !isDashing)
+        if(value.isPressed && canDash && !IsDashing)
         {
-            StartCoroutine(Dash());
+            ChangeState(DashState);
         }
     }
-    IEnumerator Dash()
+
+    public IEnumerator Dash()
     {
-        sfx?.PlayDash();
-        isDashing = true;
+        DashStarted?.Invoke();
         canDash = false;
         myAnimator.SetBool("IsDashing", true);
 
@@ -200,12 +216,10 @@ public class PlayerMovement : MonoBehaviour
         }
 
         myRigidbody.gravityScale = originalGravity;
-        isDashing = false;
         myAnimator.SetBool("IsDashing", false);
+        ChangeState(MoveState);
 
         yield return new WaitForSeconds(dashCooldown);
         canDash = true;
     }
-
-    
 }

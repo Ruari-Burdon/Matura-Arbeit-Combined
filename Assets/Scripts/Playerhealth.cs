@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour
 {
-    [SerializeField] HealthBar healthBar;
     [SerializeField] SpriteRenderer spriteRenderer;
 
     public int maxHealth = 100;
@@ -19,9 +18,23 @@ public class PlayerHealth : MonoBehaviour
     public int lives = 1;
     [SerializeField] bool reviveEnabled = true;
 
-    public bool IsAlive { get; private set; } = true;
-    public bool IsReviving { get; private set; } = false;
-    bool isInvulnerable = false;
+    public event System.Action<int, int> HealthChanged;
+    public event System.Action Damaged;
+    public event System.Action Blocked;
+    public event System.Action Downed;
+    public event System.Action Recovering;
+    public event System.Action Died;
+
+    public PlayerLifeState AliveState { get; private set; }
+    public PlayerLifeState RevivingState { get; private set; }
+    public PlayerLifeState DeadState { get; private set; }
+    PlayerLifeState state;
+
+    public bool IsAlive => !(state is PlayerDeadState);
+    public bool IsReviving => state is PlayerRevivingState;
+    public bool IsInvulnerable { get; private set; }
+    public bool CanRevive => reviveEnabled && lives > 0 && UpgradeManager.Has(AbilityType.Revive);
+
     static int carriedHealth = -1;
     static int carriedLives = -1;
 
@@ -30,19 +43,17 @@ public class PlayerHealth : MonoBehaviour
     public void CarryHealthOver() { carriedHealth = currentHealth; carriedLives = lives; }
     Animator myAnimator;
     PlayerBlockAttack blockAttack;
-    PlayerMovement playerMovement;
-    ThornsAbility thorns;
-    PlayerSFX sfx;
+    UpgradeManager upgradeManager;
 
-    
+
     public int GetHealth()
     {
         return currentHealth;
     }
     public void SetHealth(int value)
-
     {
         currentHealth = value;
+        NotifyHealthChanged();
     }
 
     public int GetLives()
@@ -57,121 +68,121 @@ public class PlayerHealth : MonoBehaviour
 
     void Awake()
     {
+        AliveState = new PlayerAliveState(this);
+        RevivingState = new PlayerRevivingState(this);
+        DeadState = new PlayerDeadState(this);
+        state = AliveState;
+
         if (carriedLives >= 0) lives = carriedLives;
         if (carriedHealth > 0) currentHealth = Mathf.Min(carriedHealth, TotalMaxHealth);
         else currentHealth = TotalMaxHealth;
     }
+
     void Start()
     {
-        sfx = GetComponent<PlayerSFX>();
         myAnimator = GetComponent<Animator>();
         blockAttack = GetComponent<PlayerBlockAttack>();
-        playerMovement = GetComponent<PlayerMovement>();
-        thorns = GetComponent<ThornsAbility>();
-        healthBar.SetMaxHealth(TotalMaxHealth);
-        healthBar.SetHealth(currentHealth);
+
+        upgradeManager = UpgradeManager.Instance;
+        if (upgradeManager != null) upgradeManager.UpgradeAdded += OnUpgradeAdded;
+    }
+
+    void OnDestroy()
+    {
+        if (upgradeManager != null) upgradeManager.UpgradeAdded -= OnUpgradeAdded;
     }
 
     void Update()
     {
-        if (!IsAlive || IsReviving) return;
-        CheckDeath();
+        state.Tick();
     }
 
     public void TakeHit(int damage, Vector2? sourcePosition = null)
     {
-        if (!IsAlive || IsReviving) return;
-        if (blockAttack != null && blockAttack.BlocksAttackFrom(sourcePosition))
-        {
-            sfx?.PlayBlock(); 
-            return;
-        }
-        if (isInvulnerable) return;
-
-        if (UpgradeManager.Has(AbilityType.Thorns)) thorns?.TriggerThorns();
-        sfx?.PlayHurt();
-        int reducedDamage = damage;
-        if (UpgradeManager.Instance != null)
-            reducedDamage = Mathf.Max(1, Mathf.RoundToInt(damage * (1f - UpgradeManager.Instance.DamageReduction)));
-        StartCoroutine(FlashRed(reducedDamage));
-    }
-
-    IEnumerator FlashRed(int damage)
-    {
-        isInvulnerable = true;
-
-        spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(0.1f);
-        spriteRenderer.color = Color.white;
-
-        yield return new WaitForSeconds(0.2f);
-        isInvulnerable = false;
-
-        currentHealth -= damage;
-        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
-        healthBar.SetHealth(currentHealth);
-        Debug.Log(currentHealth);
+        state.TakeHit(damage, sourcePosition);
     }
 
     void OnHeal()
     {
-        if (!IsAlive || IsReviving) return;
-        currentHealth += 10;
-        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
-        healthBar.SetHealth(currentHealth);
-        Debug.Log(currentHealth);
+        state.Heal(10);
     }
 
     public void ApplyLifesteal(int amount)
     {
         currentHealth += amount;
         currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
-        healthBar.SetHealth(currentHealth);
+        NotifyHealthChanged();
     }
 
     public void IncreaseMaxHealth(int amount)
     {
         currentHealth = Mathf.Clamp(currentHealth + amount, 0, TotalMaxHealth);
-        healthBar.SetMaxHealth(TotalMaxHealth);
-        healthBar.SetHealth(currentHealth);
+        NotifyHealthChanged();
     }
 
-    void CheckDeath()
+    void OnUpgradeAdded(UpgradeData upgrade)
     {
-        if (currentHealth != 0) return;
-        sfx?.PlayDeath();
-
-        if (!reviveEnabled || lives <= 0 || !UpgradeManager.Has(AbilityType.Revive))
-        {
-            IsAlive = false;
-            DefeatScreen defeatScreen = FindFirstObjectByType<DefeatScreen>();
-            if (defeatScreen != null) 
-            {
-                defeatScreen.Show();
-            }
-            playerMovement?.StopMovement();
-            myAnimator.SetTrigger("Death");
-        }
-        else
-        {
-            myAnimator.SetTrigger("Death");
-            StartCoroutine(Revive());
-        }
+        if (upgrade.type == UpgradeType.MaxHealth) IncreaseMaxHealth(Mathf.RoundToInt(upgrade.value));
     }
 
-    IEnumerator Revive()
+    public void ChangeState(PlayerLifeState newState)
     {
-
-        IsReviving = true;
-        playerMovement?.StopMovement();
-        yield return new WaitForSeconds(1f);
-        sfx?.PlayRevive();
-        myAnimator.SetTrigger("Recover");
-        yield return new WaitForSeconds(1f);
-        IsReviving = false;
-        lives--;
-        currentHealth = TotalMaxHealth / 2;
-        healthBar.SetHealth(currentHealth);
+        state = newState;
+        state.Enter();
     }
 
+    public bool TryBlock(Vector2? sourcePosition)
+    {
+        if (blockAttack == null || !blockAttack.BlocksAttackFrom(sourcePosition)) return false;
+        Blocked?.Invoke();
+        return true;
+    }
+
+    public void ApplyDamage(int damage)
+    {
+        Damaged?.Invoke();
+        int reducedDamage = damage;
+        if (UpgradeManager.Instance != null)
+            reducedDamage = Mathf.Max(1, Mathf.RoundToInt(damage * (1f - UpgradeManager.Instance.DamageReduction)));
+        StartCoroutine(FlashRed(reducedDamage));
+    }
+
+    public void ApplyHeal(int amount)
+    {
+        currentHealth += amount;
+        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
+        NotifyHealthChanged();
+        Debug.Log(currentHealth);
+    }
+
+    public void SetAnimationTrigger(string trigger)
+    {
+        myAnimator.SetTrigger(trigger);
+    }
+
+    public void NotifyDowned() => Downed?.Invoke();
+    public void NotifyRecovering() => Recovering?.Invoke();
+    public void NotifyDied() => Died?.Invoke();
+
+    void NotifyHealthChanged()
+    {
+        HealthChanged?.Invoke(currentHealth, TotalMaxHealth);
+    }
+
+    IEnumerator FlashRed(int damage)
+    {
+        IsInvulnerable = true;
+
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(0.1f);
+        spriteRenderer.color = Color.white;
+
+        yield return new WaitForSeconds(0.2f);
+        IsInvulnerable = false;
+
+        currentHealth -= damage;
+        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
+        NotifyHealthChanged();
+        Debug.Log(currentHealth);
+    }
 }

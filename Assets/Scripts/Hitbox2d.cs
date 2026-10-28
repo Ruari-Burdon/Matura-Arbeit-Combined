@@ -3,9 +3,9 @@ using System.Collections.Generic;
 
 public class Hitbox2D : MonoBehaviour
 {
-    public bool hit = false;
     public bool canHit = false;
-    [SerializeField] bool critsEnabled = true;
+
+    public event System.Action<Enemy> EnemyHit;
 
     ChainLightningAbility chainLightning;
     HashSet<Collider2D> hitTargets = new HashSet<Collider2D>();
@@ -33,20 +33,8 @@ public class Hitbox2D : MonoBehaviour
             Enemy enemy = other.GetComponentInParent<Enemy>();
             if (enemy != null)
             {
-                int critChance = Random.Range(0, 4);
-                hit = true;
-
-                if (critsEnabled && critChance == 3)
-                {
-                    enemy.OnHit(chainLightning.playerDamage * 2);
-                    Debug.Log("Crit!");
-                }
-                else
-                {
-                    enemy.OnHit(chainLightning.playerDamage);
-                }
-
-                chainLightning.TriggerChainLightning(enemy);
+                enemy.OnHit(chainLightning.playerDamage);
+                EnemyHit?.Invoke(enemy);
                 Debug.Log("Hit " + other.name);
             }
         }

@@ -138,6 +138,7 @@ GameObject:
   - component: {fileID: 1303146944923446649}
   - component: {fileID: 4576594143575991871}
   - component: {fileID: 1150952554566898211}
+  - component: {fileID: 4881177698082775121}
   m_Layer: 7
   m_Name: Stone Golem
   m_TagString: Enemy
@@ -281,7 +282,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   damage: 20
   enemyHealth: 500
+  enemyID: Stone_Golem_01
   corpseLayerName: Corpses
+  hitSound: {fileID: 8300000, guid: 232b2584de410ff47a83a2f6c152448b, type: 3}
+  deathSound: {fileID: 8300000, guid: 60ef54a93c567574ca756c0fa43c20eb, type: 3}
+  moveSound:
+  - {fileID: 8300000, guid: e789c85b89fcd774b80690c3f28ff160, type: 3}
+  - {fileID: 8300000, guid: 39e2b2e758e0a7b438ef67f24d68ef88, type: 3}
+  - {fileID: 8300000, guid: 8bc806458a6761d4dbbc7c6029b8a131, type: 3}
+  - {fileID: 8300000, guid: 0d48fc71bb35fee40ba511e69e536b75, type: 3}
+  attackSound: {fileID: 8300000, guid: 7b82a1fe84e4547438f01c4cd76760df, type: 3}
+  footstepVolume: 0.5
+  poisonColor: {r: 0.5, g: 1, b: 0.5, a: 1}
+  poisonPulseTime: 0.5
 --- !u!114 &453150460743754540
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -381,3 +394,100 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!82 &4881177698082775121
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6674843724856301831}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 232b2584de410ff47a83a2f6c152448b, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

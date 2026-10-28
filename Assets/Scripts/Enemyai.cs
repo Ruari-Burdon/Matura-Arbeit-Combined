@@ -26,7 +26,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] float footCheckHeight = 0.25f;
     [SerializeField] float groundCheckDistance = 0.15f;
     [SerializeField] float stepDuration = 0.12f;
-    [SerializeField] float contactStopDistance = 0.05f; 
+    [SerializeField] float contactStopDistance = 0.05f;
 
 
     bool isSteppingUp = false;
@@ -40,6 +40,20 @@ public class EnemyAI : MonoBehaviour
     Rigidbody2D myRigidbody;
     Collider2D bodyCollider;
 
+    IEnemyCombatStyle combatStyle;
+    EnemyState currentState;
+
+    public EnemyState IdleState { get; private set; }
+    public EnemyState ChaseState { get; private set; }
+    public EnemyState ShootState { get; private set; }
+    public EnemyState MeleeState { get; private set; }
+    public EnemyState HoldState { get; private set; }
+
+    public float DetectRange => detectRange;
+    public float ShootRange => shootRange;
+    public float ChargeRange => chargeRange;
+    public bool AttackReady => Time.time >= lastAttackTime + attackCooldown;
+
     void Start()
     {
         Transform playerTransform = GameObject.FindGameObjectWithTag("Player").transform;
@@ -52,6 +66,23 @@ public class EnemyAI : MonoBehaviour
         knockback = GetComponent<EnemyKnockback>();
         myRigidbody = GetComponent<Rigidbody2D>();
         bodyCollider = GetComponent<Collider2D>();
+
+        IdleState = new EnemyIdleState(this);
+        ChaseState = new EnemyChaseState(this);
+        ShootState = new EnemyShootState(this);
+        MeleeState = new EnemyMeleeState(this);
+        HoldState = new EnemyHoldState(this);
+        currentState = IdleState;
+
+        combatStyle = ChooseCombatStyle();
+    }
+
+    IEnemyCombatStyle ChooseCombatStyle()
+    {
+        if (canShoot && canMelee) return new HybridCombatStyle();
+        if (canMelee) return new MeleeCombatStyle();
+        if (canShoot) return new RangedCombatStyle();
+        return new PassiveCombatStyle();
     }
 
     void Update()
@@ -65,85 +96,22 @@ public class EnemyAI : MonoBehaviour
 
         float distance = Vector2.Distance(transform.position, player.position);
 
-        float effectiveChargeRange;
-        float effectiveShootRange;
-
-        if (canShoot)
-        {
-            effectiveChargeRange = chargeRange;
-            effectiveShootRange = shootRange;
-        }
-        else
-        {
-            effectiveChargeRange = shootRange;
-            effectiveShootRange = shootRange;
-        }
-
-        if (!canMelee)
-        {
-            effectiveChargeRange = 0;
-            effectiveShootRange = shootRange;
-        }
-
-        if (!canMelee && ! canShoot)
-        {
-            effectiveChargeRange = 0;
-            effectiveShootRange = 0;
-        }
-
-
-        if (distance > detectRange)
-        {
-            myAnimator.SetBool("IsMoving", false);
-            return;
-        }
-
-
-        FacePlayer();
-
-        if (distance > effectiveShootRange && distance <= detectRange && effectiveShootRange > 0)
-        {
-            MoveTowardsPlayer();
-            return;
-        }
-
-        if (distance > effectiveChargeRange && distance <= effectiveShootRange)
-        {
-            StopMoving();
-
-            if (Time.time >= lastAttackTime + attackCooldown)
-            {
-                OnShoot();
-                lastAttackTime = Time.time;
-                myAnimator.SetTrigger("Shoot");
-            }
-
-            return;
-        }
-
-        if (distance <= effectiveChargeRange)
-        {
-            if (distance > attackRange)
-            {
-                MoveTowardsPlayer();
-            }
-            else
-            {
-                StopMoving();
-            }
-
-            if (distance <= attackRange && Time.time >= lastAttackTime + attackCooldown)
-            {
-                Attack();
-            }
-        }
+        currentState = combatStyle.ChooseState(this, distance);
+        currentState.Tick(distance);
     }
 
-    void Attack()
+    public void Attack()
     {
         if (!enemyHealth.IsAlive) return;
         myAnimator.SetTrigger("Attack");
         lastAttackTime = Time.time;
+    }
+
+    public void ShootAtPlayer()
+    {
+        OnShoot();
+        lastAttackTime = Time.time;
+        myAnimator.SetTrigger("Shoot");
     }
 
     void OnShoot()
@@ -180,7 +148,7 @@ public class EnemyAI : MonoBehaviour
         hitbox.DisableHitbox();
     }
 
-    void MoveTowardsPlayer()
+    public void MoveTowardsPlayer()
     {
         if (!enemyHealth.IsAlive) return;
         if (isSteppingUp) return;
@@ -200,7 +168,7 @@ public class EnemyAI : MonoBehaviour
             myAnimator.SetBool("IsMoving", false);
             return;
         }
-        if (Mathf.Abs(dirX) < horizontalDeadzone) 
+        if (Mathf.Abs(dirX) < horizontalDeadzone)
         {
             myAnimator.SetBool("IsMoving", false);
             return;
@@ -302,12 +270,12 @@ public class EnemyAI : MonoBehaviour
         isSteppingUp = false;
     }
 
-    void StopMoving()
+    public void StopMoving()
     {
         myAnimator.SetBool("IsMoving", false);
     }
 
-    void FacePlayer()
+    public void FacePlayer()
     {
         if (!enemyHealth.IsAlive) return;
 

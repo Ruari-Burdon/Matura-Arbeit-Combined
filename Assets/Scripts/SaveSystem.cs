@@ -61,8 +61,22 @@ public class SaveSystem : MonoBehaviour
         SceneManager.LoadScene(loadedData.sceneIndex);
     }
 
-    void OnEnable() { SceneManager.sceneLoaded += OnSceneLoaded; }
-    void OnDisable() { SceneManager.sceneLoaded -= OnSceneLoaded; }
+    void OnEnable()
+    {
+        SceneManager.sceneLoaded += OnSceneLoaded;
+        Enemy.AnyEnemyDied += OnEnemyDied;
+    }
+
+    void OnDisable()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+        Enemy.AnyEnemyDied -= OnEnemyDied;
+    }
+
+    void OnEnemyDied(Enemy enemy)
+    {
+        AddDeadEnemy(enemy.GetID());
+    }
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
@@ -92,5 +106,3 @@ public class SaveSystem : MonoBehaviour
         loadedData = null;
     }
 }
-
-

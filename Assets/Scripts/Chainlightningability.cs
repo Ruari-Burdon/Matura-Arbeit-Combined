@@ -10,6 +10,23 @@ public class ChainLightningAbility : MonoBehaviour
 
     static readonly float[] damageMultipliers = { 0.75f, 0.5f, 0.25f };
 
+    Hitbox2D[] hitboxes;
+
+    void Start()
+    {
+        hitboxes = GetComponentsInChildren<Hitbox2D>(true);
+        foreach (Hitbox2D hitbox in hitboxes) hitbox.EnemyHit += TriggerChainLightning;
+    }
+
+    void OnDestroy()
+    {
+        if (hitboxes == null) return;
+        foreach (Hitbox2D hitbox in hitboxes)
+        {
+            if (hitbox != null) hitbox.EnemyHit -= TriggerChainLightning;
+        }
+    }
+
     public void TriggerChainLightning(Enemy firstEnemy)
     {
         if (!abilityEnabled) return;

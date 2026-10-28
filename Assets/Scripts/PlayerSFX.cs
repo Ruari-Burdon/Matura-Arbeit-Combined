@@ -15,8 +15,47 @@ public class PlayerSFX : MonoBehaviour
     [SerializeField] float footstepVolume = 0.5f;
 
     AudioSource audioSource;
+    PlayerHealth playerHealth;
+    PlayerMovement playerMovement;
 
     void Awake() { audioSource = GetComponent<AudioSource>(); }
+
+    void Start()
+    {
+        playerHealth = GetComponent<PlayerHealth>();
+        playerMovement = GetComponent<PlayerMovement>();
+
+        if (playerHealth != null)
+        {
+            playerHealth.Damaged += PlayHurt;
+            playerHealth.Blocked += PlayBlock;
+            playerHealth.Downed += PlayDeath;
+            playerHealth.Recovering += PlayRevive;
+        }
+
+        if (playerMovement != null)
+        {
+            playerMovement.Jumped += PlayJump;
+            playerMovement.DashStarted += PlayDash;
+        }
+    }
+
+    void OnDestroy()
+    {
+        if (playerHealth != null)
+        {
+            playerHealth.Damaged -= PlayHurt;
+            playerHealth.Blocked -= PlayBlock;
+            playerHealth.Downed -= PlayDeath;
+            playerHealth.Recovering -= PlayRevive;
+        }
+
+        if (playerMovement != null)
+        {
+            playerMovement.Jumped -= PlayJump;
+            playerMovement.DashStarted -= PlayDash;
+        }
+    }
 
     public void PlayFootstep()
     {

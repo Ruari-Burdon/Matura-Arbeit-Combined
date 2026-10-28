@@ -32,6 +32,8 @@ public class Enemy : MonoBehaviour
 
     public bool IsAlive { get; private set; } = true;
 
+    public static event System.Action<Enemy> AnyEnemyDied;
+
     public string GetID()
     {
         return enemyID;
@@ -178,8 +180,6 @@ public class Enemy : MonoBehaviour
         if (!IsAlive) return;
 
         IsAlive = false;
-        SaveSystem saveSystem = FindFirstObjectByType<SaveSystem>();
-        if (saveSystem != null) saveSystem.AddDeadEnemy(enemyID);
         knockback?.CancelKnockback();
 
         myRigidbody.linearVelocity = Vector2.zero;
@@ -208,6 +208,8 @@ public class Enemy : MonoBehaviour
             PlaySound(deathSound);
             HealPlayerOnKill();
         }
+
+        AnyEnemyDied?.Invoke(this);
     }
 
     void HealPlayerOnKill()

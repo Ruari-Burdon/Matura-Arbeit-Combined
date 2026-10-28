@@ -11,11 +11,23 @@ public class DefeatScreen : MonoBehaviour
     [SerializeField] float fadeOutTime = 1f;
 
     bool isShowing = false;
+    PlayerHealth playerHealth;
 
     void Awake()
     {
         Hide(defeatGroup);
         Hide(fadeGroup);
+    }
+
+    void Start()
+    {
+        playerHealth = FindFirstObjectByType<PlayerHealth>();
+        if (playerHealth != null) playerHealth.Died += Show;
+    }
+
+    void OnDestroy()
+    {
+        if (playerHealth != null) playerHealth.Died -= Show;
     }
 
     void Hide(CanvasGroup group)

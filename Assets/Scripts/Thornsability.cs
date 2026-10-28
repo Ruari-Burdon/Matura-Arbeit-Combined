@@ -9,6 +9,24 @@ public class ThornsAbility : MonoBehaviour
     [SerializeField] LayerMask enemyLayer;
     [SerializeField] bool abilityEnabled = true;
 
+    PlayerHealth playerHealth;
+
+    void Start()
+    {
+        playerHealth = GetComponent<PlayerHealth>();
+        if (playerHealth != null) playerHealth.Damaged += OnPlayerDamaged;
+    }
+
+    void OnDestroy()
+    {
+        if (playerHealth != null) playerHealth.Damaged -= OnPlayerDamaged;
+    }
+
+    void OnPlayerDamaged()
+    {
+        if (UpgradeManager.Has(AbilityType.Thorns)) TriggerThorns();
+    }
+
     public void TriggerThorns()
     {
         if (!abilityEnabled) return;
