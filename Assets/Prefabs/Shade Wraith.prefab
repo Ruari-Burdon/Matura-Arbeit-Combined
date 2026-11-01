@@ -215,6 +215,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2818245873931225730, guid: 8d86d2b8591733349a2ee3e787dd28b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3339207255413865716}
+    - targetCorrespondingSourceObject: {fileID: 2818245873931225730, guid: 8d86d2b8591733349a2ee3e787dd28b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7901955956605738230}
   m_SourcePrefab: {fileID: 100100000, guid: 8d86d2b8591733349a2ee3e787dd28b3, type: 3}
 --- !u!1 &7125874983239603865 stripped
 GameObject:
@@ -318,3 +321,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &7901955956605738230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7125874983239603865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d5dddd181b6b14d91a6a20543f5564, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyVFX
+  hitParticles: {fileID: 6965477712718406256, guid: 15c62469a9f34234c889c3fde1794931, type: 3}
+  critParticles: {fileID: 6965477712718406256, guid: 67e8bbe2ff78d5b40b5a0d655e609e5f, type: 3}
+  hitOffset: {x: -0.3, y: 1, z: 0}

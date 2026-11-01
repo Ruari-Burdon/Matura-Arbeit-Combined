@@ -7,9 +7,15 @@ public class Bullet : MonoBehaviour
     [SerializeField] float lifetime = 3f;
     [SerializeField] float spriteAngleOffset = 0f;
 
+    public event System.Action HitWall;
+    public event System.Action Despawning;
+
+    public Vector2 Direction => direction;
+
     Rigidbody2D myRigidBody;
     Vector2 direction;
     Transform shooter;
+    bool despawned = false;
 
     void Awake()
     {
@@ -20,7 +26,7 @@ public class Bullet : MonoBehaviour
 
     void Start()
     {
-        Destroy(gameObject, lifetime);
+        Invoke(nameof(Despawn), lifetime);
     }
 
     public void SetShooter(Transform shooterTransform)
@@ -44,6 +50,7 @@ public class Bullet : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
+        if (despawned) return;
         if (shooter != null && other.transform.IsChildOf(shooter)) return;
 
         if (other.CompareTag("Player"))
@@ -53,12 +60,22 @@ public class Bullet : MonoBehaviour
             {
                 player.TakeHit(damage, (Vector2)transform.position - direction);
             }
-            Destroy(gameObject);
+            Despawn();
             return;
         }
 
         if (other.isTrigger) return;
 
+        HitWall?.Invoke();
+        Despawn();
+    }
+
+    void Despawn()
+    {
+        if (despawned) return;
+        despawned = true;
+
+        Despawning?.Invoke();
         Destroy(gameObject);
     }
 }

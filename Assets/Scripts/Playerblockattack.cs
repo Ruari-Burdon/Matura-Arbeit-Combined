@@ -19,6 +19,12 @@ public class PlayerBlockAttack : MonoBehaviour
 
     [SerializeField] bool requireStationaryBlock = true;
 
+    // Observer: announces when the player starts or stops actually guarding
+    public bool IsGuarding { get; private set; }
+    public event System.Action<bool> GuardChanged;
+
+    public bool IsOmnidirectional => blockStrategy is OmnidirectionalBlock;
+
     void Start()
     {
         myAnimator = GetComponentInChildren<Animator>();
@@ -36,6 +42,14 @@ public class PlayerBlockAttack : MonoBehaviour
         if (upgradeManager != null) upgradeManager.UpgradesChanged -= ChooseBlockStrategy;
     }
 
+    void Update()
+    {
+        bool guarding = CanBlockNow();
+        if (guarding == IsGuarding) return;
+        IsGuarding = guarding;
+        GuardChanged?.Invoke(guarding);
+    }
+
     void ChooseBlockStrategy()
     {
         if (omnidirectionalBlock || UpgradeManager.Has(AbilityType.Block360))
@@ -44,9 +58,10 @@ public class PlayerBlockAttack : MonoBehaviour
             blockStrategy = new DirectionalBlock();
     }
 
-    public bool BlocksAttackFrom(Vector2? sourcePosition)
+    bool CanBlockNow()
     {
         if (!isBlocking) return false;
+        if (playerHealth != null && (!playerHealth.IsAlive || playerHealth.IsReviving)) return false;
 
         if (requireStationaryBlock && playerMovement != null)
         {
@@ -54,7 +69,12 @@ public class PlayerBlockAttack : MonoBehaviour
             if (!playerMovement.IsGrounded) return false;
             if (playerMovement.IsMovingHorizontally) return false;
         }
+        return true;
+    }
 
+    public bool BlocksAttackFrom(Vector2? sourcePosition)
+    {
+        if (!CanBlockNow()) return false;
         if (playerMovement == null) return true;
 
         return blockStrategy.Blocks(transform.position, playerMovement.FacingDirection, sourcePosition);

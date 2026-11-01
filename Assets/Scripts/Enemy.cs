@@ -1,6 +1,14 @@
 using UnityEngine;
 using System.Collections;
 
+public struct EnemyHitInfo
+{
+    public Enemy enemy;
+    public int damage;
+    public bool isCrit;
+    public bool fromThorns;
+}
+
 public class Enemy : MonoBehaviour
 {
     SpriteRenderer sr;
@@ -33,6 +41,10 @@ public class Enemy : MonoBehaviour
     public bool IsAlive { get; private set; } = true;
 
     public static event System.Action<Enemy> AnyEnemyDied;
+    public static event System.Action<EnemyHitInfo> AnyHit;
+    public event System.Action<EnemyHitInfo> Hit;
+    public event System.Action<bool> Died;
+    public event System.Action<bool> PoisonChanged;
 
     public string GetID()
     {
@@ -88,6 +100,7 @@ public class Enemy : MonoBehaviour
         if (!IsAlive) return;
 
         int finalDamage = playerDamage;
+        bool isCrit = false;
         UpgradeManager upgrades = UpgradeManager.Instance;
         if (!fromThorns && upgrades != null)
         {
@@ -102,6 +115,7 @@ public class Enemy : MonoBehaviour
             if (Random.value < upgrades.CritChance)
             {
                 dmg *= upgrades.CritMultiplier;
+                isCrit = true;
                 Debug.Log("Crit!");
             }
             finalDamage = Mathf.RoundToInt(dmg);
@@ -109,6 +123,16 @@ public class Enemy : MonoBehaviour
 
         PlaySound(hitSound);
         StartCoroutine(Flash(finalDamage));
+
+        EnemyHitInfo info = new EnemyHitInfo
+        {
+            enemy = this,
+            damage = finalDamage,
+            isCrit = isCrit,
+            fromThorns = fromThorns
+        };
+        Hit?.Invoke(info);
+        AnyHit?.Invoke(info);
 
         if (!fromThorns && UpgradeManager.Has(AbilityType.PoisonBlade))
         {
@@ -147,6 +171,7 @@ public class Enemy : MonoBehaviour
 
     IEnumerator Poison(int damagePerTick, float duration, float tickRate)
     {
+        PoisonChanged?.Invoke(true);
         float elapsed = 0f;
         while (elapsed < duration && IsAlive)
         {
@@ -210,6 +235,7 @@ public class Enemy : MonoBehaviour
         }
 
         AnyEnemyDied?.Invoke(this);
+        Died?.Invoke(instant);
     }
 
     void HealPlayerOnKill()

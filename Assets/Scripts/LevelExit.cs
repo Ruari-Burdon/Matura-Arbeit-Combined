@@ -11,6 +11,7 @@ public class LevelExit : MonoBehaviour
     SpriteRenderer sr;
     bool isOpen = false;
     bool isLeaving = false;
+    public event System.Action Opened;
 
     void Awake()
     {
@@ -22,6 +23,7 @@ public class LevelExit : MonoBehaviour
     {
         isOpen = true;
         if (openSprite != null) sr.sprite = openSprite;
+        Opened?.Invoke();
     }
 
     void OnTriggerStay2D(Collider2D other)

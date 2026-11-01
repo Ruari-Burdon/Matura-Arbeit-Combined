@@ -37,6 +37,8 @@ public class PlayerSFX : MonoBehaviour
         {
             playerMovement.Jumped += PlayJump;
             playerMovement.DashStarted += PlayDash;
+            playerMovement.Footstep += PlayFootstep;
+            playerMovement.Landed += PlayLand;
         }
     }
 
@@ -54,6 +56,8 @@ public class PlayerSFX : MonoBehaviour
         {
             playerMovement.Jumped -= PlayJump;
             playerMovement.DashStarted -= PlayDash;
+            playerMovement.Footstep -= PlayFootstep;
+            playerMovement.Landed -= PlayLand;
         }
     }
 

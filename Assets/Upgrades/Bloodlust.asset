@@ -16,7 +16,7 @@ MonoBehaviour:
   description: 15% Chance for each Attack to be a Critical hit dealing double Damage
   type: 2
   ability: 0
-  value: 15
+  value: 100
   icon: {fileID: 0}
   rarity: 3
   requires: {fileID: 0}

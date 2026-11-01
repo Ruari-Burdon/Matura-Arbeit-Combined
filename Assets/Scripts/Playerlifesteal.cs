@@ -5,13 +5,14 @@ public class PlayerLifesteal : MonoBehaviour
 {
     [SerializeField] int lifestealAmount = 5;
     [SerializeField] bool abilityEnabled = true;
+    [SerializeField] Hitbox2D hitbox2D;
 
-    Hitbox2D hitbox2D;
+    public event System.Action Lifestolen;
+
     PlayerHealth playerHealth;
 
     void Start()
     {
-        hitbox2D = GetComponentInChildren<Hitbox2D>();
         playerHealth = GetComponent<PlayerHealth>();
         if (hitbox2D != null) hitbox2D.EnemyHit += OnEnemyHit;
     }
@@ -23,18 +24,13 @@ public class PlayerLifesteal : MonoBehaviour
 
     void OnEnemyHit(Enemy enemy)
     {
+
         if (!playerHealth.IsAlive || playerHealth.IsReviving) return;
+        if (!abilityEnabled || !UpgradeManager.Has(AbilityType.Lifesteal)) return;
 
-        if (abilityEnabled && UpgradeManager.Has(AbilityType.Lifesteal))
-        {
-            StartCoroutine(Lifesteal());
-        }
-    }
-
-    IEnumerator Lifesteal()
-    {
+        int before = playerHealth.currentHealth;
         playerHealth.ApplyLifesteal(lifestealAmount);
-        Debug.Log("Lifesteal");
-        yield return new WaitForSeconds(0.5f);
+        if (playerHealth.currentHealth > before) Lifestolen?.Invoke();
+
     }
 }

@@ -108,6 +108,7 @@ GameObject:
   - component: {fileID: 8366005053800300889}
   - component: {fileID: 1627249369951329750}
   - component: {fileID: 6533283701440150977}
+  - component: {fileID: 1541369516348893708}
   m_Layer: 7
   m_Name: Skeletal Husk
   m_TagString: Enemy
@@ -461,3 +462,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1541369516348893708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2818245873931225730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d5dddd181b6b14d91a6a20543f5564, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyVFX
+  hitParticles: {fileID: 6965477712718406256, guid: 84bfe4516a6912a41970a9215607e160, type: 3}
+  critParticles: {fileID: 6965477712718406256, guid: 67e8bbe2ff78d5b40b5a0d655e609e5f, type: 3}
+  hitOffset: {x: 0, y: 1, z: 0}

@@ -11,6 +11,10 @@ public class EnemyKnockback : MonoBehaviour
     public bool CanBeKnockedBack => canBeKnockedBack;
     public bool IsActive { get; private set; } = false;
 
+    public event System.Action<Vector2> KnockbackStarted;
+    public event System.Action KnockbackEnded;
+    public event System.Action<Vector2> WallSlammed;
+
     Rigidbody2D myRigidbody;
     Transform player;
     Enemy enemyHealth;
@@ -31,7 +35,11 @@ public class EnemyKnockback : MonoBehaviour
     {
         StopAllCoroutines();
 
-        if (IsActive) myRigidbody.gravityScale = originalGravity;
+        if (IsActive)
+        {
+            myRigidbody.gravityScale = originalGravity;
+            KnockbackEnded?.Invoke();
+        }
         IsActive = false;
     }
 
@@ -41,6 +49,7 @@ public class EnemyKnockback : MonoBehaviour
 
         float sign = transform.position.x >= player.position.x ? 1f : -1f;
         Vector2 direction = new Vector2(sign, 0f);
+        KnockbackStarted?.Invoke(direction);
 
         originalGravity = myRigidbody.gravityScale;
         myRigidbody.gravityScale = 0f;
@@ -75,10 +84,12 @@ public class EnemyKnockback : MonoBehaviour
 
         myRigidbody.gravityScale = originalGravity;
         myRigidbody.linearVelocity = Vector2.zero;
+        KnockbackEnded?.Invoke();
         IsActive = false;
 
         if (blocked && enemyHealth.IsAlive)
         {
+            WallSlammed?.Invoke(direction);
             enemyHealth.Die();
         }
     }

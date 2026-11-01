@@ -30,6 +30,11 @@ public class PlayerMovement : MonoBehaviour
 
     public event System.Action Jumped;
     public event System.Action DashStarted;
+    public event System.Action Footstep;
+    public event System.Action Landed;
+    public event System.Action AirJumped;
+    [SerializeField] float minAirTimeForLanding = 20f;
+    float airTime = 0f;
 
     public PlayerMovementState MoveState { get; private set; }
     public PlayerMovementState ClimbState { get; private set; }
@@ -87,6 +92,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        CheckLanding();
         if(!IsControllable){return;}
         if (IsGrounded) airJumpsUsed = 0;
         state.Tick();
@@ -127,6 +133,7 @@ public class PlayerMovement : MonoBehaviour
         {
             airJumpsUsed++;
             Jump();
+            AirJumped?.Invoke();
         }
     }
 
@@ -164,11 +171,29 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    public void OnFootstepFrame()
+    {
+        if (IsGrounded) Footstep?.Invoke();
+    }
+
     public void Climb()
     {
         Vector2 climbVelocity = new Vector2 (myRigidbody.linearVelocity.x, moveInput.y * climbSpeed);
         myRigidbody.linearVelocity = climbVelocity;
         myRigidbody.gravityScale = 0;
+    }
+    void CheckLanding()
+    {
+        if (IsClimbing) { airTime = 0f; return; }
+
+        if (!IsGrounded)
+        {
+            airTime += Time.deltaTime;
+            return;
+        }
+
+        if (airTime >= minAirTimeForLanding) Landed?.Invoke();
+        airTime = 0f;
     }
 
     public void ResetGravity()
