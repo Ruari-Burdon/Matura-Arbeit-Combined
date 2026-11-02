@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Dominion of Hades
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Dominion of Hades
-  description: Deal an additional 30% Damage when below 50% health
+  upgradeName: DOMINION OF HADES
+  description: DEAL AN ADDITIONAL 30% DAMAGE WHEN BELOW 50% HEALTH
   type: 7
   ability: 0
   value: 30
-  icon: {fileID: 0}
+  icon: {fileID: -934740592768701438, guid: be392739d823f6e42948802ffd694e75, type: 3}
   rarity: 2
   requires: {fileID: 11400000, guid: e815653dc2f0aaa4dab7876ae55b9007, type: 2}

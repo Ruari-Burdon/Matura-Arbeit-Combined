@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Kiss of Life
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Kiss of Life
-  description: 'Heal +2HP with every hit you land '
+  upgradeName: KISS OF LIFE
+  description: 'HEAL +2 HP ON EVERY ATTACK LANDED '
   type: 3
   ability: 2
   value: 0
-  icon: {fileID: 0}
+  icon: {fileID: -969107161186235197, guid: 1d3757eede15d7e4a9f1fca33627d0b6, type: 3}
   rarity: 3
-  requires: {fileID: 0}
+  requires: {fileID: 11400000, guid: b818624b219e8134db9ad66087c9b9ac, type: 2}

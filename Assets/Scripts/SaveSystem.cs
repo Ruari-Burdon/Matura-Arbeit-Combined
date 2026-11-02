@@ -6,19 +6,55 @@ using UnityEngine.SceneManagement;
 public class SaveSystem : MonoBehaviour
 {
     private string savePath;
+    private string progressPath;
     private SaveData loadedData;
     private List<string> deadEnemies = new List<string>();
+
+    UpgradeManager upgradeManager;
+    bool isDuplicate = false;
 
     void Awake()
     {
         if (FindObjectsByType<SaveSystem>(FindObjectsSortMode.None).Length > 1)
         {
+            isDuplicate = true;
             Destroy(gameObject);
             return;
         }
         DontDestroyOnLoad(gameObject);
         savePath = Application.persistentDataPath + "/save.json";
+        progressPath = Application.persistentDataPath + "/progress.json";
     }
+
+    void Start()
+    {
+        if (isDuplicate) return;
+
+        upgradeManager = UpgradeManager.Instance;
+        if (upgradeManager == null) return;
+
+        LoadProgress();
+        upgradeManager.UpgradesChanged += SaveProgress;
+    }
+
+    void OnDestroy()
+    {
+        if (upgradeManager != null) upgradeManager.UpgradesChanged -= SaveProgress;
+    }
+
+    void SaveProgress()
+    {
+        ProgressData progress = new ProgressData { upgrades = upgradeManager.GetUpgradeNames() };
+        File.WriteAllText(progressPath, JsonUtility.ToJson(progress, true));
+    }
+
+    void LoadProgress()
+    {
+        if (!File.Exists(progressPath)) return;
+        ProgressData progress = JsonUtility.FromJson<ProgressData>(File.ReadAllText(progressPath));
+        upgradeManager.RestoreUpgrades(progress.upgrades);
+    }
+
 
     public void AddDeadEnemy(string id)
     {
@@ -31,6 +67,7 @@ public class SaveSystem : MonoBehaviour
         data.sceneIndex = SceneManager.GetActiveScene().buildIndex;
         data.playerPosition = FindFirstObjectByType<PlayerMovement>().GetPosition();
         data.playerHealth = FindFirstObjectByType<PlayerHealth>().GetHealth();
+        data.lives = FindFirstObjectByType<PlayerHealth>().GetLives();
         LevelManager level = FindFirstObjectByType<LevelManager>();
         data.rewardTaken = level != null && level.RewardTaken;
 
@@ -43,7 +80,6 @@ public class SaveSystem : MonoBehaviour
         {
             data.enemies.Add(new EnemyData { id = id, health = 0, isAlive = false });
         }
-        if (UpgradeManager.Instance != null) data.upgrades = UpgradeManager.Instance.GetUpgradeNames();
 
         File.WriteAllText(savePath, JsonUtility.ToJson(data, true));
         Debug.Log("Saved to " + savePath);
@@ -57,7 +93,6 @@ public class SaveSystem : MonoBehaviour
             return;
         }
         loadedData = JsonUtility.FromJson<SaveData>(File.ReadAllText(savePath));
-        if (UpgradeManager.Instance != null) UpgradeManager.Instance.RestoreUpgrades(loadedData.upgrades);
         SceneManager.LoadScene(loadedData.sceneIndex);
     }
 
@@ -85,6 +120,7 @@ public class SaveSystem : MonoBehaviour
 
         FindFirstObjectByType<PlayerMovement>().SetPosition(loadedData.playerPosition);
         FindFirstObjectByType<PlayerHealth>().SetHealth(loadedData.playerHealth);
+        FindFirstObjectByType<PlayerHealth>().SetLives(loadedData.lives);
 
         deadEnemies.Clear();
         foreach (Enemy enemy in FindObjectsByType<Enemy>(FindObjectsSortMode.None))
@@ -100,9 +136,15 @@ public class SaveSystem : MonoBehaviour
         }
         loadedData = null;
     }
+
     public void ResetProgress()
     {
         deadEnemies.Clear();
         loadedData = null;
+    }
+
+    public void DeleteRunSave()
+    {
+        if (File.Exists(savePath)) File.Delete(savePath);
     }
 }

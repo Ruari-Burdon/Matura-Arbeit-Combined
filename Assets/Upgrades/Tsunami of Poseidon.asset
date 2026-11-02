@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Tsunami of Poseidon
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Tsunami of Posidon
-  description: Deals an additional +30% damage all enemies with full health
+  upgradeName: TSUNAMI OF POSEIDON
+  description: DEALS AN ADDITIONAL +30% DAMAGE TO ALL ENEMIES WITH FULL HEALTH
   type: 8
   ability: 0
   value: 30
-  icon: {fileID: 0}
+  icon: {fileID: -8458819805471715380, guid: ba5c845700094234da5850b650478c47, type: 3}
   rarity: 2
   requires: {fileID: 11400000, guid: dbe6d2b3c6e8dda48a7a7faee47a902e, type: 2}

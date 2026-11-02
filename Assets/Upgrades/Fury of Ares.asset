@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Fury of Ares
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Fury of Ares
-  description: 'Increases Damage by +30% '
+  upgradeName: FURY OF ARES
+  description: 'INCREASES DAMAGE BY +30% '
   type: 0
   ability: 0
   value: 30
-  icon: {fileID: 0}
+  icon: {fileID: 2732546840651814322, guid: 30bf6b243c616d544ab4a9d6e2449c2c, type: 3}
   rarity: 2
   requires: {fileID: 11400000, guid: f52ab26523210ca4a9e432fdfe6507b5, type: 2}

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Bloodlust
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Bloodlust
-  description: 15% Chance for each Attack to be a Critical hit dealing double Damage
+  upgradeName: BLOODLUST
+  description: 15% CHANCE FOR EACH ATTACK TO BE A CRITICAL HIT DEALING DOUBLE DAMAGE
   type: 2
   ability: 0
   value: 100
-  icon: {fileID: 0}
+  icon: {fileID: 2732546840651814322, guid: 30bf6b243c616d544ab4a9d6e2449c2c, type: 3}
   rarity: 3
-  requires: {fileID: 0}
+  requires: {fileID: 11400000, guid: 36f5d7dec14fc314a82bfb322b1c7303, type: 2}

@@ -49,7 +49,7 @@ public class DefeatScreen : MonoBehaviour
         yield return StartCoroutine(Fade(defeatGroup, fadeInTime));
         yield return new WaitForSeconds(holdTime);
         yield return StartCoroutine(Fade(fadeGroup, fadeOutTime));
-        StartScreenManager.StartNewRun();
+        StartScreenManager.RestartRun();
     }
 
     IEnumerator Fade(CanvasGroup group, float duration)

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Harvest of Demeter
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Harvest of Demeter
-  description: +25 maximum Health
+  upgradeName: HARVEST OF DEMETER
+  description: +25 MAXIMUM HEALTH
   type: 1
   ability: 0
   value: 25
-  icon: {fileID: 0}
+  icon: {fileID: 2657898285800302012, guid: 22da2cad626fbf94a9e0cd8e3a5a3527, type: 3}
   rarity: 2
   requires: {fileID: 11400000, guid: efb4bf74f6c0bcf4898fb6a9a12e5164, type: 2}

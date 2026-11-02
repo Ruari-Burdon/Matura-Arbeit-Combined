@@ -7,7 +7,7 @@ public class Bullet : MonoBehaviour
     [SerializeField] float lifetime = 3f;
     [SerializeField] float spriteAngleOffset = 0f;
 
-    public event System.Action HitWall;
+    public event System.Action<bool> Impacted; // true = hit a wall, false = hit the player
     public event System.Action Despawning;
 
     public Vector2 Direction => direction;
@@ -66,7 +66,7 @@ public class Bullet : MonoBehaviour
 
         if (other.isTrigger) return;
 
-        HitWall?.Invoke();
+        Impacted?.Invoke(true);
         Despawn();
     }
 

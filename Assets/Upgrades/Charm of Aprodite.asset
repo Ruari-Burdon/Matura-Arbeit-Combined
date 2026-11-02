@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Charm of Aprodite
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Charm of Aphrodite
-  description: 'Every kill heals +2HP '
+  upgradeName: CHARM OF APHRODITE
+  description: 'EVERY KILL HEALS +2 HP '
   type: 6
   ability: 0
   value: 2
-  icon: {fileID: 0}
+  icon: {fileID: -969107161186235197, guid: 1d3757eede15d7e4a9f1fca33627d0b6, type: 3}
   rarity: 0
   requires: {fileID: 0}

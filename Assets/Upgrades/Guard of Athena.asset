@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Guard of Athena
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Guard of Athena
-  description: Reduceds damage taken by 10%
+  upgradeName: GUARD OF ATHENA
+  description: REDUCES DAMAGE TAKEN BY 10%
   type: 4
   ability: 0
   value: 10
-  icon: {fileID: 0}
+  icon: {fileID: -159874218907752697, guid: f63d20529ca76294eadfe1fda77f8d0d, type: 3}
   rarity: 0
   requires: {fileID: 0}

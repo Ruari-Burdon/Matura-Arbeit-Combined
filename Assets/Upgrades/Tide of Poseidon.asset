@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Tide of Poseidon
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Tide of Posidon
-  description: Deals an additional +10% damage all enemies with full health
+  upgradeName: TIDE OF POSEIDON
+  description: DEALS AN ADDITIONAL +10% DAMAGE TO ALL ENEMIES WITH FULL HEALTH
   type: 8
   ability: 0
   value: 10
-  icon: {fileID: 0}
+  icon: {fileID: -8458819805471715380, guid: ba5c845700094234da5850b650478c47, type: 3}
   rarity: 0
   requires: {fileID: 0}

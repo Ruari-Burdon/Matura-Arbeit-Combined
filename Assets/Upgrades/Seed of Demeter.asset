@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Seed of Demeter
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Seed of Demeter
-  description: +10 maximum Health
+  upgradeName: SEED OF DEMETER
+  description: +10 MAXIMUM HEALTH
   type: 1
   ability: 0
   value: 10
-  icon: {fileID: 0}
+  icon: {fileID: 2657898285800302012, guid: 22da2cad626fbf94a9e0cd8e3a5a3527, type: 3}
   rarity: 0
   requires: {fileID: 0}

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Blight of the Harvest
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Blight of the Harvest
-  description: Attacks poison enemies, dealing 2 damage every second for 3 seconds
+  upgradeName: BLIGHT OF THE HARVEST
+  description: ATTACKS POISON ENEMIES, DEALING 2 DAMAGE EVERY SECOND FOR 3 SECONDS
   type: 3
   ability: 4
   value: 0
-  icon: {fileID: 0}
+  icon: {fileID: 2657898285800302012, guid: 22da2cad626fbf94a9e0cd8e3a5a3527, type: 3}
   rarity: 3
-  requires: {fileID: 0}
+  requires: {fileID: 11400000, guid: 842e88edf793ea04084816c8eca7236f, type: 2}

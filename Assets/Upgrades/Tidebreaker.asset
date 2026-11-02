@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Tidebreaker
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Tidebreaker
-  description: 'Every hit has a 25% chance to slam enemies back. Any Enemies slammed
-    into a wall are killed instantly. '
+  upgradeName: TIDEBREAKER
+  description: 'EVERY HIT HAS A 25% CHANCE TO KNOCK ENEMIES BACK. ANY ENEMIES SLAMMED
+    INTO A WALL ARE KILLED INSTANTLY. '
   type: 3
   ability: 7
   value: 0
-  icon: {fileID: 0}
+  icon: {fileID: -8458819805471715380, guid: ba5c845700094234da5850b650478c47, type: 3}
   rarity: 3
-  requires: {fileID: 0}
+  requires: {fileID: 11400000, guid: fc5548d503ee0764fb1333e7e82db2ff, type: 2}

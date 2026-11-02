@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Second Death
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Second Death
-  description: Once per run, revive with half your health when you fall
+  upgradeName: SECOND DEATH
+  description: ONCE PER RUN, REVIVE WITH HALF YOUR HEALTH INSTEAD OF BEING DEFEATED
   type: 3
   ability: 6
   value: 0
-  icon: {fileID: 0}
+  icon: {fileID: -934740592768701438, guid: be392739d823f6e42948802ffd694e75, type: 3}
   rarity: 3
-  requires: {fileID: 0}
+  requires: {fileID: 11400000, guid: 7f939fb21b0342e4cb9431b075e07933, type: 2}

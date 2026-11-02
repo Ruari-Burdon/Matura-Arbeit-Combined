@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Allure of Aprodite
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Allure of Aphrodite
-  description: 'Every kill heals +3HP '
+  upgradeName: ALLURE OF APHRODITE
+  description: EVERY KILL HEALS +3HP
   type: 6
   ability: 0
   value: 3
-  icon: {fileID: 0}
+  icon: {fileID: -969107161186235197, guid: 1d3757eede15d7e4a9f1fca33627d0b6, type: 3}
   rarity: 1
   requires: {fileID: 11400000, guid: 526245789ec0ea84cad40a540d6f647b, type: 2}

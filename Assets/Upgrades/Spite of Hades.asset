@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04413e1881b84934db0a7dc3d0bf0afa, type: 3}
   m_Name: Spite of Hades
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: Spite of Hades
-  description: Deal an additional +15% Damage when below 50% health
+  upgradeName: SPITE OF HADES
+  description: DEAL AN ADDITIONAL +15% DAMAGE WHEN BELOW 50% HEALTH
   type: 7
   ability: 0
   value: 15
-  icon: {fileID: 0}
+  icon: {fileID: -934740592768701438, guid: be392739d823f6e42948802ffd694e75, type: 3}
   rarity: 0
   requires: {fileID: 0}

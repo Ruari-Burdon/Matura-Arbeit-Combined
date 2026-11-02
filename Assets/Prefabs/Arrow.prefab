@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 6176812778605227655}
   - component: {fileID: 390461346113229473}
   - component: {fileID: 8620953575342225722}
+  - component: {fileID: 4702919379158720983}
   m_Layer: 8
   m_Name: Arrow
   m_TagString: Untagged
@@ -199,6 +200,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BulletVFX
   trail: {fileID: 1633243741886761114}
   trailFadeTime: 0.5
+--- !u!114 &4702919379158720983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3115059493513278435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3851286fddf87964ca980b35800f76a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StuckInWallImpact
   bulletSprite: {fileID: 1369514575038499223}
   stuckDuration: 3
   stuckFadeTime: 0.5

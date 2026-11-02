@@ -16,7 +16,6 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] bool canMelee = true;
     [SerializeField] float facingDeadzone = 0.2f;
     [SerializeField] float horizontalDeadzone = 0.2f;
-    [SerializeField] float shootTime = 0.65f;
 
     [Header("Step-up")]
     [SerializeField] bool canStepUp = true;
@@ -109,28 +108,23 @@ public class EnemyAI : MonoBehaviour
 
     public void ShootAtPlayer()
     {
-        OnShoot();
         lastAttackTime = Time.time;
         myAnimator.SetTrigger("Shoot");
     }
 
-    void OnShoot()
+    // Called by an animation event on the release frame of the Shoot clip
+    public void FireProjectile()
     {
-        StartCoroutine(Shoot());
-    }
+        if (!enemyHealth.IsAlive || (knockback != null && knockback.IsActive)) return;
 
-    IEnumerator Shoot()
-    {
-        yield return new WaitForSeconds(shootTime);
-        if (!enemyHealth.IsAlive || (knockback != null && knockback.IsActive)) yield break;
         GameObject bullet = Instantiate(Bullet, Gun.position, Quaternion.identity);
-        Vector2 dir = (player.position - Gun.position);
+        Vector2 dir = player.position - Gun.position;
         dir.y = 0;
         dir = dir.normalized;
+
         Bullet bulletScript = bullet.GetComponent<Bullet>();
         bulletScript.SetShooter(transform);
         bulletScript.SetDirection(dir);
-        yield return new WaitForSeconds(0.5f);
     }
 
     public void EnableHitbox()
