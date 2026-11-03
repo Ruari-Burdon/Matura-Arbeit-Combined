@@ -9,6 +9,15 @@ EditorBuildSettings:
     path: Assets/Scenes/Cover Scene.unity
     guid: 3053304857e0e924d8fc3ec64004aeac
   - enabled: 1
+    path: Assets/Scenes/Level 1.unity
+    guid: e3cfbd4e2978b0341a3c46953d3cbcea
+  - enabled: 1
+    path: Assets/Scenes/Level 2.unity
+    guid: 2004645f82c6a584985a5160fa35354a
+  - enabled: 1
+    path: Assets/Scenes/Level 3.unity
+    guid: c774c9501b09f7f458b5c0a59d2f814f
+  - enabled: 1
     path: Assets/Scenes/Test Scene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1

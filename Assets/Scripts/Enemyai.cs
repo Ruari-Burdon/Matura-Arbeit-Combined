@@ -56,6 +56,7 @@ public class EnemyAI : MonoBehaviour
     void Start()
     {
         Transform playerTransform = GameObject.FindGameObjectWithTag("Player").transform;
+        Debug.Log("EnemyAI found: " + playerTransform.name + ", has PlayerHealth: " + (playerTransform.GetComponent<PlayerHealth>() != null));
         player = playerTransform;
         playerHealth = playerTransform.GetComponent<PlayerHealth>();
 

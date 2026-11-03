@@ -13,6 +13,7 @@ public class PlayerSFX : MonoBehaviour
     [SerializeField] AudioClip landSound;
     [SerializeField] AudioClip reviveSound;
     [SerializeField] float footstepVolume = 0.5f;
+    [SerializeField] float blockVolume = 0.5f;
 
     AudioSource audioSource;
     PlayerHealth playerHealth;
@@ -73,7 +74,10 @@ public class PlayerSFX : MonoBehaviour
     public void PlayDash() { Play(dashSound); }
     public void PlayHurt() { Play(hurtSound); }
     public void PlayDeath() { Play(deathSound); }
-    public void PlayBlock() { Play(blockSound); }
+    public void PlayBlock() 
+    { 
+        Play(blockSound, blockVolume); 
+    }
 
     void Play(AudioClip clip, float volume = 1f)
     {

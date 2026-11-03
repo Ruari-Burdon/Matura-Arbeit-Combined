@@ -19,6 +19,7 @@ public class PlayerMovement : MonoBehaviour
     Animator myAnimator;
     CapsuleCollider2D BodyCollider;
     PlayerHealth playerHealth;
+    ContactFilter2D groundFilter;
     bool canShoot = true;
     int facingDirection = 1;
     public int FacingDirection => facingDirection;
@@ -45,7 +46,7 @@ public class PlayerMovement : MonoBehaviour
 
     public bool IsDashing => state is PlayerDashState;
     public bool IsClimbing => state is PlayerClimbState;
-    public bool IsGrounded => FeetCollider.IsTouchingLayers(LayerMask.GetMask("Ground", "Enemy"));
+    public bool IsGrounded => FeetCollider.IsTouching(groundFilter);
     public bool IsMovingHorizontally => Mathf.Abs(moveInput.x) > Mathf.Epsilon;
     public bool TouchingClimbable => FeetCollider.IsTouchingLayers(LayerMask.GetMask("Climbing"));
 
@@ -61,6 +62,9 @@ public class PlayerMovement : MonoBehaviour
         ClimbState = new PlayerClimbState(this);
         DashState = new PlayerDashState(this);
         state = MoveState;
+        groundFilter = new ContactFilter2D();
+        groundFilter.SetLayerMask(LayerMask.GetMask("Ground", "Enemy"));
+        groundFilter.SetNormalAngle(45f, 135f);
     }
 
     void Start()

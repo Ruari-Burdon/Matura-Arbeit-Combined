@@ -4,18 +4,17 @@ using UnityEngine.SceneManagement;
 
 public class PauseMenuManager : MonoBehaviour
 {
-    private GameObject pauseMenuUI;
+    [SerializeField] GameObject pauseMenuUI;
     private PlayerMovement player;
     private bool isPaused = false;
 
     void Start()
     {
-        pauseMenuUI = GameObject.Find("Canvas/PauseMenu");
         player = FindFirstObjectByType<PlayerMovement>();
         if (pauseMenuUI != null)
             pauseMenuUI.SetActive(false);
         else
-            Debug.LogError("PauseMenu not found!");
+            Debug.LogError("PauseMenu not assigned!");
     }
 
     void Update()
