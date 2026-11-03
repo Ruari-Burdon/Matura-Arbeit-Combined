@@ -9,18 +9,42 @@ EditorBuildSettings:
     path: Assets/Scenes/Cover Scene.unity
     guid: 3053304857e0e924d8fc3ec64004aeac
   - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: fc2b3a1057a8a0b4aa838a13565b00d4
+  - enabled: 1
     path: Assets/Scenes/Level 1.unity
-    guid: e3cfbd4e2978b0341a3c46953d3cbcea
+    guid: ae8e3bd42d51a914295489b2e3931595
   - enabled: 1
     path: Assets/Scenes/Level 2.unity
-    guid: 2004645f82c6a584985a5160fa35354a
+    guid: be86688d0a97a4740ab10b932bfc6278
   - enabled: 1
     path: Assets/Scenes/Level 3.unity
+    guid: e3cfbd4e2978b0341a3c46953d3cbcea
+  - enabled: 1
+    path: Assets/Scenes/Level 4.unity
+    guid: 2004645f82c6a584985a5160fa35354a
+  - enabled: 1
+    path: Assets/Scenes/Level 5.unity
+    guid: 109183658ed1eef409fd660fd3db9536
+  - enabled: 1
+    path: Assets/Scenes/Level 6.unity
     guid: c774c9501b09f7f458b5c0a59d2f814f
   - enabled: 1
+    path: Assets/Scenes/Level 7.unity
+    guid: 277dd48ca013acd408edb06f57243234
+  - enabled: 1
+    path: Assets/Scenes/Level 8.unity
+    guid: 921aecac62286b64a99b8546abd4757f
+  - enabled: 1
+    path: Assets/Scenes/Level 9.unity
+    guid: 316404122e6770e45963a52d0a3d61e8
+  - enabled: 1
+    path: Assets/Scenes/Level 10.unity
+    guid: 04c0af3f519cbe44995391199b77313d
+  - enabled: 0
     path: Assets/Scenes/Test Scene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Test Scene 1.unity
     guid: e5fa93b100e26b9409e9ebc8a4e4b556
   m_configObjects:

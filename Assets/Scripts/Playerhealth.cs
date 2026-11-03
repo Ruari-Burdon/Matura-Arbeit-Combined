@@ -102,10 +102,7 @@ public class PlayerHealth : MonoBehaviour
         state.TakeHit(damage, sourcePosition);
     }
 
-    void OnHeal()
-    {
-        state.Heal(10);
-    }
+    //void OnHeal(){state.Heal(10);}
 
     public void ApplyLifesteal(int amount)
     {

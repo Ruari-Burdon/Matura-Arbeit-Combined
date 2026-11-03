@@ -20,7 +20,6 @@ public class SaveData
     public List<EnemyData> enemies = new List<EnemyData>();
 }
 
-// Permanent progress, kept across deaths and saved automatically
 [System.Serializable]
 public class ProgressData
 {

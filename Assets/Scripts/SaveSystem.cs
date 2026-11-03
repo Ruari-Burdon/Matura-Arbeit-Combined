@@ -21,6 +21,7 @@ public class SaveSystem : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+        transform.SetParent(null);
         DontDestroyOnLoad(gameObject);
         savePath = Application.persistentDataPath + "/save.json";
         progressPath = Application.persistentDataPath + "/progress.json";

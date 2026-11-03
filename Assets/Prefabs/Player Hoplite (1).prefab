@@ -625,7 +625,8 @@ MonoBehaviour:
   blockSound: {fileID: 8300000, guid: 564df40d9b9bedc4f8c0163fb6ba0fd4, type: 3}
   landSound: {fileID: 8300000, guid: f115087e96ce2b24b9502e87f2e84bbf, type: 3}
   reviveSound: {fileID: 8300000, guid: 82fdd41c5bc0970418408b702165b9d8, type: 3}
-  footstepVolume: 0.3
+  footstepVolume: 0.6
+  blockVolume: 0.3
 --- !u!1 &3082224394680382241
 GameObject:
   m_ObjectHideFlags: 0
