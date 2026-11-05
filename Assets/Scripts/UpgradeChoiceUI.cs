@@ -10,12 +10,12 @@ public class UpgradeChoiceUI : MonoBehaviour
     [SerializeField] float inputDelay = 1f;
     [SerializeField] float continuationWeight = 3f;
 
-    LevelManager levelManager;
+    System.Action onChosen;
     public event System.Action<bool> VisibilityChanged;
 
-    public void Show(LevelManager manager)
+    public void Show(System.Action whenChosen)
     {
-        levelManager = manager;
+        onChosen = whenChosen;
 
         List<UpgradeData> options = new List<UpgradeData>();
         foreach (UpgradeData u in upgradePool)
@@ -23,10 +23,9 @@ public class UpgradeChoiceUI : MonoBehaviour
             if (IsAvailable(u)) options.Add(u);
         }
 
-        // Every upgrade already owned: skip the screen and open the exit straight away
         if (options.Count == 0)
         {
-            levelManager.OpenExit();
+            onChosen?.Invoke();
             return;
         }
 
@@ -56,7 +55,7 @@ public class UpgradeChoiceUI : MonoBehaviour
         gameObject.SetActive(false);
         VisibilityChanged?.Invoke(false);
         Time.timeScale = 1f;
-        levelManager.OpenExit();
+        onChosen?.Invoke();
     }
 
     bool IsAvailable(UpgradeData u)

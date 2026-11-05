@@ -3,6 +3,8 @@ using UnityEngine.SceneManagement;
 
 public class StartScreenManager : MonoBehaviour
 {
+
+
     public void QuitGame()
     {
         Application.Quit();
@@ -19,11 +21,6 @@ public class StartScreenManager : MonoBehaviour
     public static void StartNewGame()
     {
         if (UpgradeManager.Instance != null) UpgradeManager.Instance.ResetUpgrades();
-        RestartRun();
-    }
-
-    public static void RestartRun()
-    {
         SaveSystem saveSystem = FindFirstObjectByType<SaveSystem>();
         if (saveSystem != null)
         {
@@ -32,5 +29,19 @@ public class StartScreenManager : MonoBehaviour
         }
         PlayerHealth.ResetCarriedHealth();
         SceneManager.LoadScene(1);
+    }
+
+
+    public static void RestartRun()
+    {
+        Time.timeScale = 1f;
+        SaveSystem saveSystem = FindFirstObjectByType<SaveSystem>();
+        if (saveSystem != null)
+        {
+            saveSystem.ResetProgress();
+            saveSystem.DeleteRunSave();
+        }
+        PlayerHealth.ResetCarriedHealth();
+        SceneManager.LoadScene(2);
     }
 }

@@ -2026,33 +2026,9 @@ PrefabInstance:
       propertyPath: AnimatedTarget
       value: 
       objectReference: {fileID: 488126186}
-    - target: {fileID: 1655677746005625485, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: HashOfParent.Array.size
-      value: 12
-      objectReference: {fileID: 0}
-    - target: {fileID: 6230419653556960989, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 6630333495734141161, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_Name
       value: Level Essentials
-      objectReference: {fileID: 0}
-    - target: {fileID: 6799155962486706250, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 33
-      objectReference: {fileID: 0}
-    - target: {fileID: 6799155962486706250, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 8.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 7337628363858286788, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -33
-      objectReference: {fileID: 0}
-    - target: {fileID: 7337628363858286788, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -3.1816301
       objectReference: {fileID: 0}
     - target: {fileID: 8316879517378867521, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2098,14 +2074,6 @@ PrefabInstance:
       propertyPath: Target.TrackingTarget
       value: 
       objectReference: {fileID: 1828247674}
-    - target: {fileID: 9197238983832195692, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9197238983832195692, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 5.31837
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

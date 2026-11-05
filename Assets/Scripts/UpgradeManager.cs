@@ -10,10 +10,14 @@ public class UpgradeManager : MonoBehaviour
     [SerializeField] float poisonDuration = 3f;
     [SerializeField] float poisonTickRate = 1f;
     List<UpgradeData> activeUpgrades = new List<UpgradeData>();
+    List<int> clearedLevels = new List<int>();
+
     [SerializeField] UpgradeData[] allUpgrades;
+
 
     public event System.Action<UpgradeData> UpgradeAdded;
     public event System.Action UpgradesChanged;
+    public event System.Action LevelsChanged;
 
     void Awake()
     {
@@ -39,9 +43,11 @@ public class UpgradeManager : MonoBehaviour
     {
         activeUpgrades.Clear();
         UpgradesChanged?.Invoke();
+        clearedLevels.Clear();
+        LevelsChanged?.Invoke();
     }
 
-        public List<string> GetUpgradeNames()
+    public List<string> GetUpgradeNames()
     {
         List<string> names = new List<string>();
         foreach (UpgradeData u in activeUpgrades) names.Add(u.name);
@@ -58,6 +64,28 @@ public class UpgradeManager : MonoBehaviour
             else Debug.LogWarning("Upgrade not found: " + n);
         }
         UpgradesChanged?.Invoke();
+    }
+    public bool IsLevelCleared(int buildIndex)
+    {
+        return clearedLevels.Contains(buildIndex);
+    }
+
+    public void MarkLevelCleared(int buildIndex)
+    {
+        if (clearedLevels.Contains(buildIndex)) return;
+        clearedLevels.Add(buildIndex);
+        LevelsChanged?.Invoke();
+    }
+
+    public List<int> GetClearedLevels()
+    {
+        return new List<int>(clearedLevels);
+    }
+
+    public void RestoreClearedLevels(List<int> levels)
+    {
+        clearedLevels = new List<int>(levels);
+        LevelsChanged?.Invoke();
     }
 
     float Total(UpgradeType type)
@@ -95,4 +123,6 @@ public class UpgradeManager : MonoBehaviour
     {
         return Instance != null && Instance.HasAbility(ability);
     }
+
+
 }

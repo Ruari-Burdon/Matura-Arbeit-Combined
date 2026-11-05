@@ -41,6 +41,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level 10.unity
     guid: 04c0af3f519cbe44995391199b77313d
+  - enabled: 1
+    path: Assets/Scenes/Ending.unity
+    guid: ff7c127a04cb1bb438291f0078ae674a
   - enabled: 0
     path: Assets/Scenes/Test Scene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02

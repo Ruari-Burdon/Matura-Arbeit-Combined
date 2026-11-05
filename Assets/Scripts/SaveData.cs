@@ -24,4 +24,5 @@ public class SaveData
 public class ProgressData
 {
     public List<string> upgrades = new List<string>();
+    public List<int> clearedLevels = new List<int>();
 }

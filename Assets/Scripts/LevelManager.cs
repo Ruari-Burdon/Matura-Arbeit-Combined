@@ -1,10 +1,12 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class LevelManager : MonoBehaviour
 {
     [SerializeField] LevelExit exit;
     [SerializeField] UpgradeChoiceUI upgradeChoice;
+
     Enemy[] enemies;
     bool levelCleared = false;
 
@@ -42,7 +44,13 @@ public class LevelManager : MonoBehaviour
 
     void OnLevelCleared()
     {
-        if (RewardTaken) { OpenExit(); return; }
+        int level = SceneManager.GetActiveScene().buildIndex;
+        UpgradeManager upgrades = UpgradeManager.Instance;
+        if (RewardTaken || (upgrades != null && upgrades.IsLevelCleared(level)))
+        {
+            OpenExit();
+            return;
+        }
         StartCoroutine(WaitForShowingCards());
 
     }
@@ -50,7 +58,7 @@ public class LevelManager : MonoBehaviour
     IEnumerator WaitForShowingCards()
     {
         yield return new WaitForSeconds(3f);
-        if (upgradeChoice != null) upgradeChoice.Show(this);
+        if (upgradeChoice != null) upgradeChoice.Show(OpenExit);
         else OpenExit();
     }
 
@@ -58,6 +66,8 @@ public class LevelManager : MonoBehaviour
     {
         if (exit != null) exit.Open();
         RewardTaken = true;
+        if (UpgradeManager.Instance != null)
+        UpgradeManager.Instance.MarkLevelCleared(SceneManager.GetActiveScene().buildIndex);
     }
     public bool RewardTaken { get; private set; }
 

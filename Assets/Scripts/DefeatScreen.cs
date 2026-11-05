@@ -5,6 +5,8 @@ public class DefeatScreen : MonoBehaviour
 {
     [SerializeField] CanvasGroup defeatGroup;
     [SerializeField] CanvasGroup fadeGroup;
+    [SerializeField] BlessingIntro blessingIntro;
+    [SerializeField] UpgradeChoiceUI upgradeChoice;
     [SerializeField] float delayBeforeShow = 1f;
     [SerializeField] float fadeInTime = 0.5f;
     [SerializeField] float holdTime = 2f;
@@ -49,7 +51,17 @@ public class DefeatScreen : MonoBehaviour
         yield return StartCoroutine(Fade(defeatGroup, fadeInTime));
         yield return new WaitForSeconds(holdTime);
         yield return StartCoroutine(Fade(fadeGroup, fadeOutTime));
-        StartScreenManager.RestartRun();
+
+        if (blessingIntro != null && upgradeChoice != null)
+        {
+            blessingIntro.Play(upgradeChoice, StartScreenManager.RestartRun);
+            Hide(fadeGroup);
+            Hide(defeatGroup);
+        }
+        else
+        {
+            StartScreenManager.RestartRun();
+        }
     }
 
     IEnumerator Fade(CanvasGroup group, float duration)

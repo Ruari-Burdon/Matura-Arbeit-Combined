@@ -36,16 +36,22 @@ public class SaveSystem : MonoBehaviour
 
         LoadProgress();
         upgradeManager.UpgradesChanged += SaveProgress;
+        upgradeManager.LevelsChanged += SaveProgress;
     }
 
     void OnDestroy()
     {
         if (upgradeManager != null) upgradeManager.UpgradesChanged -= SaveProgress;
+        if (upgradeManager != null) upgradeManager.LevelsChanged -= SaveProgress;
     }
 
     void SaveProgress()
     {
-        ProgressData progress = new ProgressData { upgrades = upgradeManager.GetUpgradeNames() };
+        ProgressData progress = new ProgressData
+        {
+            upgrades = upgradeManager.GetUpgradeNames(),
+            clearedLevels = upgradeManager.GetClearedLevels()
+        };
         File.WriteAllText(progressPath, JsonUtility.ToJson(progress, true));
     }
 
@@ -54,6 +60,7 @@ public class SaveSystem : MonoBehaviour
         if (!File.Exists(progressPath)) return;
         ProgressData progress = JsonUtility.FromJson<ProgressData>(File.ReadAllText(progressPath));
         upgradeManager.RestoreUpgrades(progress.upgrades);
+        upgradeManager.RestoreClearedLevels(progress.clearedLevels);
     }
 
 
