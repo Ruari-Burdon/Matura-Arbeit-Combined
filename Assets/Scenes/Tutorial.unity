@@ -162,7 +162,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0878b21e8d9024e4da22ec60d9e248e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  speakerName: Name
+  speakerName: Ajax
   lines:
   - Hold the right mouse button to raise your shield.
   - It only blocks attacks from the front and while you stand still.
@@ -342,7 +342,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0878b21e8d9024e4da22ec60d9e248e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  speakerName: Name
+  speakerName: Ladas
   lines:
   - Gap too far? Use Shift in mid air to dash forwards.
   onlyOnce: 1
@@ -814,7 +814,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0878b21e8d9024e4da22ec60d9e248e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  speakerName: Name
+  speakerName: Eurylochus
   lines:
   - An Enemy! Left click the mouse to attack.
   onlyOnce: 1
@@ -1677,7 +1677,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0878b21e8d9024e4da22ec60d9e248e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  speakerName: Name
+  speakerName: Eumaeus
   lines:
   - Jump up ledges with SPACE.
   onlyOnce: 1
@@ -1933,13 +1933,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0878b21e8d9024e4da22ec60d9e248e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  speakerName: Name
+  speakerName: Flavius
   lines:
   - Great Warrior! Olympus calls for your aid. You must climb the mountain to assist
     them.
   - But the path is full of monsters. My fellow villagers will teach you the basics...
   - However, to succeed you will need to earn blessings from the gods.
-  - Now go! Move around with A and D.
+  - Now go! Move with A and D.
   onlyOnce: 1
 --- !u!61 &1267125018
 BoxCollider2D:
