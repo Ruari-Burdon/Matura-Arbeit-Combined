@@ -1381,6 +1381,10 @@ PrefabInstance:
       propertyPath: HashOfParent.Array.size
       value: 12
       objectReference: {fileID: 0}
+    - target: {fileID: 2256747554556206014, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
+      propertyPath: continuationWeight
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2286311879447566620, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_CullTransparentMesh
       value: 1

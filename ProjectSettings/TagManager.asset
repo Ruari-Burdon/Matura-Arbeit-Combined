@@ -42,6 +42,9 @@ TagManager:
   - name: Parallaxing
     uniqueID: 2440341129
     locked: 0
+  - name: Foliage
+    uniqueID: 735803913
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0

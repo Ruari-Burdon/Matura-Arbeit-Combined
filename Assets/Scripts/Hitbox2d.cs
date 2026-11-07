@@ -35,8 +35,7 @@ public class Hitbox2D : MonoBehaviour
         if (enemy == null || hitEnemies.Contains(enemy)) return;
 
         hitEnemies.Add(enemy);
-        enemy.OnHit(chainLightning.playerDamage);
-        EnemyHit?.Invoke(enemy);
+        if (enemy.OnHit(chainLightning.playerDamage)) EnemyHit?.Invoke(enemy);
     }
 
     public void EnableHitbox()

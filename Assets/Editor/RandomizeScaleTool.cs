@@ -4,8 +4,8 @@ using UnityEngine;
 // Editor tool: gives every selected object a random size
 public static class RandomizeScaleTool
 {
-    const float MinScale = 0.8f;
-    const float MaxScale = 1.6f;
+    const float MinScale = 0.7f;
+    const float MaxScale = 1.2f;
 
     [MenuItem("Tools/Randomize Scale of Selected")]
     static void RandomizeScale()

@@ -16,6 +16,8 @@ public class Enemy : MonoBehaviour
     public int damage = 10;
     [SerializeField] int enemyHealth = 100;
     [SerializeField] private string enemyID;
+    [SerializeField] float hitCooldown = 0.15f;
+    float lastHitTime = -100f;
 
     [SerializeField] string corpseLayerName = "Corpses";
     Rigidbody2D myRigidbody;
@@ -95,9 +97,14 @@ public class Enemy : MonoBehaviour
     }
 
 
-    public void OnHit(int playerDamage, bool fromThorns = false)
+    public bool OnHit(int playerDamage, bool fromThorns = false)
     {
-        if (!IsAlive) return;
+        if (!IsAlive) return false;
+        if (!fromThorns)
+        {
+            if (Time.time - lastHitTime < hitCooldown) return false;
+            lastHitTime = Time.time;
+        }
 
         int finalDamage = playerDamage;
         bool isCrit = false;
@@ -139,10 +146,12 @@ public class Enemy : MonoBehaviour
         }
 
         if (!fromThorns && knockback != null && knockback.CanBeKnockedBack
-            && UpgradeManager.Has(AbilityType.Knockback) && Random.value <= 0.25f)
+            && UpgradeManager.Has(AbilityType.Knockback) && Random.value <= 0.15f)
         {
             knockback.TriggerKnockback();
         }
+
+        return true;
     }
 
     IEnumerator Flash(int playerDamage)
@@ -204,6 +213,8 @@ public class Enemy : MonoBehaviour
         if (!IsAlive) return;
 
         IsAlive = false;
+        EnemyHitbox attackHitbox = GetComponentInChildren<EnemyHitbox>();
+        if (attackHitbox != null) attackHitbox.DisableHitbox();
         knockback?.CancelKnockback();
 
         myRigidbody.linearVelocity = Vector2.zero;

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Tidebreaker
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: TIDEBREAKER
-  description: 'EVERY HIT HAS A 25% CHANCE TO KNOCK ENEMIES BACK. ANY ENEMIES SLAMMED
+  description: 'EVERY HIT HAS A 15% CHANCE TO KNOCK ENEMIES BACK. ANY ENEMIES SLAMMED
     INTO A WALL ARE KILLED INSTANTLY. '
   type: 3
   ability: 7

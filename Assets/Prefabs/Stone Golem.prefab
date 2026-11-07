@@ -10044,7 +10044,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyKnockback
   canBeKnockedBack: 1
-  knockbackDistance: 1
+  knockbackDistance: 0.5
   knockbackSpeed: 5
   maxKnockbackDuration: 2
 --- !u!95 &4576594143575991871

@@ -404,7 +404,7 @@ MonoBehaviour:
   spriteRenderer: {fileID: 8209201218258034353}
   maxHealth: 100
   currentHealth: 0
-  lives: 2
+  lives: 1
   reviveEnabled: 1
 --- !u!114 &3641013089472825619
 MonoBehaviour:
