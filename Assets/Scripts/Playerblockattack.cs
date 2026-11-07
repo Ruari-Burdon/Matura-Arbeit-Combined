@@ -9,6 +9,7 @@ public class PlayerBlockAttack : MonoBehaviour
     PlayerHealth playerHealth;
     PlayerMovement playerMovement;
     UpgradeManager upgradeManager;
+    DialogueBox dialogueBox;
     IBlockStrategy blockStrategy = new DirectionalBlock();
 
     public bool isBlocking = false;
@@ -19,7 +20,6 @@ public class PlayerBlockAttack : MonoBehaviour
 
     [SerializeField] bool requireStationaryBlock = true;
 
-    // Observer: announces when the player starts or stops actually guarding
     public bool IsGuarding { get; private set; }
     public event System.Action<bool> GuardChanged;
 
@@ -35,11 +35,19 @@ public class PlayerBlockAttack : MonoBehaviour
         upgradeManager = UpgradeManager.Instance;
         if (upgradeManager != null) upgradeManager.UpgradesChanged += ChooseBlockStrategy;
         ChooseBlockStrategy();
+        dialogueBox = FindFirstObjectByType<DialogueBox>();
+        if (dialogueBox != null) dialogueBox.PlayerControlChanged += OnPlayerControlChanged;
     }
 
     void OnDestroy()
     {
         if (upgradeManager != null) upgradeManager.UpgradesChanged -= ChooseBlockStrategy;
+        if (dialogueBox != null) dialogueBox.PlayerControlChanged -= OnPlayerControlChanged;
+    }
+
+    void OnPlayerControlChanged(bool hasControl)
+    {
+        if (hasControl) RefreshBlockFromInput();
     }
 
     void Update()
@@ -83,10 +91,7 @@ public class PlayerBlockAttack : MonoBehaviour
     void OnBlock(InputValue value)
     {
         if (!playerHealth.IsAlive || playerHealth.IsReviving) return;
-
-        isBlocking = value.isPressed;
-        myAnimator.SetBool("IsBlocking", isBlocking);
-        hitbox2D.canHit = !isBlocking;
+        SetBlocking(value.isPressed);
     }
 
     void OnAttack()
@@ -110,6 +115,20 @@ public class PlayerBlockAttack : MonoBehaviour
             wasBlocking = 0;
         }
 
+    }
+
+    void SetBlocking(bool value)
+    {
+        isBlocking = value;
+        myAnimator.SetBool("IsBlocking", value);
+        hitbox2D.canHit = !value;
+    }
+
+    public void RefreshBlockFromInput()
+    {
+        PlayerInput input = GetComponent<PlayerInput>();
+        bool held = input != null && input.actions["Block"].IsPressed();
+        SetBlocking(held);
     }
 
     public void EnableHitbox() => hitbox2D.EnableHitbox();

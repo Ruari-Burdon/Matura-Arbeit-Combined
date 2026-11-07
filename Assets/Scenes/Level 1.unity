@@ -2030,6 +2030,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Level Essentials
       objectReference: {fileID: 0}
+    - target: {fileID: 7156831420981101053, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
+      propertyPath: orthographic size
+      value: 5.625
+      objectReference: {fileID: 0}
     - target: {fileID: 8316879517378867521, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_LocalPosition.x
       value: 99.03497

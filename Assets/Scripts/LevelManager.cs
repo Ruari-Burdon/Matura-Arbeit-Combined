@@ -8,10 +8,12 @@ public class LevelManager : MonoBehaviour
     [SerializeField] UpgradeChoiceUI upgradeChoice;
 
     Enemy[] enemies;
+    DialogueBox dialogueBox;
     bool levelCleared = false;
 
     void Start()
     {
+        dialogueBox = FindFirstObjectByType<DialogueBox>();
         enemies = FindObjectsByType<Enemy>(FindObjectsSortMode.None);
         if (enemies.Length == 0) levelCleared = true;
 
@@ -44,6 +46,7 @@ public class LevelManager : MonoBehaviour
 
     void OnLevelCleared()
     {
+        Debug.Log("Level cleared");
         int level = SceneManager.GetActiveScene().buildIndex;
         UpgradeManager upgrades = UpgradeManager.Instance;
         if (RewardTaken || (upgrades != null && upgrades.IsLevelCleared(level)))
@@ -58,12 +61,15 @@ public class LevelManager : MonoBehaviour
     IEnumerator WaitForShowingCards()
     {
         yield return new WaitForSeconds(3f);
+        while (dialogueBox != null && dialogueBox.IsOpen) yield return null;
+
         if (upgradeChoice != null) upgradeChoice.Show(OpenExit);
         else OpenExit();
     }
 
     public void OpenExit()
     {
+        Debug.Log("OpenExit, exit = " + (exit != null ? exit.name : "NONE"));
         if (exit != null) exit.Open();
         RewardTaken = true;
         if (UpgradeManager.Instance != null)

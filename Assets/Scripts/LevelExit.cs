@@ -21,6 +21,7 @@ public class LevelExit : MonoBehaviour
 
     public void Open()
     {
+        gameObject.SetActive(true);
         isOpen = true;
         if (openSprite != null) sr.sprite = openSprite;
         Opened?.Invoke();

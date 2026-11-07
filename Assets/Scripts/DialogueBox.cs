@@ -13,6 +13,7 @@ public class DialogueBox : MonoBehaviour
     PlayerMovement playerMovement;
 
     public bool IsOpen { get; private set; }
+    public event System.Action<bool> PlayerControlChanged;
 
     void Awake()
     {
@@ -56,6 +57,7 @@ public class DialogueBox : MonoBehaviour
 
         if (enabled) playerInput.ActivateInput();
         else playerInput.DeactivateInput();
+        PlayerControlChanged?.Invoke(enabled);
     }
 
     bool ContinuePressed()
