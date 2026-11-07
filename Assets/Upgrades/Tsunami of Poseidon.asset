@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Tsunami of Poseidon
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: TSUNAMI OF POSEIDON
-  description: DEALS AN ADDITIONAL +30% DAMAGE TO ALL ENEMIES WITH FULL HEALTH
+  description: DEALS AN ADDITIONAL +50% DAMAGE TO ALL ENEMIES WITH FULL HEALTH
   type: 8
   ability: 0
-  value: 30
+  value: 50
   icon: {fileID: -8458819805471715380, guid: ba5c845700094234da5850b650478c47, type: 3}
   rarity: 2
   requires: {fileID: 11400000, guid: dbe6d2b3c6e8dda48a7a7faee47a902e, type: 2}

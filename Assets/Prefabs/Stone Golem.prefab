@@ -67,7 +67,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.3560562, y: -1.2694186}
+  m_Offset: {x: -0.5187626, y: -1.2654501}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -77,7 +77,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.7121124, y: 1.8916895}
+  m_Size: {x: 2.0375252, y: 2.1297967}
   m_EdgeRadius: 0
 --- !u!114 &2894439300490505738
 MonoBehaviour:
@@ -9984,8 +9984,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   damage: 20
-  enemyHealth: 500
+  enemyHealth: 400
   enemyID: Stone_Golem_01
+  hitCooldown: 0.15
   corpseLayerName: Corpses
   hitSound: {fileID: 8300000, guid: 232b2584de410ff47a83a2f6c152448b, type: 3}
   deathSound: {fileID: 8300000, guid: 60ef54a93c567574ca756c0fa43c20eb, type: 3}
@@ -10010,14 +10011,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b869d4cac6ea424d98ab38485059856, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
-  attackRange: 1.75
+  attackRange: 4.5
   shootRange: 8
   chargeRange: 6
   detectRange: 10
   hitbox: {fileID: 2894439300490505738}
   Gun: {fileID: 2150078339939343752}
   Bullet: {fileID: 471785449070821190, guid: 7627984f20161944191b1e1e40e2325e, type: 3}
-  attackCooldown: 2
+  attackCooldown: 1.5
   moveSpeed: 1
   canShoot: 1
   canMelee: 1
@@ -10031,6 +10032,7 @@ MonoBehaviour:
   groundCheckDistance: 0.15
   stepDuration: 0.12
   contactStopDistance: 0.05
+  attackCooldownMax: 3
 --- !u!114 &1303146944923446649
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -162,7 +162,7 @@ MonoBehaviour:
     m_Bits: 8
   wallCheckDistance: 0.2
   groundCheckDistance: 0.3
-  damage: 15
+  damage: 10
   stepTolerance: 0.5
   crumbleFrames:
   - {fileID: 7487248577771294572, guid: 6b060e1c47424994f83f8c4d83d3fbbd, type: 3}

@@ -26,6 +26,8 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] float groundCheckDistance = 0.15f;
     [SerializeField] float stepDuration = 0.12f;
     [SerializeField] float contactStopDistance = 0.05f;
+    [SerializeField] float attackCooldownMax = 0f;
+    float currentCooldown;
 
 
     bool isSteppingUp = false;
@@ -50,8 +52,7 @@ public class EnemyAI : MonoBehaviour
     public float DetectRange => detectRange;
     public float ShootRange => shootRange;
     public float ChargeRange => chargeRange;
-    public bool AttackReady => Time.time >= lastAttackTime + attackCooldown;
-
+    public bool AttackReady => Time.time >= lastAttackTime + currentCooldown;
     void Start()
     {
         Transform playerTransform = GameObject.FindFirstObjectByType<PlayerHealth>().transform;
@@ -71,8 +72,8 @@ public class EnemyAI : MonoBehaviour
         MeleeState = new EnemyMeleeState(this);
         HoldState = new EnemyHoldState(this);
         currentState = IdleState;
-
         combatStyle = ChooseCombatStyle();
+        currentCooldown = attackCooldown;
     }
 
     IEnemyCombatStyle ChooseCombatStyle()
@@ -104,6 +105,13 @@ public class EnemyAI : MonoBehaviour
         if (!enemyHealth.IsAlive) return;
         myAnimator.SetTrigger("Attack");
         lastAttackTime = Time.time;
+        RollCooldown();
+    }
+    void RollCooldown()
+    {
+        currentCooldown = attackCooldownMax > attackCooldown
+            ? Random.Range(attackCooldown, attackCooldownMax)
+            : attackCooldown;
     }
 
     public void ShootAtPlayer()

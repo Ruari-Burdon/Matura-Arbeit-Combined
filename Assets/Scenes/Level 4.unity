@@ -3415,54 +3415,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f23dc762dd3d15040a3d11f9dd382b2c, type: 3}
---- !u!1 &1145729684
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1145729686}
-  - component: {fileID: 1145729685}
-  m_Layer: 0
-  m_Name: Upgrade Debug
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1145729685
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1145729684}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 21afb72db285dfb419f813bff5d57094, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDebug
-  testUpgrades:
-  - {fileID: 11400000, guid: 0941e56c80028824885f1b58eca1a97e, type: 2}
-  - {fileID: 11400000, guid: bc3c9f471b047384bb0e8ea1a5b026d6, type: 2}
-  - {fileID: 11400000, guid: d87c53280290bb4428402353c74cfa9f, type: 2}
---- !u!4 &1145729686
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1145729684}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1595.1746, y: 526.2517, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1149319626 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3221783353602996652, guid: aa15df2341daf9849a2af8692281204b, type: 3}
@@ -111498,5 +111450,4 @@ SceneRoots:
   - {fileID: 920651736}
   - {fileID: 152073278}
   - {fileID: 1357442248}
-  - {fileID: 1145729686}
   - {fileID: 583153953}

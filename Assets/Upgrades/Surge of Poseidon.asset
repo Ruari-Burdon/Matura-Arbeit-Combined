@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Surge of Poseidon
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: SURGE OF POSEIDON
-  description: DEALS AN ADDITIONAL +15% DAMAGE TO ALL ENEMIES WITH FULL HEALTH
+  description: DEALS AN ADDITIONAL +30% DAMAGE TO ALL ENEMIES WITH FULL HEALTH
   type: 8
   ability: 0
-  value: 15
+  value: 30
   icon: {fileID: -8458819805471715380, guid: ba5c845700094234da5850b650478c47, type: 3}
   rarity: 1
   requires: {fileID: 11400000, guid: b3bd2f54de9e6f642b4b64f14373650d, type: 2}
