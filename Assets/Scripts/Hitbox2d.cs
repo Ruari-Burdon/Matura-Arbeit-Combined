@@ -37,13 +37,10 @@ public class Hitbox2D : MonoBehaviour
         hitEnemies.Add(enemy);
         enemy.OnHit(chainLightning.playerDamage);
         EnemyHit?.Invoke(enemy);
-        Debug.Log("Hit " + other.name);
     }
 
     public void EnableHitbox()
     {
-        Debug.Log("Hitbox On");
-
         hitEnemies.Clear();
         canHit = true;
         myCollider2D.enabled = false;
@@ -54,8 +51,6 @@ public class Hitbox2D : MonoBehaviour
 
     public void DisableHitbox()
     {
-        Debug.Log("Hitbox Off");
-
         canHit = false;
         myCollider2D.enabled = false;
         if (autoOff != null)

@@ -7,6 +7,7 @@ public class PauseMenuManager : MonoBehaviour
     [SerializeField] GameObject pauseMenuUI;
     private PlayerMovement player;
     private bool isPaused = false;
+    public static event System.Action<bool> PauseChanged;
 
     void Start()
     {
@@ -32,6 +33,7 @@ public class PauseMenuManager : MonoBehaviour
         Time.timeScale = 0f;
         isPaused = true;
         player.StopMovement();
+        PauseChanged?.Invoke(true);
     }
 
     public void Resume()
@@ -39,6 +41,7 @@ public class PauseMenuManager : MonoBehaviour
         pauseMenuUI.SetActive(false);
         Time.timeScale = 1f;
         isPaused = false;
+        PauseChanged?.Invoke(false);
     }
 
     public void QuittoMenu()

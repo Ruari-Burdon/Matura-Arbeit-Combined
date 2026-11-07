@@ -1,7 +1,6 @@
 using System.Collections;
 using UnityEngine;
 
-// Keeps a purely visual object for a while, then fades it out and removes it
 [RequireComponent(typeof(SpriteRenderer))]
 public class FadeAndDestroy : MonoBehaviour
 {

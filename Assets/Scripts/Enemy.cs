@@ -116,7 +116,6 @@ public class Enemy : MonoBehaviour
             {
                 dmg *= upgrades.CritMultiplier;
                 isCrit = true;
-                Debug.Log("Crit!");
             }
             finalDamage = Mathf.RoundToInt(dmg);
         }

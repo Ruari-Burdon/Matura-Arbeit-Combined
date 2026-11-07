@@ -1,8 +1,5 @@
 using System.Collections;
 using UnityEngine;
-
-// Observer: listens to Enemy.AnyHit
-// Strategy: plays through VFX, so there's no hit stop when VFX are off
 public class HitStop : MonoBehaviour, IVFXEffect
 {
     [SerializeField] float hitDuration = 0.04f;

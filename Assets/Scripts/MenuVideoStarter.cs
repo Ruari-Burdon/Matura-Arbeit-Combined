@@ -12,8 +12,6 @@ public class MenuVideoStarter : MonoBehaviour
         vp.playOnAwake = false;
         vp.isLooping = true;
         vp.skipOnDrop = true;
-
-        // let the scene finish loading first
         yield return null;
         yield return new WaitForSeconds(0.3f);
 

@@ -38,7 +38,6 @@ public class EnemyAI : MonoBehaviour
     PlayerHealth playerHealth;
     Rigidbody2D myRigidbody;
     Collider2D bodyCollider;
-
     IEnemyCombatStyle combatStyle;
     EnemyState currentState;
 
@@ -55,8 +54,7 @@ public class EnemyAI : MonoBehaviour
 
     void Start()
     {
-        Transform playerTransform = GameObject.FindGameObjectWithTag("Player").transform;
-        Debug.Log("EnemyAI found: " + playerTransform.name + ", has PlayerHealth: " + (playerTransform.GetComponent<PlayerHealth>() != null));
+        Transform playerTransform = GameObject.FindFirstObjectByType<PlayerHealth>().transform;
         player = playerTransform;
         playerHealth = playerTransform.GetComponent<PlayerHealth>();
 
@@ -87,6 +85,7 @@ public class EnemyAI : MonoBehaviour
 
     void Update()
     {
+        if (playerHealth == null) return;
         if (!enemyHealth.IsAlive) return;
         if (knockback != null && knockback.IsActive) return;
 
@@ -113,7 +112,6 @@ public class EnemyAI : MonoBehaviour
         myAnimator.SetTrigger("Shoot");
     }
 
-    // Called by an animation event on the release frame of the Shoot clip
     public void FireProjectile()
     {
         if (!enemyHealth.IsAlive || (knockback != null && knockback.IsActive)) return;
@@ -148,7 +146,6 @@ public class EnemyAI : MonoBehaviour
         if (!enemyHealth.IsAlive) return;
         if (isSteppingUp) return;
 
-
         float dirX = player.position.x - transform.position.x;
         if (TryStepUp(dirX)) return;
 
@@ -169,7 +166,7 @@ public class EnemyAI : MonoBehaviour
             return;
         }
         Vector2 direction = new Vector2(Mathf.Sign(dirX), 0f);
-        transform.position += (Vector3)direction * moveSpeed * Time.deltaTime;
+        myRigidbody.linearVelocity = new Vector2(direction.x * moveSpeed, myRigidbody.linearVelocity.y);
         myAnimator.SetBool("IsMoving", true);
     }
 

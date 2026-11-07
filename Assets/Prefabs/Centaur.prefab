@@ -9747,6 +9747,7 @@ GameObject:
   - component: {fileID: 5284075933979007919}
   - component: {fileID: 9039662122829761157}
   - component: {fileID: 304787532385727001}
+  - component: {fileID: 2099501320414892190}
   m_Layer: 7
   m_Name: Centaur
   m_TagString: Enemy
@@ -10120,6 +10121,22 @@ MonoBehaviour:
   wallSplash: {fileID: 7108731959976611609, guid: c9a5a9f405872c9489d4ccc06127bbee, type: 3}
   waterTrail: {fileID: 5562211968101355568}
   trailLinger: 0.3
+--- !u!114 &2099501320414892190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6683124700884291073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b123a51082c1ffb429e82789a5aa7ef8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySFX
+  critSound: {fileID: 8300000, guid: 49d0519cb1a711a40a5b201a24ac7615, type: 3}
+  poisonSound: {fileID: 8300000, guid: 245dc67ca7352b445adadab6d67481f4, type: 3}
+  knockbackSound: {fileID: 8300000, guid: 069a37c676ce00542af2dea6635b5d9b, type: 3}
+  wallSlamSound: {fileID: 8300000, guid: abc7691c52987d346bc9e1f1192e2cad, type: 3}
 --- !u!1 &9052795404101969953
 GameObject:
   m_ObjectHideFlags: 0

@@ -91,6 +91,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42be91f95467cf74ab1faefc667f450a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hitbox2D
+  maxActiveTime: 0.4
   canHit: 1
 --- !u!1 &2876483807558838989
 GameObject:
@@ -382,6 +383,7 @@ MonoBehaviour:
   standardGravityScale: 2.5
   deathLaunch: {x: 10, y: 20}
   dashDistance: 3
+  groundedGrace: 0.1
   myRigidbody: {fileID: 8719622343132734473}
   lastCheckpointPosition: {x: 0, y: 0, z: 0}
   hasCheckpoint: 0
@@ -624,7 +626,12 @@ MonoBehaviour:
   deathSound: {fileID: 8300000, guid: d204012d660553c43989dccb908af383, type: 3}
   blockSound: {fileID: 8300000, guid: 564df40d9b9bedc4f8c0163fb6ba0fd4, type: 3}
   landSound: {fileID: 8300000, guid: f115087e96ce2b24b9502e87f2e84bbf, type: 3}
+  airJumpSound: {fileID: 8300000, guid: c84eaf0d26ea2214f878f58856ad9508, type: 3}
+  lifestealSound: {fileID: 8300000, guid: a3023bfbb9398fa4182dc42a9d541706, type: 3}
+  aegisGuardSound: {fileID: 8300000, guid: 83f28b5e7b67d3143b66d90eb3d9e4aa, type: 3}
+  aegisBlockSound: {fileID: 8300000, guid: dabbbd522fe18404984010f0506db48d, type: 3}
   reviveSound: {fileID: 8300000, guid: 82fdd41c5bc0970418408b702165b9d8, type: 3}
+  lifestealVolume: 0.4
   footstepVolume: 0.6
   blockVolume: 0.3
 --- !u!1 &3082224394680382241

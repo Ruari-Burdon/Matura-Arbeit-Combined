@@ -2,13 +2,9 @@ using UnityEngine;
 
 public class ParallaxLayer : MonoBehaviour
 {
-    // 0 = moves with the level, 1 = sticks to the camera (infinitely far away)
     [SerializeField] float parallaxFactor = 0.5f;
     [SerializeField] bool loop = true;
-
-    // Used by every layer when VFX are off, so they all move the same
     static float flatFactor = 0.5f;
-
     Transform cam;
     Vector3 lastCamPos;
     float tileWidth;

@@ -38,8 +38,6 @@ public class BulletVFX : MonoBehaviour, IVFXEffect
         lastHitWall = hitWall;
         VFX.Play(this);
     }
-
-    // IVFXEffect: run this projectile's impact strategy
     public void Play()
     {
         if (impact != null) impact.OnImpact(lastHitWall);

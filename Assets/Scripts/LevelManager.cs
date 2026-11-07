@@ -13,6 +13,7 @@ public class LevelManager : MonoBehaviour
 
     void Start()
     {
+        if (exit == null) exit = FindFirstObjectByType<LevelExit>();
         dialogueBox = FindFirstObjectByType<DialogueBox>();
         enemies = FindObjectsByType<Enemy>(FindObjectsSortMode.None);
         if (enemies.Length == 0) levelCleared = true;
@@ -46,7 +47,6 @@ public class LevelManager : MonoBehaviour
 
     void OnLevelCleared()
     {
-        Debug.Log("Level cleared");
         int level = SceneManager.GetActiveScene().buildIndex;
         UpgradeManager upgrades = UpgradeManager.Instance;
         if (RewardTaken || (upgrades != null && upgrades.IsLevelCleared(level)))
@@ -69,7 +69,6 @@ public class LevelManager : MonoBehaviour
 
     public void OpenExit()
     {
-        Debug.Log("OpenExit, exit = " + (exit != null ? exit.name : "NONE"));
         if (exit != null) exit.Open();
         RewardTaken = true;
         if (UpgradeManager.Instance != null)

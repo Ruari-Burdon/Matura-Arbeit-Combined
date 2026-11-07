@@ -102,8 +102,6 @@ public class PlayerHealth : MonoBehaviour
         state.TakeHit(damage, sourcePosition);
     }
 
-    //void OnHeal(){state.Heal(10);}
-
     public void ApplyLifesteal(int amount)
     {
         currentHealth += amount;
@@ -134,6 +132,11 @@ public class PlayerHealth : MonoBehaviour
         Blocked?.Invoke();
         return true;
     }
+    public void TakeUnblockableHit(int damage)
+    {
+        if (!IsAlive || IsReviving || IsInvulnerable) return;
+        ApplyDamage(damage);
+    }
 
     public void ApplyDamage(int damage)
     {
@@ -149,7 +152,6 @@ public class PlayerHealth : MonoBehaviour
         currentHealth += amount;
         currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
         NotifyHealthChanged();
-        Debug.Log(currentHealth);
     }
 
     public void SetAnimationTrigger(string trigger)
@@ -180,6 +182,5 @@ public class PlayerHealth : MonoBehaviour
         currentHealth -= damage;
         currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
         NotifyHealthChanged();
-        Debug.Log(currentHealth);
     }
 }

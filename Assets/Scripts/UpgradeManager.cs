@@ -34,7 +34,6 @@ public class UpgradeManager : MonoBehaviour
     public void AddUpgrade(UpgradeData upgrade)
     {
         activeUpgrades.Add(upgrade);
-        Debug.Log("Got upgrade: " + upgrade.upgradeName);
         UpgradeAdded?.Invoke(upgrade);
         UpgradesChanged?.Invoke();
     }

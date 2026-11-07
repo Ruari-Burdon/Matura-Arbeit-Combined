@@ -1,6 +1,4 @@
 using UnityEngine;
-
-// Observer: hides the HUD while the upgrade choice screen is open
 [RequireComponent(typeof(CanvasGroup))]
 public class HudVisibility : MonoBehaviour
 {

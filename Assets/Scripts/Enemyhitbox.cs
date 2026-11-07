@@ -29,15 +29,12 @@ public class EnemyHitbox : MonoBehaviour
             if (player != null)
             {
                 player.TakeHit(enemy.damage, enemy.transform.position);
-                Debug.Log("Enemy hit player");
             }
         }
     }
 
     public void EnableHitbox()
     {
-        Debug.Log("Enable Enemy Hitbox");
-
         hitTargets.Clear();
         canHit = true;
         colliderBox.enabled = false;
@@ -46,8 +43,6 @@ public class EnemyHitbox : MonoBehaviour
 
     public void DisableHitbox()
     {
-        Debug.Log("Disable Enemy Hitbox");
-
         canHit = false;
         colliderBox.enabled = false;
     }

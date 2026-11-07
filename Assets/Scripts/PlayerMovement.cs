@@ -13,6 +13,10 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float standardGravityScale = 2.5f;
     [SerializeField] Vector2 deathLaunch = new Vector2 (10f,20f);
     [SerializeField] float dashDistance = 3f;
+    [SerializeField] float groundedGrace = 0.1f;
+    float lastGroundedTime = -100f;
+
+    bool GroundedForAnimation => Time.time - lastGroundedTime < groundedGrace;
     Vector2 moveInput;
     public Rigidbody2D myRigidbody;
     BoxCollider2D FeetCollider;
@@ -97,6 +101,7 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         CheckLanding();
+        if (IsGrounded) lastGroundedTime = Time.time;
         if(!IsControllable){return;}
         if (IsGrounded) airJumpsUsed = 0;
         state.Tick();
@@ -143,6 +148,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Jump()
     {
+        lastGroundedTime = -100f;
         myRigidbody.linearVelocity = new Vector2(myRigidbody.linearVelocity.x, jumpSpeed);
         myAnimator.SetTrigger("Jump");
         Jumped?.Invoke();
@@ -150,7 +156,7 @@ public class PlayerMovement : MonoBehaviour
 
     void UpdateAnimatorState()
     {
-        myAnimator.SetBool("IsGrounded", IsGrounded);
+        myAnimator.SetBool("IsGrounded", GroundedForAnimation);
         myAnimator.SetFloat("VerticalVelocity", myRigidbody.linearVelocity.y);
     }
 

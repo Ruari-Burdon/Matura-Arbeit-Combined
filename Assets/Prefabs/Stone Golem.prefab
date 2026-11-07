@@ -9838,6 +9838,8 @@ GameObject:
   - component: {fileID: 1150952554566898211}
   - component: {fileID: 4881177698082775121}
   - component: {fileID: 985404067861593457}
+  - component: {fileID: 8072214590321565130}
+  - component: {fileID: 3353989756989667845}
   m_Layer: 7
   m_Name: Stone Golem
   m_TagString: Enemy
@@ -10043,7 +10045,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyKnockback
   canBeKnockedBack: 1
   knockbackDistance: 1
-  knockbackSpeed: 10
+  knockbackSpeed: 5
   maxKnockbackDuration: 2
 --- !u!95 &4576594143575991871
 Animator:
@@ -10212,3 +10214,35 @@ MonoBehaviour:
   wallSplash: {fileID: 7108731959976611609, guid: c9a5a9f405872c9489d4ccc06127bbee, type: 3}
   waterTrail: {fileID: 6115559673193853974}
   trailLinger: 0.3
+--- !u!114 &8072214590321565130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6674843724856301831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d186899b6bcaa741b7aca21488d5328, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShockwaveAttack
+  shockwavePrefab: {fileID: 4051719148430695272, guid: ec6fa4d90e67d3749af377f5bf630145, type: 3}
+  spawnOffset: {x: 0, y: 0}
+  slamBurst: {fileID: 5176193865234838926, guid: 3e1a401b64b75e84bb98e3e59ea2e2d0, type: 3}
+  slamSound: {fileID: 8300000, guid: 05b2fa7ec32f73c4e97e7aa28bb57e24, type: 3}
+--- !u!114 &3353989756989667845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6674843724856301831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b123a51082c1ffb429e82789a5aa7ef8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySFX
+  critSound: {fileID: 8300000, guid: 49d0519cb1a711a40a5b201a24ac7615, type: 3}
+  poisonSound: {fileID: 8300000, guid: 245dc67ca7352b445adadab6d67481f4, type: 3}
+  knockbackSound: {fileID: 8300000, guid: 069a37c676ce00542af2dea6635b5d9b, type: 3}
+  wallSlamSound: {fileID: 8300000, guid: abc7691c52987d346bc9e1f1192e2cad, type: 3}

@@ -11,7 +11,17 @@ public class PlayerSFX : MonoBehaviour
     [SerializeField] AudioClip deathSound;
     [SerializeField] AudioClip blockSound;
     [SerializeField] AudioClip landSound;
+
+    [Header("Legendaries")]
+    [SerializeField] AudioClip airJumpSound;
+    [SerializeField] AudioClip lifestealSound;
+    [SerializeField] AudioClip aegisGuardSound; 
+    [SerializeField] AudioClip aegisBlockSound;  
     [SerializeField] AudioClip reviveSound;
+    [SerializeField] float lifestealVolume = 0.5f;
+
+    PlayerLifesteal lifesteal;
+    PlayerBlockAttack blockAttack;
     [SerializeField] float footstepVolume = 0.5f;
     [SerializeField] float blockVolume = 0.5f;
 
@@ -25,6 +35,8 @@ public class PlayerSFX : MonoBehaviour
     {
         playerHealth = GetComponent<PlayerHealth>();
         playerMovement = GetComponent<PlayerMovement>();
+        lifesteal = GetComponent<PlayerLifesteal>();
+        blockAttack = GetComponent<PlayerBlockAttack>();
 
         if (playerHealth != null)
         {
@@ -41,6 +53,9 @@ public class PlayerSFX : MonoBehaviour
             playerMovement.Footstep += PlayFootstep;
             playerMovement.Landed += PlayLand;
         }
+        if (lifesteal != null) lifesteal.Lifestolen += PlayLifesteal;
+        if (blockAttack != null) blockAttack.GuardChanged += OnGuardChanged;
+        if (playerMovement != null) playerMovement.AirJumped += PlayAirJump;
     }
 
     void OnDestroy()
@@ -60,6 +75,9 @@ public class PlayerSFX : MonoBehaviour
             playerMovement.Footstep -= PlayFootstep;
             playerMovement.Landed -= PlayLand;
         }
+        if (lifesteal != null) lifesteal.Lifestolen -= PlayLifesteal;
+        if (blockAttack != null) blockAttack.GuardChanged -= OnGuardChanged;
+        if (playerMovement != null) playerMovement.AirJumped -= PlayAirJump;
     }
 
     public void PlayFootstep()
@@ -74,9 +92,18 @@ public class PlayerSFX : MonoBehaviour
     public void PlayDash() { Play(dashSound); }
     public void PlayHurt() { Play(hurtSound); }
     public void PlayDeath() { Play(deathSound); }
-    public void PlayBlock() 
-    { 
-        Play(blockSound, blockVolume); 
+    public void PlayBlock()
+    {
+        bool aegis = blockAttack != null && blockAttack.IsOmnidirectional && aegisBlockSound != null;
+        Play(aegis ? aegisBlockSound : blockSound);
+    }
+    void PlayAirJump() { Play(airJumpSound); }
+
+    void PlayLifesteal() { Play(lifestealSound, lifestealVolume); }
+
+    void OnGuardChanged(bool guarding)
+    {
+        if (guarding && blockAttack.IsOmnidirectional) Play(aegisGuardSound);
     }
 
     void Play(AudioClip clip, float volume = 1f)

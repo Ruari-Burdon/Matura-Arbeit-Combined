@@ -9918,6 +9918,10 @@ PrefabInstance:
       propertyPath: 'moveSound.Array.data[2]'
       value: 
       objectReference: {fileID: 8300000, guid: 396bbf01be1534442a5bfa358a4fe3fb, type: 3}
+    - target: {fileID: 8346116454711456963, guid: 8d86d2b8591733349a2ee3e787dd28b3, type: 3}
+      propertyPath: wallSlamSound
+      value: 
+      objectReference: {fileID: 8300000, guid: abc7691c52987d346bc9e1f1192e2cad, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -9934,6 +9938,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2818245873931225730, guid: 8d86d2b8591733349a2ee3e787dd28b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7901955956605738230}
+    - targetCorrespondingSourceObject: {fileID: 2818245873931225730, guid: 8d86d2b8591733349a2ee3e787dd28b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5947221591023234065}
   m_SourcePrefab: {fileID: 100100000, guid: 8d86d2b8591733349a2ee3e787dd28b3, type: 3}
 --- !u!4 &2635749605354680217 stripped
 Transform:
@@ -10063,3 +10070,19 @@ MonoBehaviour:
   wallSplash: {fileID: 0}
   waterTrail: {fileID: 0}
   trailLinger: 0.3
+--- !u!114 &5947221591023234065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7125874983239603865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b123a51082c1ffb429e82789a5aa7ef8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySFX
+  critSound: {fileID: 8300000, guid: 49d0519cb1a711a40a5b201a24ac7615, type: 3}
+  poisonSound: {fileID: 8300000, guid: 245dc67ca7352b445adadab6d67481f4, type: 3}
+  knockbackSound: {fileID: 0}
+  wallSlamSound: {fileID: 0}

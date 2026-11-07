@@ -8,6 +8,10 @@ public class DialogueBox : MonoBehaviour
     [SerializeField] CanvasGroup group;
     [SerializeField] TMP_Text nameText;
     [SerializeField] TMP_Text lineText;
+    [SerializeField] CanvasGroup hintGroup;
+    [SerializeField] float hintDelay = 1f;
+    bool isPaused = false;
+    float alphaBeforePause;
 
     PlayerInput playerInput;
     PlayerMovement playerMovement;
@@ -19,6 +23,7 @@ public class DialogueBox : MonoBehaviour
     {
         group.alpha = 0f;
         group.blocksRaycasts = false;
+        SetHint(false);
     }
 
     public void Show(string speaker, string[] lines, System.Action whenFinished)
@@ -37,9 +42,17 @@ public class DialogueBox : MonoBehaviour
         foreach (string line in lines)
         {
             lineText.text = line;
+            SetHint(false);
             yield return null;
-            while (!ContinuePressed()) yield return null;
+
+            float shownAt = Time.unscaledTime;
+            while (!ContinuePressed())
+            {
+                SetHint(Time.unscaledTime - shownAt >= hintDelay);
+                yield return null;
+            }
         }
+        SetHint(false);
 
         group.alpha = 0f;
         SetPlayerControl(true);
@@ -62,6 +75,35 @@ public class DialogueBox : MonoBehaviour
 
     bool ContinuePressed()
     {
+        if (isPaused) return false;
         return Keyboard.current != null && Keyboard.current.enterKey.wasPressedThisFrame;
+    }
+    void SetHint(bool visible)
+    {
+        if (hintGroup != null) hintGroup.alpha = visible ? 1f : 0f;
+    }
+
+    void OnEnable()
+    {
+        PauseMenuManager.PauseChanged += OnPauseChanged;
+    }
+
+    void OnDisable()
+    {
+        PauseMenuManager.PauseChanged -= OnPauseChanged;
+    }
+
+    void OnPauseChanged(bool paused)
+    {
+        isPaused = paused;
+        if (paused)
+        {
+            alphaBeforePause = group.alpha;
+            group.alpha = 0f;
+        }
+        else
+        {
+            group.alpha = alphaBeforePause;
+        }
     }
 }

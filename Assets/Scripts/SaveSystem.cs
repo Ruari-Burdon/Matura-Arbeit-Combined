@@ -90,14 +90,12 @@ public class SaveSystem : MonoBehaviour
         }
 
         File.WriteAllText(savePath, JsonUtility.ToJson(data, true));
-        Debug.Log("Saved to " + savePath);
     }
 
     public void Load()
     {
         if (!File.Exists(savePath))
         {
-            Debug.Log("No save found");
             return;
         }
         loadedData = JsonUtility.FromJson<SaveData>(File.ReadAllText(savePath));

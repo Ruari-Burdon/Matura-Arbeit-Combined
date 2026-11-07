@@ -15,7 +15,6 @@ public class EnemyVFX : MonoBehaviour
     [SerializeField] float trailLinger = 0.3f;
     Coroutine trailOffRoutine;
     EnemyKnockback knockback;
-
     Enemy enemy;
 
     void Awake()
@@ -74,7 +73,6 @@ public class EnemyVFX : MonoBehaviour
         if (trailOffRoutine != null) StopCoroutine(trailOffRoutine);
         VFX.Spawn(waterJet, transform.position + hitOffset, PointTowards(direction));
         VFX.SetActive(waterTrail, true);
-        Debug.Log("Trail on");
     }
 
     void HandleKnockbackEnded()

@@ -1,7 +1,5 @@
 using System.Collections;
 using UnityEngine;
-
-// After a death: "The Gods Take Pity" on black, then the upgrade choice, then the restart
 public class BlessingIntro : MonoBehaviour
 {
     [SerializeField] CanvasGroup blackGroup;
@@ -17,7 +15,6 @@ public class BlessingIntro : MonoBehaviour
 
     public void Play(UpgradeChoiceUI upgradeChoice, System.Action whenChosen)
     {
-        // Take over from the defeat screen's black straight away, so nothing shows through
         SetAlpha(blackGroup, 1f);
         Time.timeScale = 0f;
         StartCoroutine(Sequence(upgradeChoice, whenChosen));
@@ -29,7 +26,6 @@ public class BlessingIntro : MonoBehaviour
         yield return new WaitForSecondsRealtime(textHoldTime);
         yield return StartCoroutine(Fade(textGroup, 1f, 0f, textFadeTime));
 
-        // The cards appear on the black; picking one restarts the run
         upgradeChoice.Show(whenChosen);
     }
 
