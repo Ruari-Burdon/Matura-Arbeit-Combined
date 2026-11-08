@@ -35,6 +35,7 @@ public class StartScreenManager : MonoBehaviour
     public static void RestartRun()
     {
         Time.timeScale = 1f;
+        int deathScene = SceneManager.GetActiveScene().buildIndex;
         SaveSystem saveSystem = FindFirstObjectByType<SaveSystem>();
         if (saveSystem != null)
         {
@@ -42,6 +43,6 @@ public class StartScreenManager : MonoBehaviour
             saveSystem.DeleteRunSave();
         }
         PlayerHealth.ResetCarriedHealth();
-        SceneManager.LoadScene(2);
+        SceneManager.LoadScene(RestartRules.Current.GetRestartScene(deathScene));
     }
 }
