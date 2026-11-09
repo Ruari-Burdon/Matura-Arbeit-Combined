@@ -344,7 +344,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   speakerName: Ladas
   lines:
-  - Gap too far? Use Shift in mid air to dash forwards.
+  - Gap too far? Use jump and use Shift in mid air to dash forwards.
   onlyOnce: 1
 --- !u!61 &148929142
 BoxCollider2D:
@@ -1565,15 +1565,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7156831420981101053, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_BackGroundColor.b
-      value: 0.86274517
+      value: 0.93725497
       objectReference: {fileID: 0}
     - target: {fileID: 7156831420981101053, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_BackGroundColor.g
-      value: 0.7568628
+      value: 0.78823537
       objectReference: {fileID: 0}
     - target: {fileID: 7156831420981101053, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_BackGroundColor.r
-      value: 0.65882355
+      value: 0.654902
       objectReference: {fileID: 0}
     - target: {fileID: 7337628363858286788, guid: d210ca4fab8d82e479a3d0e0c51efc57, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1953,7 +1953,7 @@ MonoBehaviour:
     to assist them.
   - But the path is full of monsters. My fellow villagers will teach you the basics...
   - However, to succeed you will need to earn blessings from the gods.
-  - Killing all enemis in a level will open the portal and grant you a blessing.
+  - Killing all enemies in a level will open the portal and grant you a blessing.
   - Death may be an obstacle but the gods take pity on the fallen.
   - They will grant you a blessing and return you to the last campfire you rested
     at.
@@ -2259,6 +2259,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 293801772940123348, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_Size.y
+      value: 3.7523365
+      objectReference: {fileID: 0}
+    - target: {fileID: 293801772940123348, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4140482787219231012, guid: 11a759deddd0ab44a890b4603d4fdb3d, type: 3}
+    - target: {fileID: 433918333390083133, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2339618570426325940, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 99.03497
@@ -2303,9 +2315,41 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -8.9
       objectReference: {fileID: 0}
+    - target: {fileID: 3353523121241966164, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3417148662059978815, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3417148662059978815, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.74
+      objectReference: {fileID: 0}
+    - target: {fileID: 3460082428386151477, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_Size.y
+      value: 4.129832
+      objectReference: {fileID: 0}
+    - target: {fileID: 3460082428386151477, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -8026311548505597113, guid: 20a736448e4c5624f8a51063bdf9d9e5, type: 3}
+    - target: {fileID: 4501333170149501034, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.8199999
+      objectReference: {fileID: 0}
     - target: {fileID: 4501333170149501034, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 17.7776
+      value: 7.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129833478721880996, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129833478721880996, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.54
       objectReference: {fileID: 0}
     - target: {fileID: 5272621381539084586, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
       propertyPath: m_Name
@@ -2313,8 +2357,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8376099062456556916, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
       propertyPath: m_Size.y
-      value: 19.960056
+      value: 5.8039203
       objectReference: {fileID: 0}
+    - target: {fileID: 8376099062456556916, guid: edb7fd4584b374e4d8a20547319b73e2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7391327164591538181, guid: 4a795fd8e43bcc14599133e814dcefd5, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

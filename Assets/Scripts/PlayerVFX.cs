@@ -48,7 +48,7 @@ public class PlayerVFX : MonoBehaviour
     void OnEnable()
     {
         health.Damaged += HandleDamaged;
-        health.Blocked += HandleBlocked;
+        health.BlockedFrom += HandleBlocked;
         health.Recovering += HandleRecovering;
 
         movement.Footstep += HandleFootstep;
@@ -63,7 +63,7 @@ public class PlayerVFX : MonoBehaviour
     void OnDisable()
     {
         health.Damaged -= HandleDamaged;
-        health.Blocked -= HandleBlocked;
+        health.BlockedFrom -= HandleBlocked;
         health.Recovering -= HandleRecovering;
 
         movement.Footstep -= HandleFootstep;
@@ -84,8 +84,6 @@ public class PlayerVFX : MonoBehaviour
     {
         if (upgrades != null) upgrades.UpgradeAdded -= HandleUpgradeAdded;
     }
-
-    // ---------- Health ----------
 
     void HandleDamaged()
     {
@@ -138,16 +136,22 @@ public class PlayerVFX : MonoBehaviour
         VFX.SetActive(aegisRing, guarding && blockAttack.IsOmnidirectional);
     }
 
-    void HandleBlocked()
+    void HandleBlocked(Vector2? source)
     {
+        float side = movement.FacingDirection;
+        if (source.HasValue && Mathf.Abs(source.Value.x - transform.position.x) > 0.01f)
+            side = Mathf.Sign(source.Value.x - transform.position.x);
+
+        Quaternion rotation = side < 0 ? Quaternion.Euler(0f, 180f, 0f) : Quaternion.identity;
+
         if (blockAttack != null && blockAttack.IsOmnidirectional)
         {
-            VFX.Spawn(aegisBlockSparks, transform.position + hitOffset);
+            VFX.Spawn(aegisBlockSparks, transform.position + hitOffset, rotation);
             return;
         }
 
-        Vector3 offset = new Vector3(blockOffset.x * movement.FacingDirection, blockOffset.y, 0f);
-        VFX.Spawn(blockSparks, transform.position + offset);
+        Vector3 offset = new Vector3(blockOffset.x * side, blockOffset.y, 0f);
+        VFX.Spawn(blockSparks, transform.position + offset, rotation);
     }
 
     void HandleUpgradeAdded(UpgradeData upgrade)

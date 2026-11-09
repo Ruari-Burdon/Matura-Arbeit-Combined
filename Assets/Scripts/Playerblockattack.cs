@@ -105,16 +105,13 @@ public class PlayerBlockAttack : MonoBehaviour
     {
         if (canAttack == true)
         {
-            if (isBlocking) wasBlocking = 1;
             isBlocking = false;
             canAttack = false;
             myAnimator.SetTrigger("Attack");
             yield return new WaitForSeconds(0.5f);
             canAttack = true;
-            if (wasBlocking == 1) isBlocking = true;
-            wasBlocking = 0;
+            RefreshBlockFromInput();
         }
-
     }
 
     void SetBlocking(bool value)

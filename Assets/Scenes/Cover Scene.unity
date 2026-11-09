@@ -167,7 +167,7 @@ VideoPlayer:
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
   m_ControlledAudioTrackCount: 1
-  m_PlayOnAwake: 0
+  m_PlayOnAwake: 1
   m_SkipOnDrop: 1
   m_Looping: 1
   m_WaitForFirstFrame: 1
@@ -528,15 +528,15 @@ RectTransform:
   m_GameObject: {fileID: 392208593}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.2, y: 0.38, z: 1}
+  m_LocalScale: {x: 0.78002375, y: 0.24700749, z: 0.65001976}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 735246873}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: 0, y: 0.6}
+  m_SizeDelta: {x: 100, y: 63.75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &392208595
 MonoBehaviour:
@@ -558,7 +558,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3467344597976185553, guid: cc1c709a7d702224f90a2e0af7dc5e1c, type: 3}
+  m_Sprite: {fileID: -7459446148092876325, guid: 992ab7bb4b5df7442a1811b2374dffc0, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

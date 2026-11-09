@@ -71,8 +71,13 @@ public class SaveSystem : MonoBehaviour
 
     public void Save()
     {
+        WriteRunSave(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    void WriteRunSave(int sceneIndex)
+    {
         SaveData data = new SaveData();
-        data.sceneIndex = SceneManager.GetActiveScene().buildIndex;
+        data.sceneIndex = sceneIndex;
         data.playerPosition = FindFirstObjectByType<PlayerMovement>().GetPosition();
         data.playerHealth = FindFirstObjectByType<PlayerHealth>().GetHealth();
         data.lives = FindFirstObjectByType<PlayerHealth>().GetLives();
@@ -91,7 +96,26 @@ public class SaveSystem : MonoBehaviour
 
         File.WriteAllText(savePath, JsonUtility.ToJson(data, true));
     }
+    void AutoSave(int sceneIndex)
+    {
+        if (!CanAutoSave(sceneIndex)) return;
+        WriteRunSave(sceneIndex);
+    }
 
+    bool CanAutoSave(int sceneIndex)
+    {
+        if (isDuplicate) return false;
+        if (!Levels.IsLevel(sceneIndex)) return false;
+        if (FindFirstObjectByType<PlayerMovement>() == null) return false;
+        PlayerHealth player = FindFirstObjectByType<PlayerHealth>();
+        if (player == null || !player.IsAlive || player.IsReviving) return false;
+        return true;
+    }
+
+    void OnApplicationQuit()
+    {
+        AutoSave(SceneManager.GetActiveScene().buildIndex);
+    }
     public void Load()
     {
         if (!File.Exists(savePath))
@@ -104,6 +128,7 @@ public class SaveSystem : MonoBehaviour
 
     void OnEnable()
     {
+        if (isDuplicate) return;
         SceneManager.sceneLoaded += OnSceneLoaded;
         Enemy.AnyEnemyDied += OnEnemyDied;
     }
@@ -121,7 +146,14 @@ public class SaveSystem : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        if (loadedData == null) { deadEnemies.Clear(); return; }
+        if (loadedData != null) ApplyLoadedData();
+        else deadEnemies.Clear();
+
+        AutoSave(scene.buildIndex);
+    }
+
+    void ApplyLoadedData()
+    {
         if (loadedData.rewardTaken) FindFirstObjectByType<LevelManager>()?.MarkRewardTaken();
 
         FindFirstObjectByType<PlayerMovement>().SetPosition(loadedData.playerPosition);

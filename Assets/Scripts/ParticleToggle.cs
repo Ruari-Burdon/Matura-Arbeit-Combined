@@ -16,4 +16,5 @@ public class ParticleToggle : MonoBehaviour, IVFXToggleEffect
         if (active && !ps.isEmitting) ps.Play();
         else if (!active && ps.isEmitting) ps.Stop(true, ParticleSystemStopBehavior.StopEmitting);
     }
+
 }

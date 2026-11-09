@@ -1,11 +1,8 @@
 using UnityEngine;
-
 public interface IRestartPointStrategy
 {
     int GetRestartScene(int deathScene);
-}
-
-public class RestartFromFirstLevel : IRestartPointStrategy
+}public class RestartFromFirstLevel : IRestartPointStrategy
 {
     readonly int firstLevelScene;
 
@@ -45,10 +42,8 @@ public class RestartFromCheckpoint : IRestartPointStrategy
 
 public static class RestartRules
 {
-    const int FirstLevelScene = 2;
-    const int LastLevelScene = 11;
     static readonly int[] CheckpointScenes = { 5, 8 };
 
     public static IRestartPointStrategy Current { get; set; } =
-        new RestartFromCheckpoint(FirstLevelScene, LastLevelScene, CheckpointScenes);
+        new RestartFromCheckpoint(Levels.First, Levels.Last, CheckpointScenes);
 }

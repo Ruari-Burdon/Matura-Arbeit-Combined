@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 8222208268519549179}
   - component: {fileID: 9148582624190605540}
   - component: {fileID: 3162518807532573186}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Boulder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -225,7 +225,7 @@ GameObject:
   - component: {fileID: 2068443895181764715}
   - component: {fileID: 8065324984068026692}
   - component: {fileID: 7588485275278895957}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Particle System
   m_TagString: Untagged
   m_Icon: {fileID: 0}

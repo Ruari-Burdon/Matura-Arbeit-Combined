@@ -24,6 +24,7 @@ public class PlayerHealth : MonoBehaviour
     public event System.Action Downed;
     public event System.Action Recovering;
     public event System.Action Died;
+    public event System.Action<Vector2?> BlockedFrom;
 
     public PlayerLifeState AliveState { get; private set; }
     public PlayerLifeState RevivingState { get; private set; }
@@ -130,6 +131,7 @@ public class PlayerHealth : MonoBehaviour
     {
         if (blockAttack == null || !blockAttack.BlocksAttackFrom(sourcePosition)) return false;
         Blocked?.Invoke();
+        BlockedFrom?.Invoke(sourcePosition);
         return true;
     }
     public void TakeUnblockableHit(int damage)

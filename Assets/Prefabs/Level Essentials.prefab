@@ -1959,6 +1959,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6704540927853972911}
   - component: {fileID: 928982737465127822}
+  - component: {fileID: 6058444659642491396}
   m_Layer: 0
   m_Name: LevelManager
   m_TagString: Untagged
@@ -1995,6 +1996,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   exit: {fileID: 0}
   upgradeChoice: {fileID: 2256747554556206014}
+--- !u!114 &6058444659642491396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4301701395248188273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6f4b44a290acf34fa912538a5d5edef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CorpseSorter
+  corpseOrderOffset: -1
 --- !u!1 &4452072563073014286
 GameObject:
   m_ObjectHideFlags: 0
@@ -4011,7 +4025,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeManager
   critMultiplier: 2
-  poisonDamage: 3
+  poisonDamage: 5
   poisonDuration: 4
   poisonTickRate: 1
   allUpgrades:

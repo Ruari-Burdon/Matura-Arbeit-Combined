@@ -213,11 +213,18 @@ public class Enemy : MonoBehaviour
         if (!IsAlive) return;
 
         IsAlive = false;
+        if (poisonRoutine != null)
+        {
+            StopCoroutine(poisonRoutine);
+            poisonRoutine = null;
+            PoisonChanged?.Invoke(false);
+        }
         EnemyHitbox attackHitbox = GetComponentInChildren<EnemyHitbox>();
         if (attackHitbox != null) attackHitbox.DisableHitbox();
         knockback?.CancelKnockback();
 
         myRigidbody.linearVelocity = Vector2.zero;
+        myRigidbody.constraints |= RigidbodyConstraints2D.FreezePositionX;
         int layerIndex = LayerMask.NameToLayer(corpseLayerName);
         if (layerIndex != -1)
         {

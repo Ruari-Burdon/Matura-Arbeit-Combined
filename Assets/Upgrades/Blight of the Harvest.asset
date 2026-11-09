@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Blight of the Harvest
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: BLIGHT OF THE HARVEST
-  description: ATTACKS POISON ENEMIES, DEALING 2 DAMAGE EVERY SECOND FOR 3 SECONDS
+  description: YOUR ATTACKS POISON ENEMIES, DEALING 5 DAMAGE EVERY SECOND FOR 4 SECONDS
   type: 3
   ability: 4
   value: 0

@@ -9867,7 +9867,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.16642618, y: 1.0697997}
+  m_Offset: {x: 0.26879406, y: 1.0697997}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.491683, y: 0.025686646}
@@ -9877,7 +9877,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.009616, y: 1.8412099}
+  m_Size: {x: 1.8048801, y: 1.8412099}
   m_EdgeRadius: 0
 --- !u!114 &4766900285624089622
 MonoBehaviour:
@@ -9894,6 +9894,7 @@ MonoBehaviour:
   damage: 15
   enemyHealth: 150
   enemyID: Centaur_01
+  hitCooldown: 0.15
   corpseLayerName: Corpses
   hitSound: {fileID: 8300000, guid: 0917c4882ba9d4e45a4ec7be3c60320f, type: 3}
   deathSound: {fileID: 8300000, guid: 8601f9e288f9a32469f7a2089f90f1b8, type: 3}
@@ -9938,6 +9939,7 @@ MonoBehaviour:
   groundCheckDistance: 0.15
   stepDuration: 0.12
   contactStopDistance: 0.05
+  attackCooldownMax: 0
 --- !u!114 &1363917526286889412
 MonoBehaviour:
   m_ObjectHideFlags: 0

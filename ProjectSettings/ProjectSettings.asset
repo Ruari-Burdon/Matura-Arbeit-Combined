@@ -663,7 +663,13 @@ PlayerSettings:
   XboxOneOverrideIdentityName: 
   XboxOneOverrideIdentityPublisher: 
   vrEditorSettings: {}
-  cloudServicesEnabled: {}
+  cloudServicesEnabled:
+    Build: 0
+    Game Performance: 0
+    Legacy Analytics: 0
+    Purchasing: 0
+    UDP: 0
+    Unity Ads: 0
   luminIcon:
     m_Name: 
     m_ModelFolderPath: 
@@ -685,10 +691,10 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 9148226a-1664-4a5a-9054-087d3a3880ac
+  cloudProjectId: 224a3b7c-53a3-4612-bb70-44b242714182
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Matura Arbeit
+  projectName: Matura Arbeit (2)
   organizationId: kingx279
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
