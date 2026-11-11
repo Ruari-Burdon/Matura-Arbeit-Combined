@@ -5800,6 +5800,10 @@ PrefabInstance:
       propertyPath: attackRange
       value: 4.5
       objectReference: {fileID: 0}
+    - target: {fileID: 453150460743754540, guid: de5be19fbb288a74e89fd406bf9b9b06, type: 3}
+      propertyPath: detectRange
+      value: 13
+      objectReference: {fileID: 0}
     - target: {fileID: 2773236983820125249, guid: de5be19fbb288a74e89fd406bf9b9b06, type: 3}
       propertyPath: m_LocalPosition.x
       value: 220.12889

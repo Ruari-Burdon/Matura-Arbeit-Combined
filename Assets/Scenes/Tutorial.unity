@@ -344,7 +344,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   speakerName: Ladas
   lines:
-  - Gap too far? Use jump and use Shift in mid air to dash forwards.
+  - Gap too far? Jump and use Shift in mid air to dash forwards.
   onlyOnce: 1
 --- !u!61 &148929142
 BoxCollider2D:
@@ -526,18 +526,18 @@ MonoBehaviour:
   - Well done! Now its time to learn to Counterattack.
   - 'After sucessfully blocking an attack, keep holding your guard with the right
     mouse button. '
-  - 'Then attack with the left mouse button immediately after the block before the
+  - 'Then attack with the left mouse button immediately after the block, before the
     enemy can attack again. '
   congratulateLines:
   - Well done! You may continue.
   - 'Remember one thing: Not all attacks can be blocked.  '
-  - 'Rumor has it that a stone giant can cause Earthquakes by striking the ground
+  - 'Rumour has it that a stone giant can cause Earthquakes by striking the ground
     hard enough. '
   - 'If you encounter one of these giants, jump over the Shockwave to avoid being
     hit. '
-  - May the gods be with you brave soldier.
+  - May the gods be with you, brave soldier.
   - 'Ah! I sense they have just gifted you a blessing! '
-  - Blessings start off weak, but but can be upgraded over time.
+  - Blessings start off weak, but can be upgraded over time.
   - The colour of the card will tell you its rarity.
   - ' Choose wisely and continue through the portal up ahead'
   countersNeeded: 3
@@ -1955,8 +1955,8 @@ MonoBehaviour:
   - However, to succeed you will need to earn blessings from the gods.
   - Killing all enemies in a level will open the portal and grant you a blessing.
   - Death may be an obstacle but the gods take pity on the fallen.
-  - They will grant you a blessing and return you to the last campfire you rested
-    at.
+  - They will grant you a blessing and return you to the last campfire at which you
+    rested.
   - Now go! Move with A and D.
   onlyOnce: 1
 --- !u!61 &1267125018

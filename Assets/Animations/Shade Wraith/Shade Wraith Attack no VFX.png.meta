@@ -1,0 +1,405 @@
+fileFormatVersion: 2
+guid: 810d5ed0923a5634c856a1d6cac6b48f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 60679257106928135
+    second: Shade Wraith Attack no VFX_0
+  - first:
+      213: 5803380348935964548
+    second: Shade Wraith Attack no VFX_1
+  - first:
+      213: 8247995131069019398
+    second: Shade Wraith Attack no VFX_2
+  - first:
+      213: 8826666436458322001
+    second: Shade Wraith Attack no VFX_3
+  - first:
+      213: 1355927633745924601
+    second: Shade Wraith Attack no VFX_4
+  - first:
+      213: -8096915783516941107
+    second: Shade Wraith Attack no VFX_5
+  - first:
+      213: 1171161728348466123
+    second: Shade Wraith Attack no VFX_6
+  - first:
+      213: -1292281306910141320
+    second: Shade Wraith Attack no VFX_7
+  - first:
+      213: 7919146950477947717
+    second: Shade Wraith Attack no VFX_8
+  - first:
+      213: 6551775870971232615
+    second: Shade Wraith Attack no VFX_9
+  - first:
+      213: -2595897432373001043
+    second: Shade Wraith Attack no VFX_10
+  - first:
+      213: 6308283011567561390
+    second: Shade Wraith Attack no VFX_11
+  - first:
+      213: -8755043568240942407
+    second: Shade Wraith Attack no VFX_12
+  - first:
+      213: 1384163746946875587
+    second: Shade Wraith Attack no VFX_13
+  - first:
+      213: 4193808669545660211
+    second: Shade Wraith Attack no VFX_14
+  - first:
+      213: -456829944159097464
+    second: Shade Wraith Attack no VFX_15
+  - first:
+      213: 3221744681327518631
+    second: Shade Wraith Attack no VFX_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 119
+        width: 34
+        height: 49
+      alignment: 9
+      pivot: {x: 0.88922745, y: 0.06874972}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702d71d767397d000800000000000000
+      internalID: 60679257106928135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 119
+        width: 33
+        height: 52
+      alignment: 9
+      pivot: {x: 0.8622136, y: 0.060791604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4878fc20eafb98050800000000000000
+      internalID: 5803380348935964548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 120
+        width: 29
+        height: 54
+      alignment: 9
+      pivot: {x: 0.8606525, y: 0.053342182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1df86bff831d210800000000000000
+      internalID: 1355927633745924601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 121
+        width: 30
+        height: 52
+      alignment: 9
+      pivot: {x: 0.85574543, y: 0.0402678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc418338ef9f1af80800000000000000
+      internalID: -8096915783516941107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 60
+        width: 50
+        height: 47
+      alignment: 9
+      pivot: {x: 0.9140875, y: 0.054940082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb2eb8036dc04010800000000000000
+      internalID: 1171161728348466123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_9
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 60
+        width: 36
+        height: 46
+      alignment: 9
+      pivot: {x: 0.8853908, y: 0.06382536}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761473d11759cea50800000000000000
+      internalID: 6551775870971232615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_10
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 59
+        width: 36
+        height: 46
+      alignment: 9
+      pivot: {x: 0.8735326, y: 0.0731056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da40f06f90589fbd0800000000000000
+      internalID: -2595897432373001043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_12
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 59
+        width: 38
+        height: 47
+      alignment: 9
+      pivot: {x: 0.9100434, y: 0.06856407}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b22ee9c246df7680800000000000000
+      internalID: -8755043568240942407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_14
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 5
+        width: 35
+        height: 42
+      alignment: 9
+      pivot: {x: 0.910886, y: 0.059481245}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ff834e3c6633a30800000000000000
+      internalID: 4193808669545660211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shade Wraith Attack no VFX_16
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 0
+        width: 34
+        height: 48
+      alignment: 9
+      pivot: {x: 0.8892273, y: 0.050871585}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3e787d7bfe5bc20800000000000000
+      internalID: 3221744681327518631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: adea18dd0d07b9d45a4aa34ab9dd1c10
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shade Wraith Attack no VFX_0: 60679257106928135
+      Shade Wraith Attack no VFX_1: 5803380348935964548
+      Shade Wraith Attack no VFX_10: -2595897432373001043
+      Shade Wraith Attack no VFX_11: 6308283011567561390
+      Shade Wraith Attack no VFX_12: -8755043568240942407
+      Shade Wraith Attack no VFX_13: 1384163746946875587
+      Shade Wraith Attack no VFX_14: 4193808669545660211
+      Shade Wraith Attack no VFX_15: -456829944159097464
+      Shade Wraith Attack no VFX_16: 3221744681327518631
+      Shade Wraith Attack no VFX_2: 8247995131069019398
+      Shade Wraith Attack no VFX_3: 8826666436458322001
+      Shade Wraith Attack no VFX_4: 1355927633745924601
+      Shade Wraith Attack no VFX_5: -8096915783516941107
+      Shade Wraith Attack no VFX_6: 1171161728348466123
+      Shade Wraith Attack no VFX_7: -1292281306910141320
+      Shade Wraith Attack no VFX_8: 7919146950477947717
+      Shade Wraith Attack no VFX_9: 6551775870971232615
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
