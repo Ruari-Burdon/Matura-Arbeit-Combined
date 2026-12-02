@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+// Start screen buttons
 public class StartScreenManager : MonoBehaviour
 {
 
@@ -18,6 +19,7 @@ public class StartScreenManager : MonoBehaviour
         StartNewGame();
     }
 
+    // new game clear all data and load new tutorial
     public static void StartNewGame()
     {
         if (UpgradeManager.Instance != null) UpgradeManager.Instance.ResetUpgrades();
@@ -32,6 +34,7 @@ public class StartScreenManager : MonoBehaviour
     }
 
 
+    // on death clears run save (no save scumming) and restarts at checkpoint with upgrades kept
     public static void RestartRun()
     {
         Time.timeScale = 1f;

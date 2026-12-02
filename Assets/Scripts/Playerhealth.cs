@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
+// player HP and healing
 public class PlayerHealth : MonoBehaviour
 {
     [SerializeField] SpriteRenderer spriteRenderer;
@@ -17,7 +18,10 @@ public class PlayerHealth : MonoBehaviour
     public int currentHealth;
     public int lives = 1;
     [SerializeField] bool reviveEnabled = true;
+    [SerializeField] float flashDuration = 0.1f;
+    [SerializeField] float invulnerabilityDuration = 0.3f;
 
+    // VFX, SFX and UI check these
     public event System.Action<int, int> HealthChanged;
     public event System.Action Damaged;
     public event System.Action Blocked;
@@ -34,8 +38,10 @@ public class PlayerHealth : MonoBehaviour
     public bool IsAlive => !(state is PlayerDeadState);
     public bool IsReviving => state is PlayerRevivingState;
     public bool IsInvulnerable { get; private set; }
+    // Hades legendary extra life
     public bool CanRevive => reviveEnabled && lives > 0 && UpgradeManager.Has(AbilityType.Revive);
 
+    // HP and lives still in next level
     static int carriedHealth = -1;
     static int carriedLives = -1;
 
@@ -75,6 +81,7 @@ public class PlayerHealth : MonoBehaviour
         state = AliveState;
 
         if (carriedLives >= 0) lives = carriedLives;
+        // in case max HP changed
         if (carriedHealth > 0) currentHealth = Mathf.Min(carriedHealth, TotalMaxHealth);
         else currentHealth = TotalMaxHealth;
     }
@@ -98,6 +105,7 @@ public class PlayerHealth : MonoBehaviour
         state.Tick();
     }
 
+    // dmg or no depends on state (no damage while reviving)
     public void TakeHit(int damage, Vector2? sourcePosition = null)
     {
         state.TakeHit(damage, sourcePosition);
@@ -112,6 +120,7 @@ public class PlayerHealth : MonoBehaviour
 
     public void IncreaseMaxHealth(int amount)
     {
+        // if max HP goes up current HP does too
         currentHealth = Mathf.Clamp(currentHealth + amount, 0, TotalMaxHealth);
         NotifyHealthChanged();
     }
@@ -134,6 +143,7 @@ public class PlayerHealth : MonoBehaviour
         BlockedFrom?.Invoke(sourcePosition);
         return true;
     }
+    // shockwaves hit through blocks
     public void TakeUnblockableHit(int damage)
     {
         if (!IsAlive || IsReviving || IsInvulnerable) return;
@@ -143,10 +153,13 @@ public class PlayerHealth : MonoBehaviour
     public void ApplyDamage(int damage)
     {
         Damaged?.Invoke();
+        // athena reduced dmg upgrade (still take at least 1 dmg)
         int reducedDamage = damage;
         if (UpgradeManager.Instance != null)
             reducedDamage = Mathf.Max(1, Mathf.RoundToInt(damage * (1f - UpgradeManager.Instance.DamageReduction)));
-        StartCoroutine(FlashRed(reducedDamage));
+        StartCoroutine(FlashRed());
+        StartCoroutine(Invulnerability());
+        StartCoroutine(LoseHealth(reducedDamage));
     }
 
     public void ApplyHeal(int amount)
@@ -169,20 +182,27 @@ public class PlayerHealth : MonoBehaviour
     {
         HealthChanged?.Invoke(currentHealth, TotalMaxHealth);
     }
+    // flash red on hit
+    IEnumerator FlashRed()
+    {
+        spriteRenderer.color = Color.red;
+        yield return new WaitForSeconds(flashDuration);
+        spriteRenderer.color = Color.white;
+    }
 
-    IEnumerator FlashRed(int damage)
+    // can't be hit for short time after last hit
+    IEnumerator Invulnerability()
     {
         IsInvulnerable = true;
-
-        spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(0.1f);
-        spriteRenderer.color = Color.white;
-
-        yield return new WaitForSeconds(0.2f);
+        yield return new WaitForSeconds(invulnerabilityDuration);
         IsInvulnerable = false;
+    }
 
-        currentHealth -= damage;
-        currentHealth = Mathf.Clamp(currentHealth, 0, TotalMaxHealth);
+    // reduce HP
+    IEnumerator LoseHealth(int damage)
+    {
+        yield return new WaitForSeconds(invulnerabilityDuration);
+        currentHealth = Mathf.Clamp(currentHealth - damage, 0, TotalMaxHealth);
         NotifyHealthChanged();
     }
 }

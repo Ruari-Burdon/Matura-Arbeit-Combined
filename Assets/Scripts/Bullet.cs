@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// enemy projectile (damages player and despawns on impact)
 public class Bullet : MonoBehaviour
 {
     [SerializeField] float bulletSpeed = 10f;
@@ -7,6 +8,7 @@ public class Bullet : MonoBehaviour
     [SerializeField] float lifetime = 3f;
     [SerializeField] float spriteAngleOffset = 0f;
 
+    // (Observer) BulletVFX listens -> bool = hit a wall
     public event System.Action<bool> Impacted;
     public event System.Action Despawning;
 
@@ -34,6 +36,7 @@ public class Bullet : MonoBehaviour
         shooter = shooterTransform;
 
         Collider2D myCol = GetComponent<Collider2D>();
+        // prevent from hitting enemy that shot it
         foreach (Collider2D col in shooterTransform.GetComponentsInChildren<Collider2D>())
         {
             Physics2D.IgnoreCollision(myCol, col);
@@ -58,6 +61,7 @@ public class Bullet : MonoBehaviour
             PlayerHealth player = other.GetComponent<PlayerHealth>();
             if (player != null)
             {
+                // checks projectile direction for blocking
                 player.TakeHit(damage, (Vector2)transform.position - direction);
             }
             Impacted.Invoke(false);
@@ -71,6 +75,7 @@ public class Bullet : MonoBehaviour
             return;
         }
 
+        // ignore other obstacles
         if (other.isTrigger) return;
 
         Impacted?.Invoke(true);

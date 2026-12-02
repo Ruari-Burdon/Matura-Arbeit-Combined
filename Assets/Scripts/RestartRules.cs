@@ -1,8 +1,11 @@
 using UnityEngine;
+// where the player respawns
 public interface IRestartPointStrategy
 {
     int GetRestartScene(int deathScene);
-}public class RestartFromFirstLevel : IRestartPointStrategy
+}
+
+public class RestartFromFirstLevel : IRestartPointStrategy  // back to lv 1
 {
     readonly int firstLevelScene;
 
@@ -14,6 +17,7 @@ public interface IRestartPointStrategy
     public int GetRestartScene(int deathScene) => firstLevelScene;
 }
 
+// back to the last checkpoint
 public class RestartFromCheckpoint : IRestartPointStrategy
 {
     readonly int firstLevelScene;
@@ -29,6 +33,7 @@ public class RestartFromCheckpoint : IRestartPointStrategy
 
     public int GetRestartScene(int deathScene)
     {
+        // Emergency edge case to prevent crash if player dies before lv 1 or after last lv (theoretically impossible)
         if (deathScene < firstLevelScene || deathScene > lastLevelScene) return firstLevelScene;
 
         int restartScene = firstLevelScene;
@@ -42,8 +47,10 @@ public class RestartFromCheckpoint : IRestartPointStrategy
 
 public static class RestartRules
 {
+    // set scene numbers of checkpoints (4 and 7)
     static readonly int[] CheckpointScenes = { 5, 8 };
 
+    // set restart rule
     public static IRestartPointStrategy Current { get; set; } =
         new RestartFromCheckpoint(Levels.First, Levels.Last, CheckpointScenes);
 }

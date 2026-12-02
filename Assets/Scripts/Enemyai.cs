@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
+// enemy AI (combat and movement)
 public class EnemyAI : MonoBehaviour
 {
     [SerializeField] public float attackRange = 2f;
@@ -26,6 +27,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] float groundCheckDistance = 0.15f;
     [SerializeField] float stepDuration = 0.12f;
     [SerializeField] float contactStopDistance = 0.05f;
+    // random cooldown between AttackcooldownMax and attackCooldown for stone golem variable time attacks
     [SerializeField] float attackCooldownMax = 0f;
     float currentCooldown;
 
@@ -76,6 +78,7 @@ public class EnemyAI : MonoBehaviour
         currentCooldown = attackCooldown;
     }
 
+    // determines enemy type (shoot / melee / both / neither)
     IEnemyCombatStyle ChooseCombatStyle()
     {
         if (canShoot && canMelee) return new HybridCombatStyle();
@@ -88,8 +91,10 @@ public class EnemyAI : MonoBehaviour
     {
         if (playerHealth == null) return;
         if (!enemyHealth.IsAlive) return;
+        // stops enemy AI stopping knockback
         if (knockback != null && knockback.IsActive) return;
 
+        // stop sideways sliding
         myRigidbody.linearVelocity = new Vector2(0f, myRigidbody.linearVelocity.y);
 
         if (!playerHealth.IsAlive || playerHealth.IsReviving) return;
@@ -120,12 +125,14 @@ public class EnemyAI : MonoBehaviour
         myAnimator.SetTrigger("Shoot");
     }
 
+    // call on animation event
     public void FireProjectile()
     {
         if (!enemyHealth.IsAlive || (knockback != null && knockback.IsActive)) return;
 
         GameObject bullet = Instantiate(Bullet, Gun.position, Quaternion.identity);
         Vector2 dir = player.position - Gun.position;
+        // arrows go straight sideways
         dir.y = 0;
         dir = dir.normalized;
 
@@ -134,6 +141,7 @@ public class EnemyAI : MonoBehaviour
         bulletScript.SetDirection(dir);
     }
 
+    // called by animation events
     public void EnableHitbox()
     {
         hitbox.EnableHitbox();
@@ -157,6 +165,7 @@ public class EnemyAI : MonoBehaviour
         float dirX = player.position.x - transform.position.x;
         if (TryStepUp(dirX)) return;
 
+        // stop enemy pushing player if too close
         if (PlayerAhead(dirX))
         {
             myAnimator.SetBool("IsMoving", false);
@@ -178,6 +187,7 @@ public class EnemyAI : MonoBehaviour
         myAnimator.SetBool("IsMoving", true);
     }
 
+    // detect terrain so enemy can move and jump up tiles (step up system made by Claude)
     bool SolidAt(Vector2 origin, Vector2 dir, float distance)
     {
         RaycastHit2D[] hits = Physics2D.RaycastAll(origin, dir, distance);
@@ -224,6 +234,7 @@ public class EnemyAI : MonoBehaviour
         return SolidAt(new Vector2(b.center.x, b.min.y), Vector2.down, groundCheckDistance);
     }
 
+    // detects wall too high to jump up
     bool WallAhead(float dirX)
     {
         if (Mathf.Abs(dirX) < Mathf.Epsilon) return false;
@@ -231,6 +242,7 @@ public class EnemyAI : MonoBehaviour
             && BlockedAt(stepHeight + footCheckHeight, dirX);
     }
 
+    // detects walls enemy can step up
     bool TryStepUp(float dirX)
     {
         if (!canStepUp || isSteppingUp) return false;
@@ -258,6 +270,7 @@ public class EnemyAI : MonoBehaviour
             if (!enemyHealth.IsAlive) break;
             if (knockback != null && knockback.IsActive) break;
 
+            // moves up evenly over stepDuration
             float delta = Mathf.Min((target / stepDuration) * Time.deltaTime, target - climbed);
 
             myRigidbody.linearVelocity = new Vector2(myRigidbody.linearVelocity.x, 0f);
@@ -283,6 +296,7 @@ public class EnemyAI : MonoBehaviour
 
         if (Mathf.Abs(dx) < facingDeadzone) return;
 
+        // flip sprite to face player
         transform.localScale = dx > 0
             ? new Vector3(-1, 1, 1)
             : new Vector3(1, 1, 1);

@@ -1,15 +1,14 @@
 using UnityEngine;
 using Unity.Cinemachine;
 
+// camera shake on hits gets stronger with crits
 public class CameraShake : MonoBehaviour, IVFXEffect
 {
     [SerializeField] CinemachineImpulseSource impulseSource;
     [SerializeField] float hitForce = 1f;
     [SerializeField] float critForce = 2.5f;
-    [SerializeField] float minTimeBetweenShakes = 0.05f;
 
     float nextForce;
-    float lastShakeTime = -1f;
 
     void OnEnable()
     {
@@ -23,6 +22,7 @@ public class CameraShake : MonoBehaviour, IVFXEffect
 
     void HandleEnemyHit(EnemyHitInfo info)
     {
+        // stops removed thorns ability making camera shake
         if (info.fromThorns) return;
         nextForce = info.isCrit ? critForce : hitForce;
         VFX.Play(this);
@@ -30,8 +30,6 @@ public class CameraShake : MonoBehaviour, IVFXEffect
 
     public void Play()
     {
-        if (Time.unscaledTime - lastShakeTime < minTimeBetweenShakes) return;
-        lastShakeTime = Time.unscaledTime;
         impulseSource.GenerateImpulseWithForce(nextForce);
     }
 }

@@ -1,4 +1,5 @@
 using UnityEngine;
+// hide HUD while upgrade cards shown (aesthetic)
 [RequireComponent(typeof(CanvasGroup))]
 public class HudVisibility : MonoBehaviour
 {

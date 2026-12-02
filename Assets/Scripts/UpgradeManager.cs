@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+// tracks chosen upgrades and cleared levels (same object across scenes)
 public class UpgradeManager : MonoBehaviour
 {
     public static UpgradeManager Instance { get; private set; }
@@ -15,6 +16,7 @@ public class UpgradeManager : MonoBehaviour
     [SerializeField] UpgradeData[] allUpgrades;
 
 
+    // VFX UI and saves use this
     public event System.Action<UpgradeData> UpgradeAdded;
     public event System.Action UpgradesChanged;
     public event System.Action LevelsChanged;
@@ -27,6 +29,7 @@ public class UpgradeManager : MonoBehaviour
             return;
         }
         Instance = this;
+        // must be root object to not destroy on load
         transform.SetParent(null);
         DontDestroyOnLoad(gameObject);
     }
@@ -53,6 +56,7 @@ public class UpgradeManager : MonoBehaviour
         return names;
     }
 
+    // rebuilds upgrade list from save file
     public void RestoreUpgrades(List<string> names)
     {
         activeUpgrades.Clear();
@@ -87,6 +91,7 @@ public class UpgradeManager : MonoBehaviour
         LevelsChanged?.Invoke();
     }
 
+    // adds up all upgrade effects
     float Total(UpgradeType type)
     {
         float total = 0f;
@@ -95,6 +100,7 @@ public class UpgradeManager : MonoBehaviour
         return total;
     }
 
+    // percent values as multipliers
     public float DamageMultiplier => 1f + Total(UpgradeType.DamagePercent) / 100f;
     public int BonusMaxHealth => Mathf.RoundToInt(Total(UpgradeType.MaxHealth));
     public float CritChance => Total(UpgradeType.CritChance) / 100f;
@@ -118,6 +124,7 @@ public class UpgradeManager : MonoBehaviour
     {
         return activeUpgrades.Contains(upgrade);
     }
+    // stop other scripts needing to check instance first
     public static bool Has(AbilityType ability)
     {
         return Instance != null && Instance.HasAbility(ability);

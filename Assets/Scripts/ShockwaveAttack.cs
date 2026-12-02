@@ -1,4 +1,5 @@
 using UnityEngine;
+// golem spawn 2 shockwaves 1 in each direction
 public class ShockwaveAttack : MonoBehaviour
 {
     [SerializeField] Shockwave shockwavePrefab;
@@ -17,10 +18,12 @@ public class ShockwaveAttack : MonoBehaviour
         audioSource = GetComponent<AudioSource>();
     }
 
+    // called by animation
     public void SpawnShockwaves()
     {
         if (enemy != null && !enemy.IsAlive) return;
         Vector3 pos = transform.position + (Vector3)spawnOffset;
+        // spawn at golems feet
         if (body != null) pos.y = body.bounds.min.y + 0.05f;
         VFX.Spawn(slamBurst, pos);
         if (slamSound != null && audioSource != null) audioSource.PlayOneShot(slamSound);

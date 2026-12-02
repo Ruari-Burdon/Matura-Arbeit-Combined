@@ -3,6 +3,7 @@ using System.IO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+// saves and loads game as JSON
 public class SaveSystem : MonoBehaviour
 {
     private string savePath;
@@ -23,7 +24,9 @@ public class SaveSystem : MonoBehaviour
         }
         transform.SetParent(null);
         DontDestroyOnLoad(gameObject);
+        // save.json = current level, 
         savePath = Application.persistentDataPath + "/save.json";
+        // progress.json = upgrades and cleared levels
         progressPath = Application.persistentDataPath + "/progress.json";
     }
 
@@ -35,6 +38,7 @@ public class SaveSystem : MonoBehaviour
         if (upgradeManager == null) return;
 
         LoadProgress();
+        //progress saved automatically if upgrades or levels change (crashes no longer reset)
         upgradeManager.UpgradesChanged += SaveProgress;
         upgradeManager.LevelsChanged += SaveProgress;
     }
@@ -86,16 +90,19 @@ public class SaveSystem : MonoBehaviour
 
         foreach (Enemy enemy in FindObjectsByType<Enemy>(FindObjectsSortMode.None))
         {
+            // store alive enemies
             if (deadEnemies.Contains(enemy.GetID())) continue;
             data.enemies.Add(new EnemyData { id = enemy.GetID(), health = enemy.GetHealth(), isAlive = true });
         }
         foreach (string id in deadEnemies)
         {
+            // store dead enemies
             data.enemies.Add(new EnemyData { id = id, health = 0, isAlive = false });
         }
 
         File.WriteAllText(savePath, JsonUtility.ToJson(data, true));
     }
+    // autosave every level load or quit
     void AutoSave(int sceneIndex)
     {
         if (!CanAutoSave(sceneIndex)) return;
@@ -105,6 +112,7 @@ public class SaveSystem : MonoBehaviour
     bool CanAutoSave(int sceneIndex)
     {
         if (isDuplicate) return false;
+        // only in levels not in menus or if dead (prevent infinite upgrade glitch)
         if (!Levels.IsLevel(sceneIndex)) return false;
         if (FindFirstObjectByType<PlayerMovement>() == null) return false;
         PlayerHealth player = FindFirstObjectByType<PlayerHealth>();
@@ -123,6 +131,7 @@ public class SaveSystem : MonoBehaviour
             return;
         }
         loadedData = JsonUtility.FromJson<SaveData>(File.ReadAllText(savePath));
+        // saved data used after scene loaded
         SceneManager.LoadScene(loadedData.sceneIndex);
     }
 
@@ -146,6 +155,7 @@ public class SaveSystem : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        // restore if loading save, if new level load new
         if (loadedData != null) ApplyLoadedData();
         else deadEnemies.Clear();
 
@@ -154,6 +164,7 @@ public class SaveSystem : MonoBehaviour
 
     void ApplyLoadedData()
     {
+        // only upgrade choice if no reward picked
         if (loadedData.rewardTaken) FindFirstObjectByType<LevelManager>()?.MarkRewardTaken();
 
         FindFirstObjectByType<PlayerMovement>().SetPosition(loadedData.playerPosition);
@@ -166,6 +177,7 @@ public class SaveSystem : MonoBehaviour
             EnemyData saved = loadedData.enemies.Find(x => x.id == enemy.GetID());
             if (saved == null) continue;
             if (saved.isAlive && saved.health > 0) enemy.SetHealth(saved.health);
+            // dead enemies spawn as corpses (no animation)
             else enemy.Die(true);
         }
         foreach (EnemyData data in loadedData.enemies)

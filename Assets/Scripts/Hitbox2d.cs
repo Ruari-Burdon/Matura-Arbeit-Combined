@@ -2,22 +2,24 @@ using UnityEngine;
 using System.Collections.Generic;
 using System.Collections;
 
+// player attack hitbox triggered by animation
 public class Hitbox2D : MonoBehaviour
 {
     [SerializeField] float maxActiveTime = 0.4f;
     Coroutine autoOff;
     public bool canHit = false;
 
+    // used for lifesteal
     public event System.Action<Enemy> EnemyHit;
 
-    ChainLightningAbility chainLightning;
+    PlayerBlockAttack attacker;
     HashSet<Collider2D> hitTargets = new HashSet<Collider2D>();
     Collider2D myCollider2D;
     HashSet<Enemy> hitEnemies = new HashSet<Enemy>();
 
     void Start()
     {
-        chainLightning = GetComponentInParent<ChainLightningAbility>();
+        attacker = GetComponentInParent<PlayerBlockAttack>();
     }
 
     void Awake()
@@ -32,16 +34,18 @@ public class Hitbox2D : MonoBehaviour
         if (!other.CompareTag("Enemy")) return;
 
         Enemy enemy = other.GetComponentInParent<Enemy>();
+        // stops one attack hitting enemy twice
         if (enemy == null || hitEnemies.Contains(enemy)) return;
 
         hitEnemies.Add(enemy);
-        if (enemy.OnHit(chainLightning.playerDamage)) EnemyHit?.Invoke(enemy);
+        if (enemy.OnHit(attacker.AttackDamage)) EnemyHit?.Invoke(enemy);
     }
 
     public void EnableHitbox()
     {
         hitEnemies.Clear();
         canHit = true;
+        // lets enemies already in hitbox be hit
         myCollider2D.enabled = false;
         myCollider2D.enabled = true;
         if (autoOff != null) StopCoroutine(autoOff);
@@ -59,6 +63,7 @@ public class Hitbox2D : MonoBehaviour
         }
     }
 
+    // if animation is interrupted disable anyway
     IEnumerator AutoDisable()
     {
         yield return new WaitForSeconds(maxActiveTime);

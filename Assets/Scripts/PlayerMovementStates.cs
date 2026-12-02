@@ -1,3 +1,4 @@
+// Movement states tick called every frame
 public abstract class PlayerMovementState
 {
     protected readonly PlayerMovement movement;
@@ -19,6 +20,7 @@ public class PlayerMoveState : PlayerMovementState
     {
         movement.Run();
 
+        // Old climbing state (removed)
         if (movement.TouchingClimbable)
         {
             movement.ChangeState(movement.ClimbState);
@@ -38,6 +40,7 @@ public class PlayerClimbState : PlayerMovementState
     {
         movement.Run();
 
+        // old climbing state (removed)
         if (!movement.TouchingClimbable)
         {
             movement.ChangeState(movement.MoveState);
@@ -55,6 +58,7 @@ public class PlayerDashState : PlayerMovementState
 
     public override void Enter()
     {
+        // dash coroutine switch back to move state when done
         movement.StartCoroutine(movement.Dash());
     }
 }

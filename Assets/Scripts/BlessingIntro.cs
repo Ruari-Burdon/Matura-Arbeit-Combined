@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+// show and handle blessing screen
 public class BlessingIntro : MonoBehaviour
 {
     [SerializeField] CanvasGroup blackGroup;
@@ -16,6 +17,7 @@ public class BlessingIntro : MonoBehaviour
     public void Play(UpgradeChoiceUI upgradeChoice, System.Action whenChosen)
     {
         SetAlpha(blackGroup, 1f);
+        // game paused
         Time.timeScale = 0f;
         StartCoroutine(Sequence(upgradeChoice, whenChosen));
     }

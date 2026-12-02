@@ -1,4 +1,5 @@
 using UnityEngine;
+// SHockwave sounds
 [RequireComponent(typeof(Shockwave))]
 [RequireComponent(typeof(AudioSource))]
 public class ShockwaveSFX : MonoBehaviour
@@ -41,6 +42,7 @@ public class ShockwaveSFX : MonoBehaviour
 
     void HandleFrameChanged(int frame)
     {
+        // no sound first frame
         if (frame == 0) return;
         PlayAtListener(crackSound, crackVolume);
     }
@@ -52,6 +54,7 @@ public class ShockwaveSFX : MonoBehaviour
 
     void PlayAtListener(AudioClip clip, float volume)
     {
+        // prevent soundcutoff when shockwave destroyed
         if (clip == null || Camera.main == null) return;
         AudioSource.PlayClipAtPoint(clip, Camera.main.transform.position, volume);
     }

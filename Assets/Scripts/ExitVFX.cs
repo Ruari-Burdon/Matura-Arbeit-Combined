@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// portal VFX on exit open
 [RequireComponent(typeof(LevelExit))]
 public class ExitVFX : MonoBehaviour
 {

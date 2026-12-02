@@ -1,4 +1,5 @@
 using UnityEngine;
+// dead enemies move to layer behind living ones (stops overlap or texture fighting)
 public class CorpseSorter : MonoBehaviour
 {
     [SerializeField] int corpseOrderOffset = -1;

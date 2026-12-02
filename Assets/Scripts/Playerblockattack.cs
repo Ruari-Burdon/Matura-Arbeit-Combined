@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// player attacks and blocks
 public class PlayerBlockAttack : MonoBehaviour
 {
     Animator myAnimator;
@@ -10,15 +11,21 @@ public class PlayerBlockAttack : MonoBehaviour
     PlayerMovement playerMovement;
     UpgradeManager upgradeManager;
     DialogueBox dialogueBox;
+    // normal block only at front but Athena legendary 360
     IBlockStrategy blockStrategy = new DirectionalBlock();
 
     public bool isBlocking = false;
     public bool canAttack = true;
-    int wasBlocking = 0;
 
+    // just for testing athena legendary
     [SerializeField] bool omnidirectionalBlock = false;
 
+    // only block when standing still
     [SerializeField] bool requireStationaryBlock = true;
+
+    // player base dmg
+    [SerializeField] int attackDamage = 10;
+    public int AttackDamage => attackDamage;
 
     public bool IsGuarding { get; private set; }
     public event System.Action<bool> GuardChanged;
@@ -36,6 +43,7 @@ public class PlayerBlockAttack : MonoBehaviour
         if (upgradeManager != null) upgradeManager.UpgradesChanged += ChooseBlockStrategy;
         ChooseBlockStrategy();
         dialogueBox = FindFirstObjectByType<DialogueBox>();
+        // fixes block vanishing if holding during dialogue
         if (dialogueBox != null) dialogueBox.PlayerControlChanged += OnPlayerControlChanged;
     }
 
@@ -53,6 +61,7 @@ public class PlayerBlockAttack : MonoBehaviour
     void Update()
     {
         bool guarding = CanBlockNow();
+        // Athena legendary check guardchanged
         if (guarding == IsGuarding) return;
         IsGuarding = guarding;
         GuardChanged?.Invoke(guarding);
@@ -60,6 +69,7 @@ public class PlayerBlockAttack : MonoBehaviour
 
     void ChooseBlockStrategy()
     {
+        // Athena Legendary 360 block
         if (omnidirectionalBlock || UpgradeManager.Has(AbilityType.Block360))
             blockStrategy = new OmnidirectionalBlock();
         else
@@ -88,12 +98,13 @@ public class PlayerBlockAttack : MonoBehaviour
         return blockStrategy.Blocks(transform.position, playerMovement.FacingDirection, sourcePosition);
     }
 
+    // called by Input SYS
     void OnBlock(InputValue value)
     {
         if (!playerHealth.IsAlive || playerHealth.IsReviving) return;
         SetBlocking(value.isPressed);
     }
-
+    // called by Input SYS
     void OnAttack()
     {
         if (!playerHealth.IsAlive || playerHealth.IsReviving) return;
@@ -105,9 +116,11 @@ public class PlayerBlockAttack : MonoBehaviour
     {
         if (canAttack == true)
         {
+            // attack stops block
             isBlocking = false;
             canAttack = false;
             myAnimator.SetTrigger("Attack");
+            // attack cooldown
             yield return new WaitForSeconds(0.5f);
             canAttack = true;
             RefreshBlockFromInput();
@@ -118,6 +131,7 @@ public class PlayerBlockAttack : MonoBehaviour
     {
         isBlocking = value;
         myAnimator.SetBool("IsBlocking", value);
+        // prevent hitting enemies while blocking (old bug idk why but this fixed)
         hitbox2D.canHit = !value;
     }
 
@@ -128,6 +142,7 @@ public class PlayerBlockAttack : MonoBehaviour
         SetBlocking(held);
     }
 
+    // called by animation events
     public void EnableHitbox() => hitbox2D.EnableHitbox();
     public void DisableHitbox() => hitbox2D.DisableHitbox();
 }

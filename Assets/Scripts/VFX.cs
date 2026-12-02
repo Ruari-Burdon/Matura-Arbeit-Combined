@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// Decides if VFX are on or Off
 public interface IVFXStrategy
 {
     void Spawn(ParticleSystem prefab, Vector3 position, Quaternion rotation);
@@ -25,6 +26,7 @@ public class FullVFX : IVFXStrategy
     }
 }
 
+// VFX off: no VFX are spawned or played
 public class NoVFX : IVFXStrategy
 {
     public void Spawn(ParticleSystem prefab, Vector3 position, Quaternion rotation) { }
@@ -36,6 +38,7 @@ public class NoVFX : IVFXStrategy
     }
 }
 
+// access to all effects
 public static class VFX
 {
     static readonly IVFXStrategy full = new FullVFX();
@@ -48,6 +51,7 @@ public static class VFX
     public static void Play(IVFXEffect effect) => Current.Play(effect);
 
     public static void SetActive(IVFXToggleEffect effect, bool active) => Current.SetActive(effect, active);
+    // for destroyed unity objects
     public static bool IsMissing(object effect)
     {
         return effect == null || (effect is UnityEngine.Object unityObject && unityObject == null);
@@ -55,11 +59,13 @@ public static class VFX
 }
 
 
+// one time effects
 public interface IVFXEffect
 {
     void Play();
 }
 
+// looping effects
 public interface IVFXToggleEffect
 {
     void SetActive(bool active);

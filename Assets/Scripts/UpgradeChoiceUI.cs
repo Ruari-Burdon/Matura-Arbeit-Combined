@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
+// shows randomised cards game is paused till one picked
 public class UpgradeChoiceUI : MonoBehaviour
 {
     [SerializeField] UpgradeData[] upgradePool;
@@ -23,6 +24,7 @@ public class UpgradeChoiceUI : MonoBehaviour
             if (IsAvailable(u)) options.Add(u);
         }
 
+        // if all upgrades are picked, skip the screen (prevent softlock)
         if (options.Count == 0)
         {
             onChosen?.Invoke();
@@ -44,6 +46,7 @@ public class UpgradeChoiceUI : MonoBehaviour
 
         gameObject.SetActive(true);
         VisibilityChanged?.Invoke(true);
+        // game paused till upgrade chosen
         Time.timeScale = 0f;
         FindFirstObjectByType<PlayerMovement>()?.StopMovement();
         StartCoroutine(EnableCardsAfterDelay());
@@ -61,6 +64,7 @@ public class UpgradeChoiceUI : MonoBehaviour
     bool IsAvailable(UpgradeData u)
     {
         UpgradeManager manager = UpgradeManager.Instance;
+        // upgrade not owned and prerequisites unlocked
         if (manager == null) return u.requires == null;
         if (manager.HasUpgrade(u)) return false;
         if (u.requires != null && !manager.HasUpgrade(u.requires)) return false;
@@ -69,6 +73,7 @@ public class UpgradeChoiceUI : MonoBehaviour
 
     float Weight(UpgradeData u)
     {
+        // follow up upgrades slightly more likely
         return u.requires != null ? continuationWeight : 1f;
     }
 
@@ -86,6 +91,7 @@ public class UpgradeChoiceUI : MonoBehaviour
         return options[options.Count - 1];
     }
 
+    // short delay prevent misclicks
     IEnumerator EnableCardsAfterDelay()
     {
         SetCardsInteractable(false);

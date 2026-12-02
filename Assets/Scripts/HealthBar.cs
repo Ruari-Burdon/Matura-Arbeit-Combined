@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+// slide healthbar with VFX jump without it
 public class HealthBar : MonoBehaviour, IVFXToggleEffect
 {
     public Slider slider;
@@ -29,6 +30,7 @@ public class HealthBar : MonoBehaviour, IVFXToggleEffect
     void Update()
     {
 
+        // VFX decides slide or jump
         VFX.SetActive(this, true);
 
         if (smooth)

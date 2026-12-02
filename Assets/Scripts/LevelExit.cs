@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+// portal shut until all enemies killed then load next level
 public class LevelExit : MonoBehaviour
 {
     [SerializeField] Sprite closedSprite;
@@ -11,6 +12,7 @@ public class LevelExit : MonoBehaviour
     SpriteRenderer sr;
     bool isOpen = false;
     bool isLeaving = false;
+    // used by exitVFX
     public event System.Action Opened;
 
     void Awake()
@@ -39,7 +41,9 @@ public class LevelExit : MonoBehaviour
     {
         yield return new WaitForSeconds(loadDelay);
         PlayerHealth player = FindFirstObjectByType<PlayerHealth>();
+        // health and lives the same for next level
         if (player != null) player.CarryHealthOver();
+        // load next scene (set in build order)
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 }

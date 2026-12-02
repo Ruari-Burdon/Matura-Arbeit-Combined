@@ -1,19 +1,22 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+// removed chain lightning ability (may be added later)
 public class ChainLightningAbility : MonoBehaviour
 {
     [SerializeField] float chainRadius = 2f;
     [SerializeField] LayerMask enemyLayer;
     [SerializeField] bool abilityEnabled = true;
-    public int playerDamage = 10;
 
+    // reduces damage by 25 each jump
     static readonly float[] damageMultipliers = { 0.75f, 0.5f, 0.25f };
 
     Hitbox2D[] hitboxes;
+    PlayerBlockAttack attacker;
 
     void Start()
     {
+        attacker = GetComponentInParent<PlayerBlockAttack>();
         hitboxes = GetComponentsInChildren<Hitbox2D>(true);
         foreach (Hitbox2D hitbox in hitboxes) hitbox.EnemyHit += TriggerChainLightning;
     }
@@ -51,7 +54,8 @@ public class ChainLightningAbility : MonoBehaviour
 
             if (nextEnemy == null) break;
 
-            int damage = Mathf.RoundToInt(playerDamage * damageMultipliers[i]);
+            int damage = Mathf.RoundToInt(attacker.AttackDamage * damageMultipliers[i]);
+            // stops chain lightning causing hit cooldown
             nextEnemy.OnHit(damage, true);
             hitEnemies.Add(nextEnemy);
             currentEnemy = nextEnemy;

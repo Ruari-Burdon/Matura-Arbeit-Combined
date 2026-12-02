@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// Arrows copy of sprite stays stuck in wall before fade
 [RequireComponent(typeof(Bullet))]
 public class StuckInWallImpact : MonoBehaviour, IProjectileImpact
 {
@@ -21,6 +22,7 @@ public class StuckInWallImpact : MonoBehaviour, IProjectileImpact
         if (!hitWall || bulletSprite == null) return;
 
         GameObject stuck = new GameObject("Stuck " + name);
+        // moved slightly into wall (aesthetic)
         Vector3 position = bulletSprite.transform.position + (Vector3)bullet.Direction * embedDepth;
         stuck.transform.SetPositionAndRotation(position, bulletSprite.transform.rotation);
         stuck.transform.localScale = bulletSprite.transform.lossyScale;

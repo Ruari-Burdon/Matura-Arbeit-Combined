@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
+// hit info sent out and used for VFX and SFX
 public struct EnemyHitInfo
 {
     public Enemy enemy;
@@ -9,6 +10,7 @@ public struct EnemyHitInfo
     public bool fromThorns;
 }
 
+// current stats and state of enemy
 public class Enemy : MonoBehaviour
 {
     SpriteRenderer sr;
@@ -18,6 +20,7 @@ public class Enemy : MonoBehaviour
     [SerializeField] private string enemyID;
     [SerializeField] float hitCooldown = 0.15f;
     float lastHitTime = -100f;
+    [SerializeField] float enemyflashDuration = 0.1f;
 
     [SerializeField] string corpseLayerName = "Corpses";
     Rigidbody2D myRigidbody;
@@ -42,6 +45,7 @@ public class Enemy : MonoBehaviour
 
     public bool IsAlive { get; private set; } = true;
 
+    // Observer: VFX and SFX use this for deciding effect
     public static event System.Action<Enemy> AnyEnemyDied;
     public static event System.Action<EnemyHitInfo> AnyHit;
     public event System.Action<EnemyHitInfo> Hit;
@@ -91,15 +95,18 @@ public class Enemy : MonoBehaviour
         PlaySound(moveSound[Random.Range(0, moveSound.Length)], footstepVolume);
     }
 
+    // called by animation event
     public void PlayAttackSound()
     {
         PlaySound(attackSound);
     }
 
 
+    // stops hit if already dead or player still on cooldown
     public bool OnHit(int playerDamage, bool fromThorns = false)
     {
         if (!IsAlive) return false;
+        // stops double hits from counting
         if (!fromThorns)
         {
             if (Time.time - lastHitTime < hitCooldown) return false;
@@ -109,13 +116,16 @@ public class Enemy : MonoBehaviour
         int finalDamage = playerDamage;
         bool isCrit = false;
         UpgradeManager upgrades = UpgradeManager.Instance;
+        // handles upgrades
         if (!fromThorns && upgrades != null)
         {
             float dmg = playerDamage * upgrades.DamageMultiplier;
 
+            // Poseidon Upgrade
             if (enemyHealth >= startingHealth)
                 dmg *= upgrades.FullHealthDamageMultiplier;
 
+            // Hades upgrade
             if (player != null && player.currentHealth < player.TotalMaxHealth * 0.5f)
                 dmg *= upgrades.LowHealthDamageMultiplier;
 
@@ -128,7 +138,7 @@ public class Enemy : MonoBehaviour
         }
 
         PlaySound(hitSound);
-        StartCoroutine(Flash(finalDamage));
+        TakeDamage(finalDamage);
 
         EnemyHitInfo info = new EnemyHitInfo
         {
@@ -140,6 +150,7 @@ public class Enemy : MonoBehaviour
         Hit?.Invoke(info);
         AnyHit?.Invoke(info);
 
+        // poison and knockback handler
         if (!fromThorns && UpgradeManager.Has(AbilityType.PoisonBlade))
         {
             ApplyPoison(upgrades.PoisonDamage, upgrades.PoisonDuration, upgrades.PoisonTickRate);
@@ -154,19 +165,28 @@ public class Enemy : MonoBehaviour
         return true;
     }
 
-    IEnumerator Flash(int playerDamage)
+    void TakeDamage(int amount)
     {
-        enemyHealth -= playerDamage;
+        enemyHealth -= amount;
+        StartCoroutine(Flash());
+        if (enemyHealth <= 0) StartCoroutine(DieAfterFlash());
+    }
+
+    // enemy flash red
+    IEnumerator Flash()
+    {
         isFlashing = true;
         sr.color = Color.red;
-        yield return new WaitForSeconds(0.1f);
+        yield return new WaitForSeconds(enemyflashDuration);
         sr.color = originalColor;
         isFlashing = false;
+    }
 
-        if (enemyHealth <= 0)
-        {
-            Die();
-        }
+    // stops enemy dying before flash
+    IEnumerator DieAfterFlash()
+    {
+        yield return new WaitForSeconds(enemyflashDuration);
+        Die();
     }
 
 
@@ -194,6 +214,7 @@ public class Enemy : MonoBehaviour
         poisonRoutine = null;
     }
 
+    // enemy pulse green when poisoned override if flash red
     IEnumerator PoisonPulse()
     {
         float t = 0f;
@@ -208,6 +229,7 @@ public class Enemy : MonoBehaviour
     }
 
 
+    // stops dead enemies playing death sound or animation when scene loaded
     public void Die(bool instant = false)
     {
         if (!IsAlive) return;
@@ -223,6 +245,7 @@ public class Enemy : MonoBehaviour
         if (attackHitbox != null) attackHitbox.DisableHitbox();
         knockback?.CancelKnockback();
 
+        // corpse can't be moved and on separate layer (no texture fighting)
         myRigidbody.linearVelocity = Vector2.zero;
         myRigidbody.constraints |= RigidbodyConstraints2D.FreezePositionX;
         int layerIndex = LayerMask.NameToLayer(corpseLayerName);
@@ -238,6 +261,7 @@ public class Enemy : MonoBehaviour
         myAnimator.SetTrigger("Death");
         if (instant)
         {
+            // skip to end of death animation if scene reloaded
             myAnimator.Update(0f);
             AnimatorStateInfo state = myAnimator.IsInTransition(0)
                 ? myAnimator.GetNextAnimatorStateInfo(0)
@@ -255,6 +279,7 @@ public class Enemy : MonoBehaviour
         Died?.Invoke(instant);
     }
 
+    // Aphrodite upgrade
     void HealPlayerOnKill()
     {
         UpgradeManager upgrades = UpgradeManager.Instance;

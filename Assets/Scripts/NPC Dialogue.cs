@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// start dialogue when close to NPC
 [RequireComponent(typeof(Collider2D))]
 public class NPCDialogue : MonoBehaviour
 {
@@ -7,6 +8,7 @@ public class NPCDialogue : MonoBehaviour
     [SerializeField, TextArea(2, 5)] string[] lines;
     [SerializeField] bool onlyOnce = true;
 
+    // used to start tutorial when NPC done talking
     public event System.Action Finished;
 
     DialogueBox dialogueBox;

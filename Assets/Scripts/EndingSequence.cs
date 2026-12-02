@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+// shows ending sequence then back to menu
 public class EndingSequence : MonoBehaviour
 {
     [SerializeField] CanvasGroup titleGroup;
@@ -25,6 +26,7 @@ public class EndingSequence : MonoBehaviour
 
     void Start()
     {
+        // stops game being paused or slow
         Time.timeScale = 1f;
         StartCoroutine(Sequence());
     }
@@ -56,6 +58,7 @@ public class EndingSequence : MonoBehaviour
 
     IEnumerator WaitForContinue()
     {
+        // stop doubleclick skip whole page
         yield return null;
 
         float shownAt = Time.time;

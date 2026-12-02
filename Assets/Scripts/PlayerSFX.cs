@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// All player SFX
 [RequireComponent(typeof(AudioSource))]
 public class PlayerSFX : MonoBehaviour
 {
@@ -85,6 +86,7 @@ public class PlayerSFX : MonoBehaviour
         if (footstepSounds.Length == 0) return;
         Play(footstepSounds[Random.Range(0, footstepSounds.Length)], footstepVolume);
     }
+    // Attack called by animation
     public void PlayAttack() { Play(attackSound); }
     public void PlayRevive() { Play(reviveSound); }
     public void PlayLand() { Play(landSound); }
@@ -94,6 +96,7 @@ public class PlayerSFX : MonoBehaviour
     public void PlayDeath() { Play(deathSound); }
     public void PlayBlock()
     {
+        // new sound with Athena legendary
         bool aegis = blockAttack != null && blockAttack.IsOmnidirectional && aegisBlockSound != null;
         Play(aegis ? aegisBlockSound : blockSound);
     }
@@ -109,6 +112,7 @@ public class PlayerSFX : MonoBehaviour
     void Play(AudioClip clip, float volume = 1f)
     {
         if (clip == null) return;
+        // randomised pitch (for variation)
         audioSource.pitch = Random.Range(0.8f, 1.2f);
         audioSource.PlayOneShot(clip, volume);
     }

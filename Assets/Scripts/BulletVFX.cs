@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// trail and impact effects for projectiles
 [RequireComponent(typeof(Bullet))]
 public class BulletVFX : MonoBehaviour, IVFXEffect
 {
@@ -48,6 +49,7 @@ public class BulletVFX : MonoBehaviour, IVFXEffect
         if (VFX.IsMissing(trail)) return;
 
         VFX.SetActive(trail, false);
+        // let trail fade out after bullet gone
         trail.transform.SetParent(null);
         Destroy(trail.gameObject, trailFadeTime);
     }

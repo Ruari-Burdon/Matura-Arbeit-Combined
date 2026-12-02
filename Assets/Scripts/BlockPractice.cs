@@ -1,6 +1,8 @@
 using UnityEngine;
+// learn to block attacks and counter attack
 public class BlockPractice : MonoBehaviour
 {
+    // Tutorial steps
     enum PracticeState { Waiting, Blocking, Explaining, Countering, Done }
 
     [Header("References")]
@@ -17,6 +19,7 @@ public class BlockPractice : MonoBehaviour
     [SerializeField, TextArea(2, 5)] string[] congratulateLines;
     [SerializeField] int countersNeeded = 3;
     [SerializeField] float counterWindow = 1f;
+    // only one counterattack per strike counts
     [SerializeField] float sameStrikeWindow = 0.3f;
     float lastCountedBlock = -100f;
 
@@ -41,6 +44,7 @@ public class BlockPractice : MonoBehaviour
 
         SetEnemyActive(false);
 
+        // wait until NPC has finished talking
         if (mentor != null) mentor.Finished += StartBlocking;
         if (player != null) player.Blocked += OnBlocked;
         if (enemy != null) enemy.Hit += OnEnemyHit;
@@ -92,6 +96,7 @@ public class BlockPractice : MonoBehaviour
     void OnEnemyHit(EnemyHitInfo info)
     {
         if (state != PracticeState.Countering || info.fromThorns) return;
+        // hit the enemy after block for a counter
         if (Time.time - lastBlockTime > counterWindow) return;
 
         counters++;
@@ -122,6 +127,7 @@ public class BlockPractice : MonoBehaviour
     {
         if (trainingEnemy == null) return;
 
+        // stops enemy from attacking too early
         trainingEnemy.enabled = active;
 
         if (!active)

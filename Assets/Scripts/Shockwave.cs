@@ -1,8 +1,10 @@
 using UnityEngine;
+// Shockwave moves across floor crumbles and hits player
 [RequireComponent(typeof(BoxCollider2D))]
 [RequireComponent(typeof(SpriteRenderer))]
 public class Shockwave : MonoBehaviour
 {
+    
     [Header("Movement")]
     [SerializeField] float speed = 7f;
     [SerializeField] float maxDistance = 8f;
@@ -18,6 +20,7 @@ public class Shockwave : MonoBehaviour
     [SerializeField] Sprite[] crumbleFrames;
     [SerializeField] Vector2 colliderScale = new Vector2(0.8f, 0.9f);
 
+    // used for shockwave VFX and SFX
     public event System.Action Despawning;
     public event System.Action<int> FrameChanged;
 
@@ -50,9 +53,11 @@ public class Shockwave : MonoBehaviour
 
         float step = speed * Time.deltaTime;
 
+        // wall check (a little above ground avoid tiny bumps)
         Vector2 wallOrigin = (Vector2)transform.position + Vector2.up * (stepTolerance + 0.05f);
         RaycastHit2D wallHit = Physics2D.Raycast(wallOrigin, direction, wallCheckDistance + step, groundLayers);
         bool wallAhead = wallHit.collider != null;
+        // ground check to stop at edges
         Vector2 ahead = (Vector2)transform.position + direction * (wallCheckDistance + step);
         RaycastHit2D groundHit = Physics2D.Raycast(ahead + Vector2.up * stepTolerance, Vector2.down,stepTolerance * 2f, groundLayers);
 
@@ -62,6 +67,7 @@ public class Shockwave : MonoBehaviour
             return;
         }
 
+        // stays on ground
         transform.position = new Vector3(transform.position.x + direction.x * step,groundHit.point.y, transform.position.z);
         travelled += step;
 
@@ -72,6 +78,7 @@ public class Shockwave : MonoBehaviour
     {
         if (crumbleFrames == null || crumbleFrames.Length == 0) return;
 
+        // crumbles while traveling
         float progress = Mathf.Clamp01(travelled / maxDistance);
         int index = Mathf.Min((int)(progress * crumbleFrames.Length), crumbleFrames.Length - 1);
 
@@ -97,6 +104,7 @@ public class Shockwave : MonoBehaviour
         if (player == null) return;
 
         hasHit = true;
+        // can't be blocked only jumped
         player.TakeUnblockableHit(damage);
     }
     void SnapToGround()

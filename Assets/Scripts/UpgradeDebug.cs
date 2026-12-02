@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// Debug (testing only) keys 1-4 give predefined free upgrades
 public class UpgradeDebug : MonoBehaviour
 {
     [SerializeField] UpgradeData[] testUpgrades;

@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
+// defeat screen fades in then fades to blessing screen
 public class DefeatScreen : MonoBehaviour
 {
     [SerializeField] CanvasGroup defeatGroup;
@@ -52,6 +53,7 @@ public class DefeatScreen : MonoBehaviour
         yield return new WaitForSeconds(holdTime);
         yield return StartCoroutine(Fade(fadeGroup, fadeOutTime));
 
+        // switch to blessing choice then restart
         if (blessingIntro != null && upgradeChoice != null)
         {
             blessingIntro.Play(upgradeChoice, StartScreenManager.RestartRun);

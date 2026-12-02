@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
+// player states (alive or dead)
 public abstract class PlayerLifeState
 {
     protected readonly PlayerHealth health;
@@ -22,6 +23,7 @@ public class PlayerAliveState : PlayerLifeState
 
     public override void Tick()
     {
+        // if HP = 0 revive or die
         if (health.currentHealth != 0) return;
 
         health.NotifyDowned();
@@ -32,6 +34,7 @@ public class PlayerAliveState : PlayerLifeState
 
     public override void TakeHit(int damage, Vector2? sourcePosition)
     {
+        // no damage from blocked attacks
         if (health.TryBlock(sourcePosition)) return;
         if (health.IsInvulnerable) return;
         health.ApplyDamage(damage);
@@ -53,6 +56,7 @@ public class PlayerRevivingState : PlayerLifeState
         health.StartCoroutine(Revive());
     }
 
+    // play death animation then revive animation and continue with half HP
     IEnumerator Revive()
     {
         yield return new WaitForSeconds(1f);
@@ -71,6 +75,7 @@ public class PlayerDeadState : PlayerLifeState
 
     public override void Enter()
     {
+        // game over start defeat screen
         health.NotifyDied();
         health.SetAnimationTrigger("Death");
     }

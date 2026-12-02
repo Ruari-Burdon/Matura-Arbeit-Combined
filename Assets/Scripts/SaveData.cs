@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+// saved state of enemies (identified by ID)
 [System.Serializable]
 public class EnemyData
 {
@@ -9,6 +10,7 @@ public class EnemyData
     public bool isAlive;
 }
 
+// stuff saved for current level
 [System.Serializable]
 public class SaveData
 {
@@ -20,6 +22,7 @@ public class SaveData
     public List<EnemyData> enemies = new List<EnemyData>();
 }
 
+// levels completed and upgrades picked
 [System.Serializable]
 public class ProgressData
 {

@@ -1,4 +1,5 @@
 using UnityEngine;
+// Shockwave VFX
 [RequireComponent(typeof(Shockwave))]
 public class ShockwaveVFX : MonoBehaviour
 {
@@ -43,6 +44,7 @@ public class ShockwaveVFX : MonoBehaviour
 
         if (VFX.IsMissing(dustTrail)) return;
         VFX.SetActive(dustTrail, false);
+        // detach trail for fadeout
         dustTrail.transform.SetParent(null);
         Destroy(dustTrail.gameObject, trailFadeTime);
     }

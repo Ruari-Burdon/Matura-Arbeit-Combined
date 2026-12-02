@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
+// red vignette on screen when hit or low HP
 [RequireComponent(typeof(Image))]
 public class DamageVignette : MonoBehaviour, IVFXEffect, IVFXToggleEffect
 {
@@ -56,6 +57,7 @@ public class DamageVignette : MonoBehaviour, IVFXEffect, IVFXToggleEffect
 
     void Update()
     {
+        // low health pulse disabled when no VFX
         VFX.SetActive(this, isLowHealth);
 
         float pulseAlpha = 0f;
@@ -65,6 +67,7 @@ public class DamageVignette : MonoBehaviour, IVFXEffect, IVFXToggleEffect
             pulseAlpha = Mathf.Lerp(pulseMinAlpha, pulseMaxAlpha, wave);
         }
 
+        // stops pulse and flash overlapping
         SetAlpha(Mathf.Max(flashAlpha, pulseAlpha));
     }
 
@@ -76,6 +79,7 @@ public class DamageVignette : MonoBehaviour, IVFXEffect, IVFXToggleEffect
 
     void HandleHealthChanged(int current, int max)
     {
+        // decides if player is low health
         isLowHealth = current > 0 && current <= max * lowHealthThreshold;
     }
 
@@ -92,6 +96,7 @@ public class DamageVignette : MonoBehaviour, IVFXEffect, IVFXToggleEffect
         float t = 0f;
         while (t < fadeInTime)
         {
+            // still works during hitstop
             t += Time.unscaledDeltaTime;
             flashAlpha = Mathf.Lerp(start, maxAlpha, t / fadeInTime);
             yield return null;
@@ -120,6 +125,7 @@ public class DamageVignette : MonoBehaviour, IVFXEffect, IVFXToggleEffect
         image.color = new Color(tint.r, tint.g, tint.b, a);
     }
 
+    // vignette image with see-through middle, solid edges (made by Claude)
     Sprite CreateVignetteSprite(int size)
     {
         Texture2D tex = new Texture2D(size, size, TextureFormat.RGBA32, false);

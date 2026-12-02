@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// dialogue boxes show and stop player movement
 public class DialogueBox : MonoBehaviour
 {
     [SerializeField] CanvasGroup group;
@@ -43,9 +44,11 @@ public class DialogueBox : MonoBehaviour
         {
             lineText.text = line;
             SetHint(false);
+            // stop double clicks skipping two lines by mistake
             yield return null;
 
             float shownAt = Time.unscaledTime;
+            // hint how to continue dialogue appear after 1s
             while (!ContinuePressed())
             {
                 SetHint(Time.unscaledTime - shownAt >= hintDelay);
@@ -68,6 +71,7 @@ public class DialogueBox : MonoBehaviour
         if (!enabled && playerMovement != null) playerMovement.StopMovement();
         if (playerInput == null) return;
 
+        // stops player input while dialogue open
         if (enabled) playerInput.ActivateInput();
         else playerInput.DeactivateInput();
         PlayerControlChanged?.Invoke(enabled);
@@ -93,6 +97,7 @@ public class DialogueBox : MonoBehaviour
         PauseMenuManager.PauseChanged -= OnPauseChanged;
     }
 
+    // hides if game is paused and reappears after (aesthetic)
     void OnPauseChanged(bool paused)
     {
         isPaused = paused;

@@ -1,11 +1,13 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+// enemy melee hitbox
 public class EnemyHitbox : MonoBehaviour
 {
     Enemy enemy;
 
     bool canHit = false;
+    // stops hitting player multiple times each attack
     HashSet<Collider2D> hitTargets = new HashSet<Collider2D>();
 
     Collider2D colliderBox;
@@ -37,6 +39,7 @@ public class EnemyHitbox : MonoBehaviour
     {
         hitTargets.Clear();
         canHit = true;
+        // ensures hitbox is off before enabling
         colliderBox.enabled = false;
         colliderBox.enabled = true;
     }

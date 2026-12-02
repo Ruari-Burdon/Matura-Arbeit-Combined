@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// what an upgrade can change (including ares legendary)
 public enum UpgradeType
 {
     DamagePercent,
@@ -13,6 +14,7 @@ public enum UpgradeType
     FullHealthDamage
 }
 
+// what a legendary upgrade can change (except ares)
 public enum AbilityType
 {
     None,
@@ -33,6 +35,7 @@ public enum Rarity
     Legendary
 }
 
+// one upgrade as an asset created in editor
 [CreateAssetMenu(fileName = "New Upgrade", menuName = "Upgrades/Upgrade")]
 public class UpgradeData : ScriptableObject
 {
@@ -43,5 +46,6 @@ public class UpgradeData : ScriptableObject
     public float value;
     public Sprite icon;
     public Rarity rarity;
+    // upgrade only offered when prerequisites fulfilled
     public UpgradeData requires;
 }

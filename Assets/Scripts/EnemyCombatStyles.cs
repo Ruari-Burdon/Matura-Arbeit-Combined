@@ -1,8 +1,10 @@
+// picks enemy state due to distance to player
 public interface IEnemyCombatStyle
 {
     EnemyState ChooseState(EnemyAI ai, float distance);
 }
 
+// shoots at range melee up close
 public class HybridCombatStyle : IEnemyCombatStyle
 {
     public EnemyState ChooseState(EnemyAI ai, float distance)
@@ -34,6 +36,7 @@ public class RangedCombatStyle : IEnemyCombatStyle
     }
 }
 
+// edge case prevention 
 public class PassiveCombatStyle : IEnemyCombatStyle
 {
     public EnemyState ChooseState(EnemyAI ai, float distance)

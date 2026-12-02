@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
+// Aphrodite Legendary heal with every hit
 public class PlayerLifesteal : MonoBehaviour
 {
     [SerializeField] int lifestealAmount = 5;
@@ -30,6 +31,7 @@ public class PlayerLifesteal : MonoBehaviour
 
         int before = playerHealth.currentHealth;
         playerHealth.ApplyLifesteal(lifestealAmount);
+        // only if player not at full HP
         if (playerHealth.currentHealth > before) Lifestolen?.Invoke();
 
     }

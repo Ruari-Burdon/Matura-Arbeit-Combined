@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// Thorns upgrade (removed ability may be added in future) deal some dmg back when hit
 public class ThornsAbility : MonoBehaviour
 {
     [SerializeField] GameObject thornsVisualPrefab;
@@ -34,6 +35,7 @@ public class ThornsAbility : MonoBehaviour
         if (thornsVisualPrefab != null)
         {
             GameObject visual = Instantiate(thornsVisualPrefab, transform.position, Quaternion.identity);
+            
             visual.transform.localScale = Vector3.one * thornsRadius * 2;
             Destroy(visual, thornsVisualDuration);
         }

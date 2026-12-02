@@ -2,11 +2,13 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
+// pause and freeze the game with esc
 public class PauseMenuManager : MonoBehaviour
 {
     [SerializeField] GameObject pauseMenuUI;
     private PlayerMovement player;
     private bool isPaused = false;
+    // used to hide dialoguebox if paused
     public static event System.Action<bool> PauseChanged;
 
     void Start()
@@ -44,6 +46,7 @@ public class PauseMenuManager : MonoBehaviour
         PauseChanged?.Invoke(false);
     }
 
+    // called by menu buttons
     public void QuittoMenu()
     {
         Time.timeScale = 1f;
@@ -53,6 +56,7 @@ public class PauseMenuManager : MonoBehaviour
     public void Quit()
     {
         Application.Quit();
+        // also works in editor
         #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
         #endif

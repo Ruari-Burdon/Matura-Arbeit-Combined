@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
+// all player VFX
 [RequireComponent(typeof(PlayerHealth))]
 [RequireComponent(typeof(PlayerMovement))]
 public class PlayerVFX : MonoBehaviour
@@ -123,6 +124,7 @@ public class PlayerVFX : MonoBehaviour
 
     IEnumerator DashTrail()
     {
+        // repeat until dash ends
         while (movement.IsDashing)
         {
             VFX.Spawn(dashParticles, transform.position + footOffset);
@@ -133,11 +135,13 @@ public class PlayerVFX : MonoBehaviour
 
     void HandleGuardChanged(bool guarding)
     {
+        // Athena legendary ring only while guarding
         VFX.SetActive(aegisRing, guarding && blockAttack.IsOmnidirectional);
     }
 
     void HandleBlocked(Vector2? source)
     {
+        // sparks in direction of attack
         float side = movement.FacingDirection;
         if (source.HasValue && Mathf.Abs(source.Value.x - transform.position.x) > 0.01f)
             side = Mathf.Sign(source.Value.x - transform.position.x);

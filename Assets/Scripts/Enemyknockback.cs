@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
+// Poseidon upgrade
 public class EnemyKnockback : MonoBehaviour
 {
     [SerializeField] bool canBeKnockedBack = true;
@@ -11,6 +12,7 @@ public class EnemyKnockback : MonoBehaviour
     public bool CanBeKnockedBack => canBeKnockedBack;
     public bool IsActive { get; private set; } = false;
 
+    // used for VFX and SFX
     public event System.Action<Vector2> KnockbackStarted;
     public event System.Action KnockbackEnded;
     public event System.Action<Vector2> WallSlammed;
@@ -52,6 +54,7 @@ public class EnemyKnockback : MonoBehaviour
         KnockbackStarted?.Invoke(direction);
 
         originalGravity = myRigidbody.gravityScale;
+        // no gravity while knockback (prevents drop off)
         myRigidbody.gravityScale = 0f;
         myRigidbody.linearVelocity = Vector2.zero;
 
@@ -60,6 +63,7 @@ public class EnemyKnockback : MonoBehaviour
         int stepsTaken = 0;
         bool blocked = false;
 
+        // moves enemy in steps until distance covered or time runs out
         while (traveled < knockbackDistance && elapsed < maxKnockbackDuration)
         {
             if (!enemyHealth.IsAlive) break;
@@ -70,11 +74,14 @@ public class EnemyKnockback : MonoBehaviour
 
             yield return new WaitForFixedUpdate();
 
+            // measures how far enemy moved this step
             float actualStep = Mathf.Abs(myRigidbody.position.x - before.x);
             traveled += actualStep;
             elapsed += Time.fixedDeltaTime;
             stepsTaken++;
 
+            // detects enemy slowdown (hit wall or other enemy)
+            // movement used instead of hitboxes cause hitboxes sometimes didn't overlap (IDK why)
             if (stepsTaken > 1 && actualStep < commandedStep * 0.5f)
             {
                 blocked = true;
@@ -87,6 +94,7 @@ public class EnemyKnockback : MonoBehaviour
         KnockbackEnded?.Invoke();
         IsActive = false;
 
+        // kills enemy if slammed into wall or enemy
         if (blocked && enemyHealth.IsAlive)
         {
             WallSlammed?.Invoke(direction);

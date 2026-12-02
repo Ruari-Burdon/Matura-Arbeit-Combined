@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
+// VFX caused by player on enemy
 [RequireComponent(typeof(Enemy))]
 public class EnemyVFX : MonoBehaviour
 {
@@ -59,6 +60,7 @@ public class EnemyVFX : MonoBehaviour
 
     void HandleDied(bool instant)
     {
+        // no effects for already dead enemies when loaded save
         if (instant) return;
         VFX.Spawn(deathParticles, transform.position + hitOffset);
     }
@@ -81,6 +83,7 @@ public class EnemyVFX : MonoBehaviour
     }
     IEnumerator TrailOffAfterDelay()
     {
+        // show water trail a bit after knockback ends
         yield return new WaitForSeconds(trailLinger);
         VFX.SetActive(waterTrail, false);
         trailOffRoutine = null;
@@ -88,6 +91,7 @@ public class EnemyVFX : MonoBehaviour
 
     void HandleWallSlammed(Vector2 direction)
     {
+        // make wallslam VFX go away from wall
         VFX.Spawn(wallSplash, transform.position + hitOffset, PointTowards(-direction));
     }
 

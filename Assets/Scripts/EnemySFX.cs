@@ -1,4 +1,5 @@
 using UnityEngine;
+// adds sounds for enemy relevant legendary upgrades
 [RequireComponent(typeof(Enemy))]
 public class EnemySFX : MonoBehaviour
 {
@@ -47,6 +48,7 @@ public class EnemySFX : MonoBehaviour
 
     void HandlePoisonChanged(bool poisoned)
     {
+        // only play on start (not every refresh)
         if (poisoned && !isPoisoned) Play(poisonSound);
         isPoisoned = poisoned;
     }

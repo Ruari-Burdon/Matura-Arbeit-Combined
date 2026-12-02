@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// looping particles on or off by VFX
 [RequireComponent(typeof(ParticleSystem))]
 public class ParticleToggle : MonoBehaviour, IVFXToggleEffect
 {
@@ -8,6 +9,7 @@ public class ParticleToggle : MonoBehaviour, IVFXToggleEffect
     void Awake()
     {
         ps = GetComponent<ParticleSystem>();
+        // off at start only on when VFX says so
         ps.Stop(true, ParticleSystemStopBehavior.StopEmitting);
     }
 

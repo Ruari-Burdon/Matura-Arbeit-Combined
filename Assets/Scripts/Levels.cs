@@ -1,3 +1,4 @@
+// scene numbers (set by build)
 public static class Levels
 {
     public const int First = 2;   

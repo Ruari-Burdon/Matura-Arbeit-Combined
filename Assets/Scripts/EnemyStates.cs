@@ -1,3 +1,4 @@
+// Decides enemy state
 public abstract class EnemyState
 {
     protected readonly EnemyAI ai;

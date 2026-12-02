@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// scrolls credits allows skips
 public class CreditsRoll : MonoBehaviour
 {
     [SerializeField] RectTransform content;
@@ -9,6 +10,7 @@ public class CreditsRoll : MonoBehaviour
     [SerializeField, Range(0f, 1f)] float startHeight = 0.5f;
     [SerializeField] float scrollSpeed = 60f;
 
+    // Observer: EndingSequence, returns to menu when done
     public event System.Action Finished;
 
     RectTransform panel;
@@ -28,8 +30,10 @@ public class CreditsRoll : MonoBehaviour
     IEnumerator Roll()
     {
         group.alpha = 1f;
+        // set textheight to correct
         Canvas.ForceUpdateCanvases(); 
         content.anchoredPosition = new Vector2(0f, panel.rect.height * startHeight);
+        // done when credits scrolled to top
         float endY = panel.rect.height + content.rect.height;
 
         yield return null;

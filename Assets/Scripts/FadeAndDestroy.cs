@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
+// fade sprite then destroy it (arrows in walls)
 [RequireComponent(typeof(SpriteRenderer))]
 public class FadeAndDestroy : MonoBehaviour
 {

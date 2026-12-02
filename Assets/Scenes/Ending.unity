@@ -505,8 +505,8 @@ Transform:
   m_GameObject: {fileID: 438631484}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.54, y: 10.02, z: 0}
-  m_LocalScale: {x: 0.4215865, y: 0.4215865, z: 0.5445633}
+  m_LocalPosition: {x: -0.54, y: 9.22, z: 0}
+  m_LocalScale: {x: 0.5240742, y: 0.5240742, z: 0.67694664}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 476375844}
@@ -86360,6 +86360,10 @@ PrefabInstance:
     - target: {fileID: 2771981288553266991, guid: 4a5db71f1d73db344a7902d41cbb7271, type: 3}
       propertyPath: m_LocalPosition.y
       value: -2.6186314
+      objectReference: {fileID: 0}
+    - target: {fileID: 4829905432392405284, guid: 4a5db71f1d73db344a7902d41cbb7271, type: 3}
+      propertyPath: orthographic size
+      value: 7.7890625
       objectReference: {fileID: 0}
     - target: {fileID: 5646168907846759994, guid: 4a5db71f1d73db344a7902d41cbb7271, type: 3}
       propertyPath: Target.TrackingTarget

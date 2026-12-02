@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 using System.Collections;
 using Unity.Cinemachine;
 
+// player movement
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] float RunSpeed = 5f;
@@ -16,6 +17,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float groundedGrace = 0.1f;
     float lastGroundedTime = -100f;
 
+    // stop animation flicker between grounded and falling
     bool GroundedForAnimation => Time.time - lastGroundedTime < groundedGrace;
     Vector2 moveInput;
     public Rigidbody2D myRigidbody;
@@ -33,11 +35,13 @@ public class PlayerMovement : MonoBehaviour
     bool canDash = true;
     public bool isInvunerable = false;
 
+    // used for player VFX and SFX
     public event System.Action Jumped;
     public event System.Action DashStarted;
     public event System.Action Footstep;
     public event System.Action Landed;
     public event System.Action AirJumped;
+    // small falls don't cause particles or animation
     [SerializeField] float minAirTimeForLanding = 20f;
     float airTime = 0f;
 
@@ -67,7 +71,9 @@ public class PlayerMovement : MonoBehaviour
         DashState = new PlayerDashState(this);
         state = MoveState;
         groundFilter = new ContactFilter2D();
+        // enemies count as ground (prevent flying glitch)
         groundFilter.SetLayerMask(LayerMask.GetMask("Ground", "Enemy"));
+        // prevent wall climb glitch
         groundFilter.SetNormalAngle(45f, 135f);
     }
 
@@ -82,6 +88,7 @@ public class PlayerMovement : MonoBehaviour
         lastCheckpointPosition = transform.position;
         hasCheckpoint = true;
         playerHealth.Downed += StopMovement;
+        // camera set to player when load
         CinemachineBrain brain = Camera.main.GetComponent<CinemachineBrain>();
         if (brain != null)
         {
@@ -102,8 +109,10 @@ public class PlayerMovement : MonoBehaviour
     {
         CheckLanding();
         if (IsGrounded) lastGroundedTime = Time.time;
+        // controls off if dead or reviving
         if(!IsControllable){return;}
         if (IsGrounded) airJumpsUsed = 0;
+        // switches running or dashing
         state.Tick();
         FlipSprite();
         UpdateAnimatorState();
@@ -115,19 +124,21 @@ public class PlayerMovement : MonoBehaviour
         state.Enter();
     }
 
+    // called my Input SYS
     void OnMove(InputValue value)
     {
         if(!IsControllable){return;}
         moveInput = value.Get<Vector2>();
     }
-
+    // called my Input SYS
     public void StopMovement()
     {
         moveInput = Vector2.zero;
     }
     int airJumpsUsed = 0;
+    // Hermes legendary double jump
     int MaxAirJumps => UpgradeManager.Has(AbilityType.DoubleJump) ? 1 : 0;
-
+    // called my Input SYS
     void OnJump(InputValue value)
     {
         if (!IsControllable) return;
@@ -148,6 +159,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Jump()
     {
+        // end ground grace (stop animation flicker)
         lastGroundedTime = -100f;
         myRigidbody.linearVelocity = new Vector2(myRigidbody.linearVelocity.x, jumpSpeed);
         myAnimator.SetTrigger("Jump");
@@ -181,6 +193,7 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    // called by animation
     public void OnFootstepFrame()
     {
         if (IsGrounded) Footstep?.Invoke();
@@ -216,6 +229,7 @@ public class PlayerMovement : MonoBehaviour
         transform.localScale = new Vector2(facingDirection, 1f);
     }
 
+    // sprint button = dash
     void OnSprint(InputValue value)
     {
         if(!IsControllable) {return;}
@@ -233,11 +247,13 @@ public class PlayerMovement : MonoBehaviour
         myAnimator.SetBool("IsDashing", true);
 
 
+        // dash in player facing direction
         float dashDirection = Mathf.Sign(transform.localScale.x);
         Vector2 startPos = transform.position;
         Vector2 targetPos = startPos + new Vector2(dashDirection * dashDistance, 0f);
 
         float originalGravity = myRigidbody.gravityScale;
+        // no gravity during dash
         myRigidbody.gravityScale = 0f;
 
         float elapsed = 0f;
@@ -245,6 +261,7 @@ public class PlayerMovement : MonoBehaviour
         {
             elapsed += Time.deltaTime;
             float t = elapsed / dashDuration;
+            // moves smoothly from start to end (no teleporting or flickering)
             Vector2 newPos = Vector2.Lerp(startPos, targetPos, t);
             myRigidbody.MovePosition(newPos);
             yield return null;
